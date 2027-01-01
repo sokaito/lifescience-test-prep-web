@@ -51,7 +51,11 @@ function parseStudySheet(conceptText: string): StudySheetSections | null {
     extraLines: [],
   };
 
-  const lines = conceptText.split("\n");
+  const lines = conceptText
+    .replace(/<\/?ul>/gi, "\n")
+    .replace(/<li>/gi, "\n• ")
+    .replace(/<\/li>/gi, "")
+    .split("\n");
   let mode:
     | "none"
     | "basics"
@@ -80,9 +84,11 @@ function parseStudySheet(conceptText: string): StudySheetSections | null {
       sheet.topic = plain.replace(/^Topic\s*:\s*/i, "").trim();
       continue;
     }
-    if (/^Concept Basics(?:\s*\([^)]*\))?\s*:/i.test(plain)) {
+    if (/^(?:Concept Basics(?:\s*\([^)]*\))?|Step-by-Step Solution\s*&\s*Concept Breakdown)\s*:/i.test(plain)) {
       mode = "basics";
-      const rest = line.replace(/^(?:<[^>]+>)*\s*Concept Basics(?:\s*\([^)]*\))?\s*:\s*(?:<\/[^>]+>)?\s*/i, "").trim();
+      const rest = line
+        .replace(/^(?:<[^>]+>)*\s*(?:Concept Basics(?:\s*\([^)]*\))?|Step-by-Step Solution\s*&\s*Concept Breakdown)\s*:\s*(?:<\/[^>]+>)?\s*/i, "")
+        .trim();
       if (rest) sheet.conceptBasics = rest;
       continue;
     }
@@ -100,9 +106,11 @@ function parseStudySheet(conceptText: string): StudySheetSections | null {
       mode = "incorrect";
       continue;
     }
-    if (/^(?:Quick Revision Notes|Key Revision Points)\s*:/i.test(plain)) {
+    if (/^(?:Quick Revision Notes|Key Revision Points|Key Concepts\s*&\s*Takeaways)\s*:/i.test(plain)) {
       mode = "revision";
-      const rest = line.replace(/^(?:<[^>]+>)*\s*(?:Quick Revision Notes|Key Revision Points)\s*:\s*(?:<\/[^>]+>)?\s*/i, "").trim();
+      const rest = line
+        .replace(/^(?:<[^>]+>)*\s*(?:Quick Revision Notes|Key Revision Points|Key Concepts\s*&\s*Takeaways)\s*:\s*(?:<\/[^>]+>)?\s*/i, "")
+        .trim();
       if (rest) sheet.revisionPoints.push(rest.replace(/^[•\-✓]\s*/, ""));
       continue;
     }

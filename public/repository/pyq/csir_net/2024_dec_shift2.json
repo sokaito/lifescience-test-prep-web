@@ -212,6 +212,7 @@
     "section": "A",
     "question": "The average of 10 distinct nonnegative integers is 14.5. The average of the\nmaximum and the minimum of these numbers is less than 15. Which of the\nfol owing is the maximum possibl:e value of the minimum?\n1.. 8\n0\n0\n0\n0",
     "options": [
+      "8",
       "9",
       "10",
       "11"
@@ -875,14 +876,14 @@
   {
     "id": 67,
     "section": "B",
-    "question": "",
+    "question": "In a developing Drosophila embryo, which one of the following is the correct order of Hox gene expression from the anterior-to-posterior axis?",
     "options": [
-      "In a deve loping Drosophila embryo, which one of the following is the correct order\nHox gene expression from the anterior-to-posterior axis? of\n1. Antennapedia, Uiltrabithorax, Abdominal! A",
+      "Antennapedia, Ultrabithorax, Abdominal A",
       "Abdominal A, Ultrabithorax, Antennapedia",
       "Antennapedia, Abdominal A, Ultrabithorax",
       "Ultrabithorax, Antennapedia, Abdominal A"
     ],
-    "correct_answer": "In a deve loping Drosophila embryo, which one of the following is the correct order\nHox gene expression from the anterior-to-posterior axis? of\n1. Antennapedia, Uiltrabithorax, Abdominal! A",
+    "correct_answer": "Antennapedia, Ultrabithorax, Abdominal A",
     "explanation": ""
   },
   {
@@ -1278,7 +1279,8 @@
     "options": [
       "25",
       "50",
-      "66"
+      "66",
+      "75"
     ],
     "correct_answer": "50",
     "explanation": ""
@@ -1621,6 +1623,7 @@
     "section": "C",
     "question": "To study different DNA double-strand break (DSB) repair pathways , a construct 1is\ndeveloped that contains a neomycin selectab !le marker gene flanked by two inactive\nGFP genes : the first one .is inactivated by the insertion of an I-Seel recognition\nsequence , and the other one has a 99 bp deletion at the S end of the gene. The\nGFP sequence. induction of the I-Seel endonuclease will create a DSB in the first\nQ. a. a. a.\n. .o .c .c .c\nA. ..t:. -6 £ -£ .c 0 0 I-Seel siteo 0 ,J Ill m 0 Lil C\"I\") ,..._ ..-t ~ r--- m Truncated GFP\nDisrupted G FP Neomycin\nresistance gene\nThe following expected outcomes have been proposed:\nA. If the DSB is repaired by the gene conversion (GC) pathway, ce:11s wm be\nGFP-positive and neomycin -res;istant.\nB.If the DSB is repaired by the GC pathway, cells will be GFP-positive but neomycin-sensitive.C.If the DSB is repaired by the single-strand annealing (SSA) pathway, cells w·m be GFP-pos .itive and neomycin resistant.D.If the DSB is repaired by the non-homologous end joining (NHEJ) pathway, cells will be GFP-negative and neomycin resistant\nWhich one of the following options represents the combination of a1II correct\nstatements?\n1.. A, C and D\n0\n0\n0\n0",
     "options": [
+      "A and B only",
       "B, C and D",
       "A and C only",
       "A and D only"

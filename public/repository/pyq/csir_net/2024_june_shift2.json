@@ -1676,19 +1676,6 @@
     "explanation": ""
   },
   {
-    "id": 129,
-    "section": "C",
-    "question": "",
-    "options": [
-      "A",
-      "B",
-      "C",
-      "D"
-    ],
-    "correct_answer": "B",
-    "explanation": ""
-  },
-  {
     "id": 130,
     "section": "C",
     "question": "In a quad rat sample for tree species in a plantation, 20 species were found in almost\nequal abundance. The Shannon's index of diversity is approximately\n1. 2.0 2. 3.0\n3. 0.5 4. 1.0\nFor a situation where 20 species are found in almost equal abundance, each species would have a proportion close to 1/20​,\nassuming the abundances are equal. Hence, pi = 1/20​ for each species",
@@ -1874,19 +1861,6 @@
       "Genome rearrangement"
     ],
     "correct_answer": "Gene duplication",
-    "explanation": ""
-  },
-  {
-    "id": 144,
-    "section": "C",
-    "question": "",
-    "options": [
-      "A",
-      "B",
-      "C",
-      "D"
-    ],
-    "correct_answer": "B",
     "explanation": ""
   },
   {

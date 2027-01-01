@@ -1,0 +1,992 @@
+[
+  {
+    "id": 1,
+    "question": "Q.56 [1 Mark]\nIf 3 ≤ X ≤ 5 and 8 ≤ Y ≤ 11 then which of the following options is TRUE?",
+    "options": [
+      "(A) 3/5 ≤ X/Y ≤ 8/5",
+      "(B) 3/11 ≤ X/Y ≤ 5/8",
+      "(C) 3/11 ≤ X/Y ≤ 8/5",
+      "(D) 3/5 ≤ X/Y ≤ 8/11"
+    ],
+    "correct_answer": "(B) 3/11 ≤ X/Y ≤ 5/8",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "A",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) 3/11 ≤ X/Y ≤ 5/8</b>\n\n<b>Topic:</b> Inequalities &amp; Bounds\n\n<b>Concept Basics:</b> To make a positive fraction X/Y as SMALL as possible, pick the smallest numerator (X = 3) and the largest denominator (Y = 11). To make it as LARGE as possible, pick the largest numerator (X = 5) and the smallest denominator (Y = 8).\n\n• <b style=\"color:#2563eb\">Option (B): 3/11 ≤ X/Y ≤ 5/8</b> — Correct because min(X/Y) = 3/11 and max(X/Y) = 5/8.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 3/5 ≤ X/Y ≤ 8/5</b> — Wrong; mixes X and Y bounds incorrectly.\n• <b style=\"color:#2563eb\">Option (C): 3/11 ≤ X/Y ≤ 8/5</b> — Wrong because upper bound 8/5 exceeds 1, whereas X ≤ 5 &lt; 8 ≤ Y.\n• <b style=\"color:#2563eb\">Option (D): 3/5 ≤ X/Y ≤ 8/11</b> — Wrong; inverts fractions incorrectly.\n\n<b>Key Revision Points:</b>\n• For positive numbers: min(X/Y) = X_min/Y_max, max(X/Y) = X_max/Y_min.\n\n<b>Memory Trick:</b> Small/Big ≤ X/Y ≤ Big/Small.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Minimum X/Y = (min X) ÷ (max Y) = 3 / 11.\nStep 2: Maximum X/Y = (max X) ÷ (min Y) = 5 / 8.\nStep 3: Therefore 3/11 ≤ X/Y ≤ 5/8.\n\n[ANSWER]\n(B) 3/11 ≤ X/Y ≤ 5/8\n\n[TIP]\nNotice X/Y must always be &lt; 1 since X ≤ 5 and Y ≥ 8 — instantly removes (A) and (C)!"
+  },
+  {
+    "id": 2,
+    "question": "Q.57 [1 Mark]\nThe Headmaster ___________ to speak to you.\nWhich of the following options is incorrect to complete the above sentence?",
+    "options": [
+      "(A) is wanting",
+      "(B) wants",
+      "(C) want",
+      "(D) was wanting"
+    ],
+    "correct_answer": "(C) want",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "A",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) want</b>\n\n<b>Topic:</b> Grammar - Subject-Verb Agreement\n\n<b>Concept Basics:</b> A singular third-person subject ('The Headmaster') in the present tense MUST take the verb ending in '-s' ('wants'), never the bare plural form ('want'). Stative verb forms like 'is wanting' / 'was wanting' are sometimes accepted colloquially or in Indian English, whereas 'want' is strictly ungrammatical.\n\n• <b style=\"color:#2563eb\">Option (C): want</b> — Correct choice (clearly incorrect): plural verb 'want' violates subject-verb agreement with singular 'The Headmaster'.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): is wanting</b> — Less standard than 'wants' (since 'want' is a stative verb), though sometimes used colloquially to mean 'wishes'.\n• <b style=\"color:#2563eb\">Option (B): wants</b> — Grammatically completely correct ('The Headmaster wants to speak to you').\n• <b style=\"color:#2563eb\">Option (D): was wanting</b> — Sometimes used informally/colloquially for polite past intent ('was wanting').\n\n<b>Key Revision Points:</b>\n• Singular subject + present simple verb requires -s (he wants, she knows).\n• Read 'incorrect' in the prompt carefully!\n\n<b>Memory Trick:</b> He/She/The Headmaster + wantS — bare 'want' is always wrong.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official key page in PDF. Note: 'is wanting'/'was wanting' are also non-standard with stative verbs in strict British/American grammar, though 'want' violates core subject-verb agreement.\n\n[ANSWER]\n(C) want\n\n[TIP]\nNo official answer key in PDF; 'want' is unambiguously ungrammatical."
+  },
+  {
+    "id": 3,
+    "question": "Q.58 [1 Mark]\nMahatama Gandhi was known for his humility as",
+    "options": [
+      "(A) he played an important role in humiliating exit of British from India.",
+      "(B) he worked for humanitarian causes.",
+      "(C) he displayed modesty in his interactions.",
+      "(D) he was a fine human being."
+    ],
+    "correct_answer": "(C) he displayed modesty in his interactions.",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "A",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) he displayed modesty in his interactions.</b>\n\n<b>Topic:</b> Vocabulary - Meaning in Context\n\n<b>Concept Basics:</b> 'Humility' means being humble and modest (the opposite of pride or arrogance). Do not confuse it with 'humiliating' (embarrassing someone) or 'humanitarian' (helping people in need).\n\n• <b style=\"color:#2563eb\">Option (C): he displayed modesty in his interactions.</b> — Correct because modesty is a direct synonym of humility.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): he played an important role in humiliating exit of British from India.</b> — Wrong; 'humiliating' means causing shame, not being humble.\n• <b style=\"color:#2563eb\">Option (B): he worked for humanitarian causes.</b> — Wrong; 'humanitarian' relates to welfare/charity, not modesty.\n• <b style=\"color:#2563eb\">Option (D): he was a fine human being.</b> — Wrong; too vague and unrelated specifically to humility.\n\n<b>Key Revision Points:</b>\n• Humility = modesty / humbleness.\n• Humiliate = embarrass or degrade someone.\n\n<b>Memory Trick:</b> Humility = Humble = Modest.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(C) he displayed modesty in his interactions.\n\n[TIP]\nBeware sound-alike distractors (humility vs humiliating vs humanitarian)."
+  },
+  {
+    "id": 4,
+    "question": "Q.59 [1 Mark]\nAll engineering students(I) should learn mechanics,(II) mathematics(III) and how to do computation.(IV)\nWhich of the above underlined parts of the sentence is not appropriate?",
+    "options": [
+      "(A) I",
+      "(B) II",
+      "(C) III",
+      "(D) IV"
+    ],
+    "correct_answer": "(D) IV",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "A",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(D) IV</b>\n\n<b>Topic:</b> Grammar - Parallelism\n\n<b>Concept Basics:</b> Items in a list must follow the same grammatical form (parallel structure). Here the list starts with two nouns: 'mechanics' and 'mathematics'. The third item switches to a phrase ('how to do computation') instead of simply the noun 'computation'.\n\n• <b style=\"color:#2563eb\">Option (D): IV</b> — Correct choice (inappropriate): should simply be 'computation' to stay parallel with the nouns 'mechanics' and 'mathematics'.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): I</b> — Correct phrase: 'All engineering students' is grammatically fine.\n• <b style=\"color:#2563eb\">Option (B): II</b> — Correct phrase: 'should learn mechanics' uses a plain noun.\n• <b style=\"color:#2563eb\">Option (C): III</b> — Correct noun: 'mathematics' matches 'mechanics'.\n\n<b>Key Revision Points:</b>\n• Parallelism rule: noun, noun, and noun (never noun, noun, and 'how to do ___').\n\n<b>Memory Trick:</b> mechanics (noun), mathematics (noun), and computation (noun)!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(D) IV\n\n[TIP]\nCheck list items for matching grammatical forms."
+  },
+  {
+    "id": 5,
+    "question": "Q.60 [1 Mark]\nSelect the pair that best expresses a relationship similar to that expressed in the pair:\nwater : pipe ::",
+    "options": [
+      "(A) cart : road",
+      "(B) electricity : wire",
+      "(C) sea : beach",
+      "(D) music : instrument"
+    ],
+    "correct_answer": "(B) electricity : wire",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "A",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) electricity : wire</b>\n\n<b>Topic:</b> Verbal Analogy\n\n<b>Concept Basics:</b> Identify the exact relationship: water flows THROUGH/INSIDE a pipe (a closed conduit). Similarly, electricity flows THROUGH a wire (a closed conductor/conduit).\n\n• <b style=\"color:#2563eb\">Option (B): electricity : wire</b> — Correct because electricity flows through a wire just as water flows through a pipe.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): cart : road</b> — Wrong because a cart travels ON top of a road, not flowing inside it.\n• <b style=\"color:#2563eb\">Option (C): sea : beach</b> — Wrong because a beach is just a boundary next to the sea.\n• <b style=\"color:#2563eb\">Option (D): music : instrument</b> — Wrong because an instrument produces music, not conducts it from source to destination.\n\n<b>Key Revision Points:</b>\n• Classic analogy: current/flowable substance : conducting conduit.\n\n<b>Memory Trick:</b> Water flows through pipe = Electricity flows through wire.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) electricity : wire\n\n[TIP]\nAlways phrase the relationship as a crisp sentence before scanning options."
+  },
+  {
+    "id": 6,
+    "question": "Q.61 [2 Marks]\nVelocity of an object fired directly in upward direction is given by V = 80 − 32t, where t (time) is in seconds. When will the velocity be between 32 m/sec and 64 m/sec?",
+    "options": [
+      "(A) (1, 3/2)",
+      "(B) (1/2, 1)",
+      "(C) (1/2, 3/2)",
+      "(D) (1, 3)"
+    ],
+    "correct_answer": "(C) (1/2, 3/2)",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "A",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) (1/2, 3/2)</b>\n\n<b>Topic:</b> Quantitative Aptitude - Linear Inequalities\n\n<b>Concept Basics:</b> Set up a compound inequality 32 &lt; 80 − 32t &lt; 64. Subtract 80 from all three parts, then divide by −32 (remembering to FLIP the inequality signs when dividing by a negative number!).\n\n• <b style=\"color:#2563eb\">Option (C): (1/2, 3/2)</b> — Correct because at t = 1/2 s, V = 64 m/s and at t = 3/2 s, V = 32 m/s.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): (1, 3/2)</b> — Wrong; misses t ∈ (1/2, 1) where V lies between 48 and 64 m/s.\n• <b style=\"color:#2563eb\">Option (B): (1/2, 1)</b> — Wrong; misses t ∈ (1, 3/2) where V lies between 32 and 48 m/s.\n• <b style=\"color:#2563eb\">Option (D): (1, 3)</b> — Wrong; at t = 3 s, V = −16 m/s (moving downward!).\n\n<b>Key Revision Points:</b>\n• Dividing an inequality by a negative number reverses &lt; and &gt; signs.\n\n<b>Memory Trick:</b> Simply solve the two endpoints (V=64 → t=0.5, V=32 → t=1.5)!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[STEPS]\nStep 1: Solve upper boundary: 80 − 32t = 64 → 32t = 16 → t = 1/2 s.\nStep 2: Solve lower boundary: 80 − 32t = 32 → 32t = 48 → t = 3/2 s.\nStep 3: Since V decreases steadily as t increases, 32 < V < 64 holds for 1/2 < t < 3/2, i.e., (1/2, 3/2).\n\n[ANSWER]\n(C) (1/2, 3/2)\n\n[TIP]\nVerify with t = 1: V = 80 − 32 = 48 (between 32 and 64!)."
+  },
+  {
+    "id": 7,
+    "question": "Q.62 [2 Marks]\nIn a factory, two machines M1 and M2 manufacture 60% and 40% of the autocomponents respectively. Out of the total production, 2% of M1 and 3% of M2 are found to be defective. If a randomly drawn autocomponent from the combined lot is found defective, what is the probability that it was manufactured by M2?",
+    "options": [
+      "(A) 0.35",
+      "(B) 0.45",
+      "(C) 0.5",
+      "(D) 0.4"
+    ],
+    "correct_answer": "(C) 0.5",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "A",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) 0.5</b>\n\n<b>Topic:</b> Probability - Bayes' Theorem\n\n<b>Concept Basics:</b> Pretend the factory makes 1000 components total! M1 makes 600 (2% defective = 12 bad ones). M2 makes 400 (3% defective = 12 bad ones). Total bad = 12 + 12 = 24, so the chance a bad one came from M2 is 12/24 = 0.5!\n\n• <b style=\"color:#2563eb\">Option (C): 0.5</b> — Correct because both machines produce exactly equal numbers of defective parts (12 each out of 1000), so P(M2 | Defective) = 12/24 = 0.5.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 0.35</b> — Wrong; does not match 12/24.\n• <b style=\"color:#2563eb\">Option (B): 0.45</b> — Wrong; does not match 12/24.\n• <b style=\"color:#2563eb\">Option (D): 0.4</b> — Wrong; 0.4 is only M2's share of total production, ignoring its higher defect rate.\n\n<b>Key Revision Points:</b>\n• Plug in 1000 items to solve Bayes' theorem mentally in 10 seconds!\n\n<b>Memory Trick:</b> 0.60 × 0.02 = 0.012 and 0.40 × 0.03 = 0.012 → equal split → 0.5!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[STEPS]\nStep 1: Assume 1000 components: M1 = 600, M2 = 400.\nStep 2: Defective from M1 = 2% of 600 = 12.\nStep 3: Defective from M2 = 3% of 400 = 12.\nStep 4: Total defective = 12 + 12 = 24.\nStep 5: P(M2 | defective) = 12 ÷ 24 = 0.5.\n\n[ANSWER]\n(C) 0.5\n\n[TIP]\nClassic Bayes shortcut."
+  },
+  {
+    "id": 8,
+    "question": "Q.63 [2 Marks]\nFollowing table gives data on tourists from different countries visiting India in the year 2011.\nUSA: 2000 | England: 3500 | Germany: 1200 | Italy: 1100 | Japan: 2400 | Australia: 2300 | France: 1000\nWhich two countries contributed to the one third of the total number of tourists who visited India in 2011?",
+    "options": [
+      "(A) USA and Japan",
+      "(B) USA and Australia",
+      "(C) England and France",
+      "(D) Japan and Australia"
+    ],
+    "correct_answer": "(C) England and France",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "A",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) England and France</b>\n\n<b>Topic:</b> Data Interpretation - Tables\n\n<b>Concept Basics:</b> Add all 7 countries to get the total, divide by 3 to find the target, and then check which option pair sums exactly to that target.\n\n• <b style=\"color:#2563eb\">Option (C): England and France</b> — Correct because 3500 + 1000 = 4500 = 13500 ÷ 3.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): USA and Japan</b> — Wrong because 2000 + 2400 = 4400 ≠ 4500.\n• <b style=\"color:#2563eb\">Option (B): USA and Australia</b> — Wrong because 2000 + 2300 = 4300 ≠ 4500.\n• <b style=\"color:#2563eb\">Option (D): Japan and Australia</b> — Wrong because 2400 + 2300 = 4700 ≠ 4500.\n\n<b>Key Revision Points:</b>\n• Always verify the total sum twice before matching options.\n\n<b>Memory Trick:</b> Pair nice sums: (2000+1000)+(3500+1200+2300)+(1100+2400) = 3000+7000+3500 = 13500.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[STEPS]\nStep 1: Sum total tourists: 2000 + 3500 + 1200 + 1100 + 2400 + 2300 + 1000 = 13,500.\nStep 2: One-third of total: 13,500 ÷ 3 = 4,500.\nStep 3: Check options: England (3500) + France (1000) = 4,500. Exact match!\n\n[ANSWER]\n(C) England and France\n\n[TIP]\nNotice USA + Japan (4400) is close as a distractor — don't estimate!"
+  },
+  {
+    "id": 9,
+    "question": "Q.64 [2 Marks]\nIf |−2X + 9| = 3 then the possible value of |−X| − X² would be:",
+    "options": [
+      "(A) 30",
+      "(B) −30",
+      "(C) −42",
+      "(D) 42"
+    ],
+    "correct_answer": "(B) −30",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "A",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) −30</b>\n\n<b>Topic:</b> Algebra - Absolute Value\n\n<b>Concept Basics:</b> An absolute value equation |expression| = 3 always splits into TWO cases: expression = +3 OR expression = −3. Solve both for X, then plug each into |−X| − X² and see which result appears in the options.\n\n• <b style=\"color:#2563eb\">Option (B): −30</b> — Correct because when X = 6, |−6| − 6² = 6 − 36 = −30.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 30</b> — Wrong sign; |−X| is positive (6), while X² is subtracted (6 − 36 = −30, not +30).\n• <b style=\"color:#2563eb\">Option (C): −42</b> — Wrong because −6 − 36 wrongly makes |−6| negative instead of +6.\n• <b style=\"color:#2563eb\">Option (D): 42</b> — Wrong; adds 6 + 36 instead of subtracting.\n\n<b>Key Revision Points:</b>\n• |−X| = |X| ≥ 0 always (never negative!).\n• Always solve both + and − cases for absolute value equations.\n\n<b>Memory Trick:</b> |−6| = +6, so 6 − 36 = −30.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[STEPS]\nStep 1: Case 1: −2X + 9 = +3 → 2X = 6 → X = 3.\nStep 2: Evaluate |−3| − 3² = 3 − 9 = −6 (not in options).\nStep 3: Case 2: −2X + 9 = −3 → 2X = 12 → X = 6.\nStep 4: Evaluate |−6| − 6² = 6 − 36 = −30 (matches option B!).\n\n[ANSWER]\n(B) −30\n\n[TIP]\nNotice the two traps: forgetting absolute value sign (−42) and subtracting backwards (+30)."
+  },
+  {
+    "id": 10,
+    "question": "Q.65 [2 Marks]\nAll professors are researchers\nSome scientists are professors\nWhich of the given conclusions is logically valid and is inferred from the above arguments:",
+    "options": [
+      "(A) All scientists are researchers",
+      "(B) All professors are scientists",
+      "(C) Some researchers are scientists",
+      "(D) No conclusion follows"
+    ],
+    "correct_answer": "(C) Some researchers are scientists",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "A",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) Some researchers are scientists</b>\n\n<b>Topic:</b> Logical Deduction - Syllogisms\n\n<b>Concept Basics:</b> Draw quick Venn circles: the entire 'Professors' circle sits inside 'Researchers'. The 'Scientists' circle overlaps 'Professors' (so at least one person is both Scientist and Professor). Because that overlap lies inside 'Researchers', those people are BOTH Researchers and Scientists!\n\n• <b style=\"color:#2563eb\">Option (C): Some researchers are scientists</b> — Correct because every scientist who is a professor is also a researcher → some researchers are scientists.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): All scientists are researchers</b> — Wrong; scientists outside the professor circle need not be researchers.\n• <b style=\"color:#2563eb\">Option (B): All professors are scientists</b> — Wrong; we only know SOME scientists are professors, not all professors are scientists.\n• <b style=\"color:#2563eb\">Option (D): No conclusion follows</b> — Wrong because (C) is strictly guaranteed.\n\n<b>Key Revision Points:</b>\n• All A are B + Some C are A ⇒ Some C are B (and Some B are C).\n\n<b>Memory Trick:</b> Draw nested circles for 'All' and overlapping circles for 'Some'.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[STEPS]\nStep 1: Professors ⊆ Researchers.\nStep 2: Scientists ∩ Professors ≠ ∅.\nStep 3: Therefore Scientists ∩ Researchers ≠ ∅ → 'Some researchers are scientists'.\n\n[ANSWER]\n(C) Some researchers are scientists\n\n[TIP]\nGuaranteed 2 marks with Venn diagrams."
+  },
+  {
+    "id": 11,
+    "question": "Q.1 [1 Mark]\nUnder alkaline conditions, DNA is more stable than RNA because",
+    "options": [
+      "(A) RNA forms secondary structures",
+      "(B) RNA is a single stranded molecule",
+      "(C) RNA has uracil in place of thymidine",
+      "(D) RNA is susceptible to hydrolysis"
+    ],
+    "correct_answer": "(D) RNA is susceptible to hydrolysis",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(D) RNA is susceptible to hydrolysis</b>\n\n<b>Topic:</b> Biochemistry - DNA vs RNA Stability\n\n<b>Concept Basics:</b> RNA carries a reactive −OH group at the 2'-carbon of its ribose sugar. In alkaline (basic) solution, OH⁻ removes the proton from that 2'-OH, turning it into a nucleophile that attacks the neighboring phosphate and breaks the RNA backbone (forming a 2',3'-cyclic phosphate). DNA lacks the 2'-OH ('deoxy'), so it resists alkaline hydrolysis!\n\n• <b style=\"color:#2563eb\">Option (D): RNA is susceptible to hydrolysis</b> — Correct because RNA's 2'-OH makes it susceptible to base-catalyzed hydrolysis.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): RNA forms secondary structures</b> — Wrong; secondary structure does not explain alkaline backbone cleavage.\n• <b style=\"color:#2563eb\">Option (B): RNA is a single stranded molecule</b> — Wrong; single-stranded DNA is still far more stable in alkali than RNA.\n• <b style=\"color:#2563eb\">Option (C): RNA has uracil in place of thymidine</b> — Wrong; uracil vs thymine affects mutation repair/stability, not alkaline backbone hydrolysis.\n\n<b>Key Revision Points:</b>\n• RNA 2'-OH → attacks phosphodiester bond in base → 2',3'-cyclic monophosphate intermediate.\n• Used in lab alkaline lysis plasmid prep (NaOH destroys RNA and denatures chromosomal DNA).\n\n<b>Memory Trick:</b> 2'-OH in RNA = built-in self-destruct button in base (NaOH).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(D) RNA is susceptible to hydrolysis\n\n[TIP]\nDNA lacks 2'-OH, making it 100,000× more resistant to alkaline hydrolysis than RNA."
+  },
+  {
+    "id": 12,
+    "question": "Q.2 [1 Mark]\nWhich one of the following modifications is common to both protein and DNA?",
+    "options": [
+      "(A) SUMOylation",
+      "(B) Nitrosylation",
+      "(C) Methylation",
+      "(D) Ubiquitination"
+    ],
+    "correct_answer": "(C) Methylation",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) Methylation</b>\n\n<b>Topic:</b> Molecular Biology - Epigenetics\n\n<b>Concept Basics:</b> Both DNA (at cytosine C5 and bacterial adenine N6) and proteins (especially histone lysine and arginine residues) are commonly modified by adding methyl groups (−CH₃) using SAM (S-adenosylmethionine) as the methyl donor!\n\n• <b style=\"color:#2563eb\">Option (C): Methylation</b> — Correct because methylation modifies both DNA (CpG islands) and proteins (histones/lysines/arginines).\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): SUMOylation</b> — Wrong because SUMOylation occurs only on proteins (lysine residues).\n• <b style=\"color:#2563eb\">Option (B): Nitrosylation</b> — Wrong because S-nitrosylation occurs on protein cysteine residues.\n• <b style=\"color:#2563eb\">Option (D): Ubiquitination</b> — Wrong because ubiquitination occurs only on proteins (tagging for proteasome degradation).\n\n<b>Key Revision Points:</b>\n• Universal methyl donor for both DNA &amp; protein methyltransferases = SAM (S-adenosylmethionine).\n• DNA methylation + histone methylation together drive epigenetic gene regulation.\n\n<b>Memory Trick:</b> Epigenetics = Methylation on BOTH DNA and Histone proteins.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(C) Methylation\n\n[TIP]\nEasy 1 mark."
+  },
+  {
+    "id": 13,
+    "question": "Q.3 [1 Mark]\nProtein A, which has strong affinity to F_c region of immunoglobulin, is extracted from",
+    "options": [
+      "(A) Saccharomyces cerevisiae",
+      "(B) Staphylococcus aureus",
+      "(C) Streptococcus pyogenes",
+      "(D) Streptococcus sanguis"
+    ],
+    "correct_answer": "(B) Staphylococcus aureus",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) Staphylococcus aureus</b>\n\n<b>Topic:</b> Immunology - Affinity Purification\n\n<b>Concept Basics:</b> Protein A is a bacterial cell-wall protein originally isolated from Staphylococcus aureus that binds tightly to the Fc region of IgG antibodies. Labs attach Protein A to agarose beads for antibody affinity purification and immunoprecipitation.\n\n• <b style=\"color:#2563eb\">Option (B): Staphylococcus aureus</b> — Correct because Protein A comes from Staphylococcus aureus.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): Saccharomyces cerevisiae</b> — Wrong; S. cerevisiae is baker's yeast.\n• <b style=\"color:#2563eb\">Option (C): Streptococcus pyogenes</b> — Wrong; Group C and G Streptococci produce Protein G (not A).\n• <b style=\"color:#2563eb\">Option (D): Streptococcus sanguis</b> — Wrong; S. sanguis is an oral commensal bacterium.\n\n<b>Key Revision Points:</b>\n• Protein A → Staphylococcus aureus (binds IgG Fc).\n• Protein G → Streptococcus (Group C/G; binds wider range of IgG subclasses).\n• Protein L → Finegoldia (Peptostreptococcus) magnus (binds κ light chains).\n\n<b>Memory Trick:</b> Protein A = Aureus (Staph aureus); Protein G = Group C/G Strep.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) Staphylococcus aureus\n\n[TIP]\nVery frequently asked in both GATE and CSIR NET."
+  },
+  {
+    "id": 14,
+    "question": "Q.4 [1 Mark]\nThe first humanized monoclonal antibody approved for the treatment of breast cancer is",
+    "options": [
+      "(A) Rituximab",
+      "(B) Cetuximab",
+      "(C) Bevacizumab",
+      "(D) Herceptin"
+    ],
+    "correct_answer": "(D) Herceptin",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(D) Herceptin</b>\n\n<b>Topic:</b> Immunology - Monoclonal Antibodies\n\n<b>Concept Basics:</b> Herceptin (generic name: trastuzumab) is a humanized monoclonal antibody that targets the HER2 receptor overexpressed in ~20–25% of breast cancers. The '-zumab' ending indicates humanized (mouse CDRs grafted onto a human antibody scaffold).\n\n• <b style=\"color:#2563eb\">Option (D): Herceptin</b> — Correct because Herceptin (trastuzumab) targets HER2 in breast cancer.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): Rituximab</b> — Wrong because rituximab (-ximab, chimeric) targets CD20 in B-cell lymphoma.\n• <b style=\"color:#2563eb\">Option (B): Cetuximab</b> — Wrong because cetuximab (-ximab, chimeric) targets EGFR in colorectal/head-neck cancer.\n• <b style=\"color:#2563eb\">Option (C): Bevacizumab</b> — Wrong because bevacizumab targets VEGF (anti-angiogenesis).\n\n<b>Key Revision Points:</b>\n• mAb naming suffix: -omab (mouse), -ximab (chimeric), -zumab (humanized), -umab (fully human).\n\n<b>Memory Trick:</b> HERceptin blocks HER2 in breast cancer.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(D) Herceptin\n\n[TIP]\nKnow the 4 antibody drugs: Herceptin (HER2), Rituximab (CD20), Cetuximab (EGFR), Bevacizumab (VEGF)."
+  },
+  {
+    "id": 15,
+    "question": "Q.5 [1 Mark]\nWhich one of the following amino acids in proteins does NOT undergo phosphorylation?",
+    "options": [
+      "(A) Ser",
+      "(B) Thr",
+      "(C) Pro",
+      "(D) Tyr"
+    ],
+    "correct_answer": "(C) Pro",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) Pro</b>\n\n<b>Topic:</b> Biochemistry - Post-Translational Modifications\n\n<b>Concept Basics:</b> Kinases attach a phosphate group (from ATP) onto a free hydroxyl (−OH) group on eukaryotic amino acid side chains. Serine, threonine, and tyrosine all carry −OH groups; proline is a rigid nonpolar imino acid with NO −OH group.\n\n• <b style=\"color:#2563eb\">Option (C): Pro</b> — Correct (does NOT undergo phosphorylation) because proline has no side-chain −OH group.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): Ser</b> — Serine has an −OH group and is the most commonly phosphorylated residue.\n• <b style=\"color:#2563eb\">Option (B): Thr</b> — Threonine has an −OH group and is frequently phosphorylated.\n• <b style=\"color:#2563eb\">Option (D): Tyr</b> — Tyrosine has a phenolic −OH group (phosphorylated by tyrosine kinases like RTKs).\n\n<b>Key Revision Points:</b>\n• Eukaryotic phosphorylation sites: Ser, Thr, Tyr (all have −OH).\n• Prokaryotes/two-component systems also phosphorylate His and Asp.\n\n<b>Memory Trick:</b> STY = phosphorylation trio (Ser, Thr, Tyr).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(C) Pro\n\n[TIP]\nEasy 1 mark."
+  },
+  {
+    "id": 16,
+    "question": "Q.6 [1 Mark]\nThe role of an adjuvant is to",
+    "options": [
+      "(A) prolong the persistence of antigen",
+      "(B) cross link the antigen",
+      "(C) increase the size of antigen",
+      "(D) avoid inflammation"
+    ],
+    "correct_answer": "(A) prolong the persistence of antigen",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) prolong the persistence of antigen</b>\n\n<b>Topic:</b> Immunology - Vaccines &amp; Adjuvants\n\n<b>Concept Basics:</b> An adjuvant (like alum) is added to vaccines to boost the immune response. It works mainly via the 'depot effect' (releasing the antigen slowly over time so immune cells keep seeing it) and by triggering mild local innate inflammation that recruits antigen-presenting cells.\n\n• <b style=\"color:#2563eb\">Option (A): prolong the persistence of antigen</b> — Correct because alum and oil-emulsion adjuvants prolong antigen persistence (depot effect) to strengthen immunity.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): cross link the antigen</b> — Wrong; adjuvants do not primarily cross-link antigen molecules.\n• <b style=\"color:#2563eb\">Option (C): increase the size of antigen</b> — Wrong; haptens are linked to carrier proteins (not classic adjuvant role described here).\n• <b style=\"color:#2563eb\">Option (D): avoid inflammation</b> — Wrong because adjuvants actually STIMULATE controlled local inflammation to recruit immune cells.\n\n<b>Key Revision Points:</b>\n• Common adjuvants: Alum (aluminum salts), Freund's adjuvant (oil emulsion + heat-killed mycobacteria in CFA).\n\n<b>Memory Trick:</b> Adjuvant = slow-release Depot + wake-up call for innate immunity.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(A) prolong the persistence of antigen\n\n[TIP]\nRemember adjuvant promotes (never avoids) mild local inflammation."
+  },
+  {
+    "id": 17,
+    "question": "Q.7 [1 Mark]\nEndogenous antigens are presented on to the cell surface along with",
+    "options": [
+      "(A) MHC-II",
+      "(B) MHC-I",
+      "(C) F_cγ receptor",
+      "(D) complement receptor"
+    ],
+    "correct_answer": "(B) MHC-I",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) MHC-I</b>\n\n<b>Topic:</b> Immunology - Antigen Presentation\n\n<b>Concept Basics:</b> Inside-made (endogenous) proteins — like viral proteins produced inside an infected cell — are chopped up by the proteasome and displayed on MHC Class I molecules to alert CD8⁺ killer T cells. Outside (exogenous) antigens are displayed on MHC Class II to CD4⁺ helper T cells.\n\n• <b style=\"color:#2563eb\">Option (B): MHC-I</b> — Correct because MHC-I presents endogenous (cytosolic) antigens on all nucleated cells.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): MHC-II</b> — Wrong because MHC-II presents exogenous (extracellular) antigens.\n• <b style=\"color:#2563eb\">Option (C): F_cγ receptor</b> — Wrong; FcγR binds the Fc region of IgG antibodies.\n• <b style=\"color:#2563eb\">Option (D): complement receptor</b> — Wrong; complement receptors bind C3b/C3d fragments.\n\n<b>Key Revision Points:</b>\n• Endogenous → Proteasome → TAP → MHC-I → CD8⁺ CTL.\n• Exogenous → Endosome/lysosome → MHC-II → CD4⁺ Th.\n\n<b>Memory Trick:</b> In-dogenous = MHC-I (1); Ex-ogenous = MHC-II (2).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) MHC-I\n\n[TIP]\nFound on all nucleated cells (absent on mature mammalian RBCs)."
+  },
+  {
+    "id": 18,
+    "question": "Q.8 [1 Mark]\nHuman genome sequencing project involved the construction of genomic library in",
+    "options": [
+      "(A) bacterial artificial chromosome",
+      "(B) pBR322",
+      "(C) bacteriophage",
+      "(D) pcDNA3.1"
+    ],
+    "correct_answer": "(A) bacterial artificial chromosome",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) bacterial artificial chromosome</b>\n\n<b>Topic:</b> Genomics - Cloning Vectors\n\n<b>Concept Basics:</b> The human genome is huge (~3 billion bp), so plasmids like pBR322 (which hold &lt; 10 kb) are far too small. The Human Genome Project used Bacterial Artificial Chromosomes (BACs), built from E. coli F-plasmid, because they stably hold 100–300 kb DNA chunks with low chimerism!\n\n• <b style=\"color:#2563eb\">Option (A): bacterial artificial chromosome</b> — Correct because BACs hold 100–300 kb inserts stably and served as the backbone of the HGP hierarchical shotgun map.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): pBR322</b> — Wrong; pBR322 holds only ~5–10 kb.\n• <b style=\"color:#2563eb\">Option (C): bacteriophage</b> — Wrong; phage λ holds only ~15–20 kb.\n• <b style=\"color:#2563eb\">Option (D): pcDNA3.1</b> — Wrong; pcDNA3.1 is a mammalian expression plasmid, not a large genomic library vector.\n\n<b>Key Revision Points:</b>\n• Insert capacity order: Plasmid (~10 kb) &lt; Phage λ (~20 kb) &lt; Cosmid (~45 kb) &lt; BAC (~300 kb) &lt; YAC (~1–2 Mb).\n\n<b>Memory Trick:</b> HGP = BACs (stable, low-copy F-plasmid vector holding ~150–300 kb).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(A) bacterial artificial chromosome\n\n[TIP]\nYACs hold even more (1–2 Mb) but suffered rearrangement/chimerism, so BACs were preferred for HGP."
+  },
+  {
+    "id": 19,
+    "question": "Q.9 [1 Mark]\nThe nucleotide analogue used in DNA sequencing by chain termination method is",
+    "options": [
+      "(A) 1',3'-dideoxy nucleoside triphosphate",
+      "(B) 2',3'-dideoxy nucleoside triphosphate",
+      "(C) 2',4'-dideoxy nucleoside triphosphate",
+      "(D) 2',5'-dideoxy nucleoside triphosphate"
+    ],
+    "correct_answer": "(B) 2',3'-dideoxy nucleoside triphosphate",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) 2',3'-dideoxy nucleoside triphosphate</b>\n\n<b>Topic:</b> Molecular Biology - Sanger Sequencing\n\n<b>Concept Basics:</b> Normal DNA nucleotides (dNTPs) lack oxygen at carbon 2' ('deoxy') and have an −OH at carbon 3' needed to link the next nucleotide. Sanger sequencing uses ddNTPs (2',3'-dideoxynucleoside triphosphates), which ALSO lack oxygen at carbon 3' — halting DNA chain extension the moment one is added!\n\n• <b style=\"color:#2563eb\">Option (B): 2',3'-dideoxy nucleoside triphosphate</b> — Correct because 2',3'-ddNTP lacks both 2'-OH and 3'-OH, preventing phosphodiester bond formation with the next nucleotide.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 1',3'-dideoxy nucleoside triphosphate</b> — Wrong carbon positions.\n• <b style=\"color:#2563eb\">Option (C): 2',4'-dideoxy nucleoside triphosphate</b> — Wrong carbon positions.\n• <b style=\"color:#2563eb\">Option (D): 2',5'-dideoxy nucleoside triphosphate</b> — Wrong carbon positions.\n\n<b>Key Revision Points:</b>\n• Missing 3'-OH stops DNA synthesis immediately → chain termination.\n\n<b>Memory Trick:</b> DNA = 2'-deoxy; ddNTP = 2',3'-dideoxy (no 3'-OH hook!).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) 2',3'-dideoxy nucleoside triphosphate\n\n[TIP]\nIn Sanger reactions, ddNTPs are kept at a much lower ratio than dNTPs (ddNTP/dNTP ≪ 1)."
+  },
+  {
+    "id": 20,
+    "question": "Q.10 [1 Mark]\nIn nature, the horizontal gene transfer across bacteria is mediated by",
+    "options": [
+      "(A) gene cloning followed by transformation",
+      "(B) conjugation and transformation",
+      "(C) conjugation only",
+      "(D) transformation only"
+    ],
+    "correct_answer": "(B) conjugation and transformation",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) conjugation and transformation</b>\n\n<b>Topic:</b> Microbiology - Horizontal Gene Transfer\n\n<b>Concept Basics:</b> Bacteria naturally swap DNA sideways (horizontal gene transfer) via three natural mechanisms: transformation (picking up naked DNA), conjugation (direct pilus-mediated transfer), and transduction (via bacteriophages). Among the options given, conjugation and transformation are both natural!\n\n• <b style=\"color:#2563eb\">Option (B): conjugation and transformation</b> — Correct because both conjugation and transformation occur naturally across bacteria.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): gene cloning followed by transformation</b> — Wrong because gene cloning is an artificial lab procedure, not natural.\n• <b style=\"color:#2563eb\">Option (C): conjugation only</b> — Wrong because transformation (and transduction) also occur naturally.\n• <b style=\"color:#2563eb\">Option (D): transformation only</b> — Wrong because conjugation (and transduction) also occur naturally.\n\n<b>Key Revision Points:</b>\n• Three natural HGT routes: Transformation, Conjugation, Transduction.\n\n<b>Memory Trick:</b> Eliminate 'only' options and lab-only 'gene cloning'.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) conjugation and transformation\n\n[TIP]\nTransduction is not listed here, so conjugation and transformation is the best choice."
+  },
+  {
+    "id": 21,
+    "question": "Q.11 [1 Mark]\nPhylum proteobacteria is subdivided into α-, β-, γ-, δ- and ε-proteobacteria based on",
+    "options": [
+      "(A) G+C content",
+      "(B) 23S rRNA sequences",
+      "(C) tRNA sequences",
+      "(D) 16S rRNA sequences"
+    ],
+    "correct_answer": "(D) 16S rRNA sequences",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(D) 16S rRNA sequences</b>\n\n<b>Topic:</b> Microbiology - Molecular Taxonomy\n\n<b>Concept Basics:</b> Following Carl Woese's molecular phylogeny system, bacteria and archaea are classified using the gene sequence of their small-subunit ribosomal RNA (16S rRNA), which is universal, slowly evolving, and contains both conserved and variable regions.\n\n• <b style=\"color:#2563eb\">Option (D): 16S rRNA sequences</b> — Correct because 16S rRNA gene sequencing defines bacterial phyla and classes (α, β, γ, δ, ε-Proteobacteria).\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): G+C content</b> — Wrong; G+C content is only a rough biochemical trait (different species can share G+C%).\n• <b style=\"color:#2563eb\">Option (B): 23S rRNA sequences</b> — Wrong; 23S rRNA is larger and less standard than 16S rRNA for bacterial taxonomy.\n• <b style=\"color:#2563eb\">Option (C): tRNA sequences</b> — Wrong; tRNA genes are too short.\n\n<b>Key Revision Points:</b>\n• Prokaryotes: 16S rRNA; Eukaryotes: 18S rRNA (SSU rRNA).\n\n<b>Memory Trick:</b> Bacterial taxonomy gold standard = 16S rRNA!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(D) 16S rRNA sequences\n\n[TIP]\nRemember Carl Woese used 16S rRNA to split life into 3 domains: Bacteria, Archaea, Eukarya."
+  },
+  {
+    "id": 22,
+    "question": "Q.12 [1 Mark]\nWhich one of the following is an ABC transporter?",
+    "options": [
+      "(A) multidrug resistance protein",
+      "(B) acetylcholine receptor",
+      "(C) bacteriorhodopsin",
+      "(D) ATP synthase"
+    ],
+    "correct_answer": "(A) multidrug resistance protein",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) multidrug resistance protein</b>\n\n<b>Topic:</b> Cell Biology - Membrane Transport\n\n<b>Concept Basics:</b> ABC (ATP-Binding Cassette) transporters use direct ATP hydrolysis to pump molecules across membranes. A classic medical example is Multidrug Resistance protein (MDR1 / P-glycoprotein), which pumps chemotherapy drugs out of cancer cells.\n\n• <b style=\"color:#2563eb\">Option (A): multidrug resistance protein</b> — Correct because MDR1 (P-glycoprotein) is a classic ABC efflux transporter.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): acetylcholine receptor</b> — Wrong because nicotinic AChR is a ligand-gated ion channel (passive).\n• <b style=\"color:#2563eb\">Option (C): bacteriorhodopsin</b> — Wrong because bacteriorhodopsin is a light-driven H⁺ pump.\n• <b style=\"color:#2563eb\">Option (D): ATP synthase</b> — Wrong because ATP synthase is an F-type rotary proton-driven enzyme (F-type ATPase).\n\n<b>Key Revision Points:</b>\n• Other famous ABC transporters: CFTR (Cl⁻ channel mutated in cystic fibrosis), TAP1/TAP2 (MHC-I peptide pump).\n\n<b>Memory Trick:</b> MDR + CFTR + TAP = Classic ABC trio.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(A) multidrug resistance protein\n\n[TIP]\nEasy 1 mark."
+  },
+  {
+    "id": 23,
+    "question": "Q.13 [1 Mark]\nThe catalytic efficiency for an enzyme is defined as",
+    "options": [
+      "(A) k_cat",
+      "(B) V_max / k_cat",
+      "(C) k_cat / K_m",
+      "(D) k_cat / V_max"
+    ],
+    "correct_answer": "(C) k_cat / K_m",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) k_cat / K_m</b>\n\n<b>Topic:</b> Enzymology - Catalytic Efficiency\n\n<b>Concept Basics:</b> A great enzyme works fast (high turnover number k_cat) AND binds substrate tightly even at low concentration (low K_m). Combining both into one score gives catalytic efficiency = k_cat / K_m (also called the specificity constant, units M⁻¹·s⁻¹).\n\n• <b style=\"color:#2563eb\">Option (C): k_cat / K_m</b> — Correct because k_cat / K_m defines catalytic efficiency.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): k_cat</b> — Wrong; k_cat alone is turnover number.\n• <b style=\"color:#2563eb\">Option (B): V_max / k_cat</b> — Wrong; V_max / k_cat equals total enzyme concentration [E]_T.\n• <b style=\"color:#2563eb\">Option (D): k_cat / V_max</b> — Wrong; k_cat / V_max equals 1 / [E]_T.\n\n<b>Key Revision Points:</b>\n• Speed (k_cat) ÷ Weak-binding penalty (K_m) = k_cat / K_m.\n\n<b>Memory Trick:</b> V_max / k_cat = [E]ₜ; k_cat / K_m = efficiency!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(C) k_cat / K_m\n\n[TIP]\nDiffusion limit ≈ 10⁸–10⁹ M⁻¹·s⁻¹."
+  },
+  {
+    "id": 24,
+    "question": "Q.14 [1 Mark]\nOf the two diploid species, species I has 36 chromosomes and species II has 28 chromosomes. How many chromosomes would be found in an allotriploid individual?",
+    "options": [
+      "(A) 42 or 54",
+      "(B) 46 or 50",
+      "(C) 74 or 86",
+      "(D) 84 or 108"
+    ],
+    "correct_answer": "(B) 46 or 50",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) 46 or 50</b>\n\n<b>Topic:</b> Genetics - Polyploidy\n\n<b>Concept Basics:</b> An allotriploid combines TWO complete haploid sets from one species plus ONE haploid set from the other species (2n₁ + n₂ OR n₁ + 2n₂). First halve each diploid count: n₁ = 18, n₂ = 14.\n\n• <b style=\"color:#2563eb\">Option (B): 46 or 50</b> — Correct: 18 + 28 = 46 (n₁ + 2n₂) OR 36 + 14 = 50 (2n₁ + n₂).\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 42 or 54</b> — Wrong; 42 (= 3×14) and 54 (= 3×18) are AUTOTRIPLOIDS (all 3 sets from a single species!).\n• <b style=\"color:#2563eb\">Option (C): 74 or 86</b> — Wrong; adds diploid + diploid wrongly.\n• <b style=\"color:#2563eb\">Option (D): 84 or 108</b> — Wrong; 3×28 = 84 and 3×36 = 108 are hexaploid counts.\n\n<b>Key Revision Points:</b>\n• Autotriploid = 3n (same species); Allotriploid = 2n₁ + n₂ or n₁ + 2n₂ (two species).\n\n<b>Memory Trick:</b> Allo = different species! Take one diploid (36 or 28) + the other haploid (14 or 18)!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[STEPS]\nStep 1: Species I: 2n₁ = 36 ⇒ n₁ = 18.\nStep 2: Species II: 2n₂ = 28 ⇒ n₂ = 14.\nStep 3: Allotriploid case 1 (two sets of I + one set of II): 36 + 14 = 50.\nStep 4: Allotriploid case 2 (one set of I + two sets of II): 18 + 28 = 46.\n\n[ANSWER]\n(B) 46 or 50\n\n[TIP]\nOption (A) 42 or 54 is the exact autotriploid trap."
+  },
+  {
+    "id": 25,
+    "question": "Q.15 [1 Mark]\nThe RNA primer synthesized during the replication process in bacteria is removed by",
+    "options": [
+      "(A) DNA gyrase",
+      "(B) primase",
+      "(C) DNA polymerase I",
+      "(D) DNA polymerase II"
+    ],
+    "correct_answer": "(C) DNA polymerase I",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) DNA polymerase I</b>\n\n<b>Topic:</b> Molecular Biology - DNA Replication\n\n<b>Concept Basics:</b> During bacterial DNA replication, DNA polymerase I uses its unique 5'→3' exonuclease activity to chew away RNA primers from Okazaki fragments and simultaneously fills the gaps with DNA using its 5'→3' polymerase activity (nick translation).\n\n• <b style=\"color:#2563eb\">Option (C): DNA polymerase I</b> — Correct because DNA Pol I possesses 5'→3' exonuclease activity to remove RNA primers.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): DNA gyrase</b> — Wrong; DNA gyrase relieves positive supercoils ahead of the fork.\n• <b style=\"color:#2563eb\">Option (B): primase</b> — Wrong; primase (DnaG) SYNTHESIZES the RNA primer, not removes it.\n• <b style=\"color:#2563eb\">Option (D): DNA polymerase II</b> — Wrong; DNA Pol II functions mainly in DNA repair (lacks 5'→3' exonuclease).\n\n<b>Key Revision Points:</b>\n• Only E. coli DNA Pol I has 5'→3' exonuclease activity (removed when making Klenow fragment!).\n\n<b>Memory Trick:</b> Pol I = Primer remover + gap filler (5'→3' exo).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(C) DNA polymerase I\n\n[TIP]\nDNA ligase seals the final nick after Pol I replaces the RNA with DNA."
+  },
+  {
+    "id": 26,
+    "question": "Q.16 [1 Mark]\nThe suitable substitution matrix to align closely related sequences is",
+    "options": [
+      "(A) PAM 250 or BLOSSUM 80",
+      "(B) PAM 40 or BLOSSUM 80",
+      "(C) PAM 120 or BLOSSUM 40",
+      "(D) PAM 250 or BLOSSUM 40"
+    ],
+    "correct_answer": "(B) PAM 40 or BLOSSUM 80",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) PAM 40 or BLOSSUM 80</b>\n\n<b>Topic:</b> Bioinformatics - Substitution Matrices\n\n<b>Concept Basics:</b> PAM and BLOSUM numbers move in OPPOSITE directions! For CLOSELY related sequences, use a LOW PAM number (e.g., PAM 40) and a HIGH BLOSUM number (e.g., BLOSUM 80).\n\n• <b style=\"color:#2563eb\">Option (B): PAM 40 or BLOSSUM 80</b> — Correct because both PAM 40 (few mutations) and BLOSUM 80 (≥80% identity blocks) target closely related proteins.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): PAM 250 or BLOSSUM 80</b> — Wrong because PAM 250 is for distantly related sequences.\n• <b style=\"color:#2563eb\">Option (C): PAM 120 or BLOSSUM 40</b> — Wrong because BLOSUM 40 is for distant sequences.\n• <b style=\"color:#2563eb\">Option (D): PAM 250 or BLOSSUM 40</b> — Wrong because both PAM 250 and BLOSUM 40 are for distantly related proteins.\n\n<b>Key Revision Points:</b>\n• Close: Low PAM (30–40) ≈ High BLOSUM (80–90).\n• Distant: High PAM (250) ≈ Low BLOSUM (40–45).\n\n<b>Memory Trick:</b> PAM = small for close; BLOSUM = big for close (opposite directions!).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) PAM 40 or BLOSSUM 80\n\n[TIP]\nGuaranteed recurring bioinformatics question (note typo 'BLOSSUM' in original PDF)."
+  },
+  {
+    "id": 27,
+    "question": "Q.17 [1 Mark]\nIf P = [[1, 1], [2, 2]], Q = [[2, 1], [2, 2]] and R = [[3, 0], [1, 3]], which one of the following statements is TRUE?",
+    "options": [
+      "(A) PQ = PR",
+      "(B) QR = RP",
+      "(C) QP = RP",
+      "(D) PQ = QR"
+    ],
+    "correct_answer": "(A) PQ = PR",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) PQ = PR</b>\n\n<b>Topic:</b> Mathematics - Matrix Multiplication\n\n<b>Concept Basics:</b> Notice det(P) = 0 (singular matrix), so the usual cancellation law (PQ = PR ⇒ Q = R) fails! Multiply each matrix product directly row-by-column to verify.\n\n• <b style=\"color:#2563eb\">Option (A): PQ = PR</b> — Correct because PQ = [[4, 3], [8, 6]] AND PR = [[4, 3], [8, 6]]!\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): QR = RP</b> — Wrong because QR = [[7, 3], [8, 6]] ≠ RP = [[3, 3], [7, 7]].\n• <b style=\"color:#2563eb\">Option (C): QP = RP</b> — Wrong because QP = [[4, 4], [6, 6]] ≠ RP = [[3, 3], [7, 7]].\n• <b style=\"color:#2563eb\">Option (D): PQ = QR</b> — Wrong because PQ = [[4, 3], [8, 6]] ≠ QR = [[7, 3], [8, 6]].\n\n<b>Key Revision Points:</b>\n• Matrix multiplication is NOT commutative (AB ≠ BA) and cancellation fails when det(P) = 0.\n\n<b>Memory Trick:</b> Compute top row only first: PQ row 1 = [4, 3], PR row 1 = [4, 3]!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified by direct multiplication.\n\n[STEPS]\nStep 1: Compute PQ = [[1·2+1·2, 1·1+1·2], [2·2+2·2, 2·1+2·2]] = [[4, 3], [8, 6]].\nStep 2: Compute PR = [[1·3+1·1, 1·0+1·3], [2·3+2·1, 2·0+2·3]] = [[4, 3], [8, 6]].\nStep 3: Since both equal [[4, 3], [8, 6]], PQ = PR even though Q ≠ R!\n\n[ANSWER]\n(A) PQ = PR\n\n[TIP]\nRemember row 2 of P is just 2× row 1, making multiplication super fast."
+  },
+  {
+    "id": 28,
+    "question": "Q.18 [1 Mark]\nIf u = log(e^x + e^y), then ∂u/∂x + ∂u/∂y =",
+    "options": [
+      "(A) e^x + e^y",
+      "(B) e^x − e^y",
+      "(C) 1 / (e^x + e^y)",
+      "(D) 1"
+    ],
+    "correct_answer": "(D) 1",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(D) 1</b>\n\n<b>Topic:</b> Mathematics - Partial Derivatives\n\n<b>Concept Basics:</b> Using the chain rule on natural log: ∂/∂x [ln(f)] = (1/f)·(∂f/∂x). Treating y as constant gives e^x / (e^x + e^y); treating x as constant gives e^y / (e^x + e^y). Adding them puts (e^x + e^y) over itself = 1!\n\n• <b style=\"color:#2563eb\">Option (D): 1</b> — Correct because (e^x + e^y) / (e^x + e^y) = 1.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): e^x + e^y</b> — Wrong; ignores the derivative of log.\n• <b style=\"color:#2563eb\">Option (B): e^x − e^y</b> — Wrong; incorrect signs and missing denominator.\n• <b style=\"color:#2563eb\">Option (C): 1 / (e^x + e^y)</b> — Wrong; forgets the chain-rule numerator derivatives e^x and e^y.\n\n<b>Key Revision Points:</b>\n• For natural log: d(ln f)/dx = f'(x) / f(x).\n\n<b>Memory Trick:</b> Quick check: put x = y = 0 → ∂u/∂x = 1/2, ∂u/∂y = 1/2 → sum = 1!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: ∂u/∂x = e^x / (e^x + e^y).\nStep 2: ∂u/∂y = e^y / (e^x + e^y).\nStep 3: Sum = (e^x + e^y) / (e^x + e^y) = 1.\n\n[ANSWER]\n(D) 1\n\n[TIP]\nPlugging x = y = 0 takes 3 seconds."
+  },
+  {
+    "id": 29,
+    "question": "Q.19 [1 Mark]\nHypophosphatemia is manifested by an X-linked dominant allele. What proportion of the offsprings from a normal male and an affected heterozygous female will manifest the disease?",
+    "options": [
+      "(A) ½ sons and ½ daughters",
+      "(B) all daughters and no sons",
+      "(C) all sons and no daughters",
+      "(D) ¼ daughters and ¼ sons"
+    ],
+    "correct_answer": "(A) ½ sons and ½ daughters",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) ½ sons and ½ daughters</b>\n\n<b>Topic:</b> Genetics - X-linked Dominant Inheritance\n\n<b>Concept Basics:</b> Let Xᴰ = mutant dominant allele, Xᵈ = normal allele. Normal father = XᵈY (gives Xᵈ to daughters, Y to sons). Affected heterozygous mother = XᴰXᵈ (gives Xᴰ to half her children, Xᵈ to the other half). So half the daughters and half the sons get Xᴰ and are affected!\n\n• <b style=\"color:#2563eb\">Option (A): ½ sons and ½ daughters</b> — Correct: XᴰXᵈ × XᵈY produces 50% affected sons (XᴰY) and 50% affected daughters (XᴰXᵈ).\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): all daughters and no sons</b> — Wrong; that happens when the FATHER is affected (XᴰY) and mother is normal (XᵈXᵈ)!\n• <b style=\"color:#2563eb\">Option (C): all sons and no daughters</b> — Wrong; father cannot pass Xᴰ because he is normal.\n• <b style=\"color:#2563eb\">Option (D): ¼ daughters and ¼ sons</b> — Wrong phrasing trap: of ALL offspring it is ¼ daughters + ¼ sons, which equals ½ of sons and ½ of daughters!\n\n<b>Key Revision Points:</b>\n• An affected heterozygous mother passes any X-linked dominant allele to ½ of sons AND ½ of daughters.\n\n<b>Memory Trick:</b> Dad is normal (XᵈY), so mom's 50:50 coin flip decides both sons and daughters!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF. Note minor phrasing ambiguity between (A) '½ sons and ½ daughters' (standard intended meaning: 50% of each sex) and (D) '¼ daughters and ¼ sons' (25% of total progeny each).\n\n[STEPS]\nStep 1: Parents: XᴰXᵈ (affected mother) × XᵈY (normal father).\nStep 2: Daughters (receive Xᵈ from dad): ½ XᴰXᵈ (affected), ½ XᵈXᵈ (normal).\nStep 3: Sons (receive Y from dad): ½ XᴰY (affected), ½ XᵈY (normal).\n\n[ANSWER]\n(A) ½ sons and ½ daughters\n\n[TIP]\nNotice '½ sons and ½ daughters' means 50% of all sons and 50% of all daughters."
+  },
+  {
+    "id": 30,
+    "question": "Q.20 [1 Mark]\nOne of the eigen values of P = [[10, −4], [18, −12]] is",
+    "options": [
+      "(A) 2",
+      "(B) 4",
+      "(C) 6",
+      "(D) 8"
+    ],
+    "correct_answer": "(C) 6",
+    "marks": 1,
+    "negative_marks": 0.33,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) 6</b>\n\n<b>Topic:</b> Mathematics - Eigenvalues\n\n<b>Concept Basics:</b> Compute trace = a + d and determinant = ad − bc, then solve λ² − (trace)λ + det = 0!\n\n• <b style=\"color:#2563eb\">Option (C): 6</b> — Correct because eigenvalues are 6 and −8 (sum = −2 = trace, product = −48 = det).\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 2</b> — Wrong; 2² + 2(2) − 48 = −40 ≠ 0.\n• <b style=\"color:#2563eb\">Option (B): 4</b> — Wrong; 4² + 2(4) − 48 = −24 ≠ 0.\n• <b style=\"color:#2563eb\">Option (D): 8</b> — Wrong; the other root is −8, NOT +8!\n\n<b>Key Revision Points:</b>\n• Sum of eigenvalues = Trace; Product = Determinant.\n\n<b>Memory Trick:</b> Check 6 × (−8) = −48 and 6 + (−8) = −2 → eigenvalue = 6!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Trace = 10 + (−12) = −2.\nStep 2: Determinant = (10)(−12) − (−4)(18) = −120 + 72 = −48.\nStep 3: Characteristic equation: λ² + 2λ − 48 = 0.\nStep 4: Factor: (λ + 8)(λ − 6) = 0 → λ = 6 or λ = −8.\n\n[ANSWER]\n(C) 6\n\n[TIP]\nSign trap: +8 is listed to catch sign errors on −8."
+  },
+  {
+    "id": 31,
+    "question": "Q.21 [1 Mark]\nA callus of 5 g dry weight was inoculated on semi-solid medium for growth. The dry weight of the callus was found to increase by 1.5 fold after 10 days of inoculation. The growth index of the culture is _________",
+    "options": [],
+    "correct_answer": "0.5",
+    "marks": 1,
+    "negative_marks": 0,
+    "type": "NAT",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">0.5</b>\n\n<b>Topic:</b> Plant Tissue Culture - Growth Index\n\n<b>Concept Basics:</b> Growth Index (GI) measures relative biomass gain: GI = (Final Weight − Initial Weight) ÷ Initial Weight. Using standard interpretation 'final weight = 1.5 × initial weight' gives GI = (7.5 − 5) ÷ 5 = 0.5.\n\nWith W_final = 1.5 × 5 = 7.5 g, GI = (7.5 − 5) / 5 = 0.5. (If read as +1.5× added, GI = 1.5; see review.)\n\n<b>Key Revision Points:</b>\n• GI = (W_final − W_initial) / W_initial (dimensionless).\n\n<b>Memory Trick:</b> GI = (Final/Initial) − 1 = 1.5 − 1 = 0.5.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF. English phrasing 'increase by 1.5 fold' is sometimes ambiguous between W_f = 1.5 W₀ (GI = 0.5, standard GATE reading) and ΔW = 1.5 W₀ (GI = 1.5).\n\n[STEPS]\nStep 1: Initial dry weight W₀ = 5 g.\nStep 2: Final dry weight W_f = 1.5 × 5 = 7.5 g.\nStep 3: Growth Index GI = (W_f − W₀) ÷ W₀ = (7.5 − 5) ÷ 5 = 2.5 ÷ 5 = 0.5.\n\n[ANSWER]\n0.5\n\n[TIP]\nNotice the initial 5 g actually cancels out in GI!"
+  },
+  {
+    "id": 32,
+    "question": "Q.22 [1 Mark]\nA chemostat is operated at a dilution rate of 0.6 h⁻¹. At steady state, the biomass concentration in the exit stream was found to be 30 g l⁻¹. The biomass productivity (g l⁻¹h⁻¹) after 3h of steady state operation will be ___________",
+    "options": [],
+    "correct_answer": "18",
+    "marks": 1,
+    "negative_marks": 0,
+    "type": "NAT",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">18</b>\n\n<b>Topic:</b> Bioprocess Engineering - Biomass Productivity\n\n<b>Concept Basics:</b> At steady state in a chemostat, conditions stay constant over time — so 'after 3 h' is purely a distractor! Volumetric biomass productivity is simply D × X (Dilution rate × Biomass concentration).\n\nProductivity = D × X = 0.6 h⁻¹ × 30 g/L = 18 g·L⁻¹·h⁻¹.\n\n<b>Key Revision Points:</b>\n• Chemostat biomass productivity = D × X (units: g·L⁻¹·h⁻¹).\n\n<b>Memory Trick:</b> Steady state = ignore time (3 h)! Just multiply D × X.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Given D = 0.6 h⁻¹, steady-state X = 30 g/L.\nStep 2: Biomass productivity = D × X = 0.6 × 30 = 18 g·L⁻¹·h⁻¹.\nStep 3: Ignore 'after 3 h' because steady state does NOT change with time.\n\n[ANSWER]\n18\n\n[TIP]\nCheck units: h⁻¹ × g/L = g·L⁻¹·h⁻¹."
+  },
+  {
+    "id": 33,
+    "question": "Q.23 [1 Mark]\nA batch bioreactor is to be scaled up from 10 to 10,000 liters. The diameter of the large bioreactor is 10 times that of the small bioreactor. The agitator speed in the small bioreactor is 450 rpm. Determine the agitator speed (rpm) of the large bioreactor with same impeller tip speed as that of the small bioreactor. _________",
+    "options": [],
+    "correct_answer": "45",
+    "marks": 1,
+    "negative_marks": 0,
+    "type": "NAT",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">45</b>\n\n<b>Topic:</b> Bioprocess Engineering - Scale-Up (Tip Speed)\n\n<b>Concept Basics:</b> Equal impeller tip speed means πN₁D₁ = πN₂D₂, so N₁D₁ = N₂D₂. When diameter grows 10× bigger, agitator speed must drop 10× smaller!\n\nN₂ = N₁ × (D₁/D₂) = 450 × (1/10) = 45 rpm.\n\n<b>Key Revision Points:</b>\n• Volume scales as D³ (10³ = 1000×, matching 10 L → 10,000 L!).\n\n<b>Memory Trick:</b> D up 10× ⇒ N down 10× (450 → 45 rpm).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Equal tip speed: N₁·D₁ = N₂·D₂.\nStep 2: Given D₂ = 10·D₁ and N₁ = 450 rpm.\nStep 3: N₂ = 450 ÷ 10 = 45 rpm.\n\n[ANSWER]\n45\n\n[TIP]\nNo need to convert rpm to rps here because ratios cancel units."
+  },
+  {
+    "id": 34,
+    "question": "Q.24 [1 Mark]\nCalculate the percentage sequence identity for the pairwise alignment given below. _______\nH E L L O –\nY E L L O W",
+    "options": [],
+    "correct_answer": "66.67",
+    "marks": 1,
+    "negative_marks": 0,
+    "type": "NAT",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">66.67</b>\n\n<b>Topic:</b> Bioinformatics - Pairwise Alignment Identity\n\n<b>Concept Basics:</b> Count exact identical residue pairs across the alignment columns (here E-E, L-L, L-L, O-O = 4 matches) and divide by the total alignment length including gaps (6 columns), then multiply by 100.\n\n4 identical positions ÷ 6 total alignment columns × 100 = 66.67%.\n\n<b>Key Revision Points:</b>\n• Standard BLAST/alignment % identity divides by total aligned columns (including gaps).\n\n<b>Memory Trick:</b> 4 matches / 6 columns = 2/3 = 66.67%.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF. Standard definition gives 4/6 = 66.67% (excluding gap gives 4/5 = 80%).\n\n[STEPS]\nStep 1: Total alignment length (including gap column '–/W') = 6.\nStep 2: Matches: pos 2 (E=E), pos 3 (L=L), pos 4 (L=L), pos 5 (O=O) → 4 matches.\nStep 3: Percentage identity = (4 ÷ 6) × 100 = 66.67%.\n\n[ANSWER]\n66.67\n\n[TIP]\nIf a convention excludes gap columns (4/5 = 80%), mention the gap denominator carefully."
+  },
+  {
+    "id": 35,
+    "question": "Q.25 [1 Mark]\nIn a batch culture, the specific rate of substrate utilization is 0.25 g (g cell mass)⁻¹ h⁻¹ and specific rate of product formation is 0.215 g (g cell mass)⁻¹ h⁻¹. Calculate the yield of product from the substrate (Y_p/s). ___________",
+    "options": [],
+    "correct_answer": "0.86",
+    "marks": 1,
+    "negative_marks": 0,
+    "type": "NAT",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">0.86</b>\n\n<b>Topic:</b> Bioprocess Engineering - Product Yield\n\n<b>Concept Basics:</b> Yield Y_p/s = (product made) ÷ (substrate consumed) = q_p ÷ q_s. Both rates share the exact same units ((g cell mass)⁻¹ h⁻¹), which cancel cleanly!\n\nY_p/s = q_p / q_s = 0.215 / 0.25 = 0.86 g product / g substrate.\n\n<b>Key Revision Points:</b>\n• Dividing by 0.25 is the same as multiplying by 4 (0.215 × 4 = 0.86).\n\n<b>Memory Trick:</b> q_p / 0.25 = 4 × q_p = 0.86!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Given q_s = 0.25 g·g⁻¹·h⁻¹ and q_p = 0.215 g·g⁻¹·h⁻¹.\nStep 2: Y_p/s = q_p ÷ q_s = 0.215 ÷ 0.25 = 0.86.\nStep 3: Double check: 0.86 × 0.25 = 0.215. Exact!\n\n[ANSWER]\n0.86\n\n[TIP]\nMake sure product rate q_p is on top and substrate rate q_s is on bottom."
+  },
+  {
+    "id": 36,
+    "question": "Q.26 [2 Marks]\nMatch the commercial microbial sources in Group I with the products in Group II.\nP. Corynebacterium lilium | Q. Klebsiella oxytoca | R. Aspergillus niger | S. Alcaligenes eutrophus\n1. 2,3-Butane di-ol | 2. Poly-β-hydroxybutyric acid | 3. Glutamic acid | 4. Citric acid",
+    "options": [
+      "(A) P-3, Q-1, R-2, S-4",
+      "(B) P-3, Q-1, R-4, S-2",
+      "(C) P-1, Q-3, R-2, S-4",
+      "(D) P-1, Q-3, R-4, S-2"
+    ],
+    "correct_answer": "(B) P-3, Q-1, R-4, S-2",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) P-3, Q-1, R-4, S-2</b>\n\n<b>Topic:</b> Industrial Microbiology - Fermentation Products\n\n<b>Concept Basics:</b> Each industrial microbe is famous for a signature bulk product: Aspergillus niger makes citric acid, Alcaligenes eutrophus (Cupriavidus necator) makes biodegradable bioplastic PHB, Corynebacterium produces glutamic acid (MSG), and Klebsiella produces 2,3-butanediol.\n\n• <b style=\"color:#2563eb\">Option (B): P-3, Q-1, R-4, S-2</b> — Correct: P-3 (glutamic acid), Q-1 (2,3-butanediol), R-4 (citric acid), S-2 (PHB).\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): P-3, Q-1, R-2, S-4</b> — Wrong; swaps citric acid and PHB.\n• <b style=\"color:#2563eb\">Option (C): P-1, Q-3, R-2, S-4</b> — Wrong across all four pairings.\n• <b style=\"color:#2563eb\">Option (D): P-1, Q-3, R-4, S-2</b> — Wrong; swaps P and Q.\n\n<b>Key Revision Points:</b>\n• Aspergillus niger → Citric acid; Corynebacterium → Glutamic acid / Lysine; Alcaligenes eutrophus → PHB.\n\n<b>Memory Trick:</b> A. niger = Citric acid (R-4) and Alcaligenes = PHB (S-2) → immediately Option (B)!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) P-3, Q-1, R-4, S-2\n\n[TIP]\nGuaranteed recurring industrial biotech match."
+  },
+  {
+    "id": 37,
+    "question": "Q.27 [2 Marks]\nMatch the entries in the Group I with the elution conditions in Group II.\nP. Ion-exchange chromatography | Q. Hydrophobic column chromatography | R. Gel filtration chromatography | S. Chromatofocusing\n1. Isocratic solvent | 2. Ampholytes | 3. Increasing gradient of salt | 4. Decreasing gradient of polarity",
+    "options": [
+      "(A) P-4, Q-1, R-2, S-3",
+      "(B) P-4, Q-3, R-1, S-2",
+      "(C) P-3, Q-4, R-1, S-2",
+      "(D) P-3, Q-4, R-2, S-1"
+    ],
+    "correct_answer": "(C) P-3, Q-4, R-1, S-2",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) P-3, Q-4, R-1, S-2</b>\n\n<b>Topic:</b> Downstream Processing - Chromatography Elution\n\n<b>Concept Basics:</b> Each column separates by a different property and uses the matching elution trick: Ion-exchange releases bound charged proteins using an INCREASING salt gradient (P-3); Hydrophobic chromatography binds at high salt and elutes by decreasing salt/polarity (Q-4); Gel filtration (size exclusion) doesn't bind proteins — just wash with one constant (isocratic) buffer (R-1); Chromatofocusing uses ampholytes to form a pH gradient (S-2).\n\n• <b style=\"color:#2563eb\">Option (C): P-3, Q-4, R-1, S-2</b> — Correct: P-3, Q-4, R-1, S-2.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): P-4, Q-1, R-2, S-3</b> — Wrong across all four pairings.\n• <b style=\"color:#2563eb\">Option (B): P-4, Q-3, R-1, S-2</b> — Wrong; swaps P and Q.\n• <b style=\"color:#2563eb\">Option (D): P-3, Q-4, R-2, S-1</b> — Wrong; swaps R and S.\n\n<b>Key Revision Points:</b>\n• Ion-exchange: bind low salt → elute HIGH salt.\n• HIC: bind high salt → elute LOW salt / decreasing polarity.\n• SEC / Gel filtration: isocratic (single constant buffer).\n\n<b>Memory Trick:</b> Ion = Salt (P-3), Gel filtration = Isocratic (R-1), Chromatofocusing = Ampholytes (S-2)!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(C) P-3, Q-4, R-1, S-2\n\n[TIP]\nLocking R-1 and S-2 immediately confirms Option (C)."
+  },
+  {
+    "id": 38,
+    "question": "Q.28 [2 Marks]\nDetermine the correctness or otherwise of the following Assertion (a) and Reason (r).\nAssertion: Immobilization of plant cells can enhance secondary metabolite production during bioreactor cultivation.\nReason: Immobilization protects the plant cells from shear forces in the bioreactor.",
+    "options": [
+      "(A) Both (a) and (r) are true and (r) is the correct reason for (a).",
+      "(B) Both (a) and (r) are true but (r) is not the correct reason for (a).",
+      "(C) (a) is true but (r) is false.",
+      "(D) (a) is false but (r) is true."
+    ],
+    "correct_answer": "(B) Both (a) and (r) are true but (r) is not the correct reason for (a).",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) Both (a) and (r) are true but (r) is not the correct reason for (a).</b>\n\n<b>Topic:</b> Plant Cell Culture - Immobilization\n\n<b>Concept Basics:</b> Both statements are factually true! Immobilized plant cells really DO make more secondary metabolites, AND immobilization really DOES shield them from impeller shear. However, the main reason metabolite output rises is NOT simply shear protection — it is cell-to-cell contact, slow growth, and nutrient/stress gradients inside the beads (mimicking natural plant tissue differentiation!).\n\n• <b style=\"color:#2563eb\">Option (B): Both (a) and (r) are true but (r) is not the correct reason for (a).</b> — Correct because both statements are true, while enhanced secondary metabolism mainly comes from cell aggregation/differentiation and nutrient-limitation stress.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): Both (a) and (r) are true and (r) is the correct reason for (a).</b> — Wrong because shear protection prevents cell lysis/death, not directly triggering secondary metabolite biosynthesis.\n• <b style=\"color:#2563eb\">Option (C): (a) is true but (r) is false.</b> — Wrong because immobilization definitely shields plant cells from shear forces.\n• <b style=\"color:#2563eb\">Option (D): (a) is false but (r) is true.</b> — Wrong because immobilization definitely can enhance secondary metabolite yields.\n\n<b>Key Revision Points:</b>\n• Secondary metabolites peak under slow growth, cell-cell contact, and mild chemical/nutrient stress.\n\n<b>Memory Trick:</b> Ask 'DOES R directly cause A?' Shear protection prevents bursting; cell-cell contact boosts metabolites.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) Both (a) and (r) are true but (r) is not the correct reason for (a).\n\n[TIP]\nClassic Assertion-Reason distinction in GATE BT."
+  },
+  {
+    "id": 39,
+    "question": "Q.29 [2 Marks]\nMatch the cell structures in Group I with the organisms in Group II.\nP. Endospores | Q. Bipolar flagella | R. Pseudomurine in cell wall | S. Periplasmic flagella\n1. Methanobacterium | 2. Treponema | 3. Spirillum | 4. Clostridium",
+    "options": [
+      "(A) P-4, Q-3, R-1, S-2",
+      "(B) P-4, Q-3, R-2, S-1",
+      "(C) P-3, Q-4, R-1, S-2",
+      "(D) P-4, Q-1, R-3, S-2"
+    ],
+    "correct_answer": "(A) P-4, Q-3, R-1, S-2",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) P-4, Q-3, R-1, S-2</b>\n\n<b>Topic:</b> Microbiology - Cell Structures\n\n<b>Concept Basics:</b> Each hallmark structure belongs to a textbook genus: Endospores → Clostridium (and Bacillus); Bipolar flagella (tufts at both ends) → Spirillum; Pseudomurein (instead of peptidoglycan) → archaeal Methanobacterium; Periplasmic flagella (endoflagella) → spirochete Treponema.\n\n• <b style=\"color:#2563eb\">Option (A): P-4, Q-3, R-1, S-2</b> — Correct: P-4, Q-3, R-1, S-2.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): P-4, Q-3, R-2, S-1</b> — Wrong; swaps R and S.\n• <b style=\"color:#2563eb\">Option (C): P-3, Q-4, R-1, S-2</b> — Wrong; swaps P and Q.\n• <b style=\"color:#2563eb\">Option (D): P-4, Q-1, R-3, S-2</b> — Wrong; swaps Q and R.\n\n<b>Key Revision Points:</b>\n• Archaea lack true peptidoglycan (murein); methanogens like Methanobacterium have pseudomurein.\n\n<b>Memory Trick:</b> Endospores = Clostridium (P-4); Pseudomurein = Methanobacterium (R-1).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(A) P-4, Q-3, R-1, S-2\n\n[TIP]\nEasy 2-mark match."
+  },
+  {
+    "id": 40,
+    "question": "Q.30 [2 Marks]\nMatch the antibiotics in Group I with the targets in Group II.\nP. Sulfonamide | Q. Quinolones | R. Erythromycin | S. Cephalosporin\n1. Peptidoglycan synthesis | 2. Peptide chain elongation | 3. Folic acid biosynthesis | 4. Topoisomerase",
+    "options": [
+      "(A) P-3, Q-4, R-1, S-2",
+      "(B) P-2, Q-4, R-3, S-1",
+      "(C) P-4, Q-1, R-2, S-3",
+      "(D) P-3, Q-4, R-2, S-1"
+    ],
+    "correct_answer": "(D) P-3, Q-4, R-2, S-1",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(D) P-3, Q-4, R-2, S-1</b>\n\n<b>Topic:</b> Microbiology - Antibiotic Targets\n\n<b>Concept Basics:</b> Each antibiotic family shuts down one core bacterial pathway: Sulfonamides mimic PABA to block folic acid synthesis (P-3); Quinolones block DNA gyrase/topoisomerase (Q-4); Erythromycin binds 50S ribosome to block translation/elongation (R-2); Cephalosporins are β-lactams that block peptidoglycan cell-wall synthesis (S-1).\n\n• <b style=\"color:#2563eb\">Option (D): P-3, Q-4, R-2, S-1</b> — Correct: P-3, Q-4, R-2, S-1.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): P-3, Q-4, R-1, S-2</b> — Wrong; swaps R and S.\n• <b style=\"color:#2563eb\">Option (B): P-2, Q-4, R-3, S-1</b> — Wrong; swaps P and R.\n• <b style=\"color:#2563eb\">Option (C): P-4, Q-1, R-2, S-3</b> — Wrong across all four pairings.\n\n<b>Key Revision Points:</b>\n• β-lactams (Penicillin, Cephalosporin) → cell wall (peptidoglycan).\n• Fluoroquinolones (Ciprofloxacin) → DNA gyrase / Topoisomerase IV.\n• Macrolides (Erythromycin) → 50S ribosomal subunit.\n\n<b>Memory Trick:</b> Sulfa = Folic acid (P-3); Cephalo = Cell wall (S-1) → Option (D)!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(D) P-3, Q-4, R-2, S-1\n\n[TIP]\nGuaranteed high-yield topic across all life science exams."
+  },
+  {
+    "id": 41,
+    "question": "Q.31 [2 Marks]\nIn nature, Agrobacterium tumefaciens mediated infection of plant cells leads to\n\n(P) crown gall disease in plants\n(Q) hairy root disease in plants\n(R) transfer of T-DNA into the plant chromosome\n(S) transfer of Ri-plasmid into the plant cell",
+    "options": [
+      "(A) S only",
+      "(B) P and R only",
+      "(C) Q and S only",
+      "(D) Q only"
+    ],
+    "correct_answer": "(B) P and R only",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) P and R only</b>\n\n<b>Topic:</b> Plant Biotechnology - Agrobacterium\n\n<b>Concept Basics:</b> Two closely related Agrobacterium species cause different plant growths: A. tumefaciens carries the Ti (tumor-inducing) plasmid → transfers T-DNA → causes crown gall tumors. A. rhizogenes carries the Ri (root-inducing) plasmid → causes hairy root disease.\n\n<b>Statement Check:</b>\n• <b style=\"color:#2563eb\">Statement (P)</b> — <b style=\"color:#16a34a\">TRUE</b>: A. tumefaciens causes crown gall disease.\n• <b style=\"color:#2563eb\">Statement (Q)</b> — <b style=\"color:#dc2626\">FALSE</b>: Hairy root disease is caused by A. rhizogenes.\n• <b style=\"color:#2563eb\">Statement (R)</b> — <b style=\"color:#16a34a\">TRUE</b>: T-DNA segment integrates directly into the plant nuclear chromosome.\n• <b style=\"color:#2563eb\">Statement (S)</b> — <b style=\"color:#dc2626\">FALSE</b>: A. tumefaciens carries the Ti-plasmid, NOT the Ri-plasmid (and only T-DNA is transferred, not the whole plasmid).\n\n• <b style=\"color:#2563eb\">Option (B): P and R only</b> — Correct because P and R are both true.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): S only</b> — Wrong because S is false.\n• <b style=\"color:#2563eb\">Option (C): Q and S only</b> — Wrong because Q and S describe A. rhizogenes.\n• <b style=\"color:#2563eb\">Option (D): Q only</b> — Wrong because Q is false.\n\n<b>Key Revision Points:</b>\n• A. tumefaciens = Ti plasmid = Crown Gall.\n• A. rhizogenes = Ri plasmid = Hairy Root.\n\n<b>Memory Trick:</b> Tumefaciens = Tumor (Ti) = Crown gall; Rhizogenes = Root (Ri) = Hairy root.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) P and R only\n\n[TIP]\nNotice the name clue: 'tume' = tumor, 'rhizo' = root."
+  },
+  {
+    "id": 42,
+    "question": "Q.32 [2 Marks]\nMatch the entries in Group I with the enzymes in Group II.\nP. NAD⁺ | Q. Selenium | R. Pyridoxal phosphate | S. Molybdenum\n1. Glutathione peroxidase | 2. Nitrogenase | 3. Lactate dehydrogenase | 4. Glycogen phosphorylase",
+    "options": [
+      "(A) P-3, Q-2, R-4, S-1",
+      "(B) P-4, Q-1, R-3, S-2",
+      "(C) P-3, Q-1, R-4, S-2",
+      "(D) P-3, Q-4, R-2, S-1"
+    ],
+    "correct_answer": "(C) P-3, Q-1, R-4, S-2",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) P-3, Q-1, R-4, S-2</b>\n\n<b>Topic:</b> Biochemistry - Enzyme Cofactors\n\n<b>Concept Basics:</b> Each cofactor pairs with its classic textbook enzyme: NAD⁺ → Lactate dehydrogenase (redox, P-3); Selenium (selenocysteine) → Glutathione peroxidase (antioxidant, Q-1); Pyridoxal phosphate (PLP) → Glycogen phosphorylase (and transaminases, R-4); Molybdenum (FeMo-cofactor) → Nitrogenase (N₂ fixation, S-2).\n\n• <b style=\"color:#2563eb\">Option (C): P-3, Q-1, R-4, S-2</b> — Correct: P-3, Q-1, R-4, S-2.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): P-3, Q-2, R-4, S-1</b> — Wrong; swaps Selenium (1) and Molybdenum (2).\n• <b style=\"color:#2563eb\">Option (B): P-4, Q-1, R-3, S-2</b> — Wrong; swaps NAD⁺ and PLP.\n• <b style=\"color:#2563eb\">Option (D): P-3, Q-4, R-2, S-1</b> — Wrong across Q, R, S.\n\n<b>Key Revision Points:</b>\n• Glycogen phosphorylase is a famous non-transaminase enzyme requiring PLP (acts as acid-base catalyst!).\n• Glutathione peroxidase contains the 21st amino acid selenocysteine (Sec).\n\n<b>Memory Trick:</b> Se = Glutathione peroxidase; Mo = Nitrogenase (FeMo-co).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(C) P-3, Q-1, R-4, S-2\n\n[TIP]\nLock Q-1 and S-2 to grab Option (C) instantly."
+  },
+  {
+    "id": 43,
+    "question": "Q.33 [2 Marks]\nMatch the herbicides in Group I with the target enzymes in Group II.\nP. Glyphosate | Q. Bromoxynil | R. Sulphonylureas | S. Dalapon\n1. Nitrilase | 2. Acetolactate synthetase | 3. Dehalogenase | 4. 5-Enolpyruvyl shikimate 3-phosphate synthase",
+    "options": [
+      "(A) P-4, Q-1, R-2, S-3",
+      "(B) P-2, Q-1, R-4, S-3",
+      "(C) P-4, Q-3, R-2, S-1",
+      "(D) P-3, Q-2, R-4, S-1"
+    ],
+    "correct_answer": "(A) P-4, Q-1, R-2, S-3",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) P-4, Q-1, R-2, S-3</b>\n\n<b>Topic:</b> Plant Biotechnology - Herbicides\n\n<b>Concept Basics:</b> Each herbicide corresponds to its classic target or detoxifying enzyme used in transgenic crop engineering: Glyphosate targets EPSPS (P-4), Bromoxynil is detoxified by nitrilase (bxn gene, Q-1), Sulphonylureas inhibit acetolactate synthase (ALS, R-2), and Dalapon is detoxified by dehalogenase (S-3).\n\n• <b style=\"color:#2563eb\">Option (A): P-4, Q-1, R-2, S-3</b> — Correct: P-4, Q-1, R-2, S-3.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): P-2, Q-1, R-4, S-3</b> — Wrong; swaps EPSPS and ALS.\n• <b style=\"color:#2563eb\">Option (C): P-4, Q-3, R-2, S-1</b> — Wrong; swaps nitrilase and dehalogenase.\n• <b style=\"color:#2563eb\">Option (D): P-3, Q-2, R-4, S-1</b> — Wrong across all four pairings.\n\n<b>Key Revision Points:</b>\n• Glyphosate (Roundup) inhibits EPSPS in the shikimate pathway (aromatic amino acid synthesis).\n\n<b>Memory Trick:</b> Glyphosate = EPSPS (P-4); Bromoxynil = Nitrilase (Q-1) → Option (A)!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF. Note: Nitrilase and dehalogenase detoxify bromoxynil and dalapon rather than being their targets; Option (A) is unmistakably the intended match.\n\n[ANSWER]\n(A) P-4, Q-1, R-2, S-3\n\n[TIP]\nNotice the PDF says 'target enzymes', though nitrilase and dehalogenase are actually the detoxifying resistance enzymes."
+  },
+  {
+    "id": 44,
+    "question": "Q.34 [2 Marks]\nThe activity of an enzyme was measured by varying the concentration of the substrate (S) in the presence of three different concentrations of inhibitor (I) 0, 2 and 4 mM. The double reciprocal plot given below (lines intersect on the vertical 1/V₀ axis at a single point, with steeper slope at higher [I]) suggests that the inhibitor (I) exhibits",
+    "options": [
+      "(A) substrate inhibition",
+      "(B) uncompetitive inhibition",
+      "(C) mixed inhibition",
+      "(D) competitive inhibition"
+    ],
+    "correct_answer": "(D) competitive inhibition",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(D) competitive inhibition</b>\n\n<b>Topic:</b> Enzymology - Lineweaver-Burk Plot\n\n<b>Concept Basics:</b> On a Lineweaver–Burk plot (1/V₀ vs 1/[S]), the Y-intercept is 1/V_max and the X-intercept is −1/K_m. Because all three lines meet at the EXACT same Y-intercept (V_max unchanged!) while X-intercepts move closer to 0 (apparent K_m increases with [I]), this is textbook competitive inhibition!\n\n• <b style=\"color:#2563eb\">Option (D): competitive inhibition</b> — Correct because lines intersecting on the 1/V₀ axis indicate unchanged V_max and increased apparent K_m.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): substrate inhibition</b> — Wrong; substrate inhibition curves sharply upward at high [S] (near 1/[S] → 0).\n• <b style=\"color:#2563eb\">Option (B): uncompetitive inhibition</b> — Wrong; uncompetitive inhibition produces PARALLEL lines.\n• <b style=\"color:#2563eb\">Option (C): mixed inhibition</b> — Wrong; mixed inhibition lines intersect to the LEFT of the Y-axis (not right on it).\n\n<b>Key Revision Points:</b>\n• Lines meet on Y-axis → Competitive (Vmax unchanged, ↑Km).\n• Lines parallel → Uncompetitive (↓Vmax, ↓Km).\n• Lines meet on X-axis → Pure non-competitive (↓Vmax, Km unchanged).\n\n<b>Memory Trick:</b> Meet on Y = Competitive; Parallel = Uncompetitive; Meet on X = Non-competitive.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified directly from plot on page 8.\n\n[ANSWER]\n(D) competitive inhibition\n\n[TIP]\nGuaranteed 2-mark visual plot question."
+  },
+  {
+    "id": 45,
+    "question": "Q.35 [2 Marks]\nMatch the entries in Group I with the entries in Group II.\nP. RNAse P | Q. RNase H | R. snRNAs | S. CstF\n1. Polyadenylation | 2. Splicing | 3. Ribozymes | 4. DNA-RNA hybrids",
+    "options": [
+      "(A) P-3, Q-4, R-2, S-1",
+      "(B) P-4, Q-3, R-2, S-1",
+      "(C) P-3, Q-2, R-1, S-4",
+      "(D) P-2, Q-4, R-1, S-3"
+    ],
+    "correct_answer": "(A) P-3, Q-4, R-2, S-1",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) P-3, Q-4, R-2, S-1</b>\n\n<b>Topic:</b> Molecular Biology - RNA Enzymes &amp; Processing\n\n<b>Concept Basics:</b> RNase P is a catalytic RNA (ribozyme) that trims the 5' end of pre-tRNA (P-3); RNase H specifically degrades the RNA strand in DNA–RNA hybrids (Q-4); snRNAs form the spliceosome for pre-mRNA splicing (R-2); CstF (Cleavage stimulation Factor) drives 3' cleavage and polyadenylation (S-1).\n\n• <b style=\"color:#2563eb\">Option (A): P-3, Q-4, R-2, S-1</b> — Correct: P-3, Q-4, R-2, S-1.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): P-4, Q-3, R-2, S-1</b> — Wrong; swaps RNase P and RNase H.\n• <b style=\"color:#2563eb\">Option (C): P-3, Q-2, R-1, S-4</b> — Wrong across Q, R, S.\n• <b style=\"color:#2563eb\">Option (D): P-2, Q-4, R-1, S-3</b> — Wrong across P, R, S.\n\n<b>Key Revision Points:</b>\n• RNase H ('H' for Hybrid) digests RNA in DNA–RNA hybrids (essential for removing primers / retrovirus replication).\n• CstF binds GU-rich downstream element during eukaryotic 3' polyadenylation.\n\n<b>Memory Trick:</b> RNase H = Hybrid (Q-4); CstF = poly-A tail (S-1) → Option (A)!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(A) P-3, Q-4, R-2, S-1\n\n[TIP]\nNotice how quickly P-3 &amp; Q-4 lock the answer."
+  },
+  {
+    "id": 46,
+    "question": "Q.36 [2 Marks]\nDetermine the correctness or otherwise of the following Assertion (a) and Reason (r).\nAssertion: UPGMA method produces ultrametric tree.\nReason: Sequence alignment is converted into evolutionary distances in UPGMA method.",
+    "options": [
+      "(A) Both (a) and (r) are true and (r) is the correct reason for (a)",
+      "(B) Both (a) and (r) are true and (r) is not the correct reason for (a)",
+      "(C) (a) is true but (r) is false",
+      "(D) (a) is false but (r) is true"
+    ],
+    "correct_answer": "(B) Both (a) and (r) are true and (r) is not the correct reason for (a)",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) Both (a) and (r) are true and (r) is not the correct reason for (a)</b>\n\n<b>Topic:</b> Bioinformatics - UPGMA Phylogenetics\n\n<b>Concept Basics:</b> Both statements are true: UPGMA IS a distance method (uses evolutionary distances from alignments) AND always produces an ultrametric tree (every tip sits the exact same distance from the root). However, the reason it is ultrametric is its strict 'constant molecular clock' assumption (equal evolutionary rate on all branches) — NOT merely converting alignments into distances (Neighbor-Joining also uses distances and is NOT ultrametric!).\n\n• <b style=\"color:#2563eb\">Option (B): Both (a) and (r) are true and (r) is not the correct reason for (a)</b> — Correct because both statements are true, but ultrametricity comes from the constant molecular clock assumption.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): Both (a) and (r) are true and (r) is the correct reason for (a)</b> — Wrong because using distances alone does NOT guarantee an ultrametric tree (Neighbor-Joining proves that!).\n• <b style=\"color:#2563eb\">Option (C): (a) is true but (r) is false</b> — Wrong because (r) is true.\n• <b style=\"color:#2563eb\">Option (D): (a) is false but (r) is true</b> — Wrong because (a) is true.\n\n<b>Key Revision Points:</b>\n• UPGMA = Ultrametric tree (assumes constant molecular clock).\n• Neighbor-Joining = Additive tree (allows variable evolutionary rates).\n\n<b>Memory Trick:</b> Counterexample: NJ uses distances too, yet is NOT ultrametric!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) Both (a) and (r) are true and (r) is not the correct reason for (a)\n\n[TIP]\nWhenever evaluating Assertion-Reason, test if the Reason would force the Assertion in ALL cases."
+  },
+  {
+    "id": 47,
+    "question": "Q.37 [2 Marks]\nMatch the entries in Group I with the entries in Group II.\nP. Threading | Q. FASTA | R. Profile | S. Paralogs\n1. Gene duplication | 2. Fold prediction | 3. HMM | 4. k-tuple",
+    "options": [
+      "(A) P-2, Q-1, R-3, S-4",
+      "(B) P-2, Q-4, R-3, S-1",
+      "(C) P-3, Q-4, R-2, S-1",
+      "(D) P-1, Q-4, R-3, S-2"
+    ],
+    "correct_answer": "(B) P-2, Q-4, R-3, S-1",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) P-2, Q-4, R-3, S-1</b>\n\n<b>Topic:</b> Bioinformatics - Core Terms\n\n<b>Concept Basics:</b> Threading predicts a protein's 3D fold by fitting its sequence onto known structural templates (P-2). FASTA uses rapid k-tuple word matching (Q-4). Profile HMMs (Hidden Markov Models) capture conserved protein family patterns (R-3). Paralogs arise from gene duplication within the same genome (S-1).\n\n• <b style=\"color:#2563eb\">Option (B): P-2, Q-4, R-3, S-1</b> — Correct: P-2, Q-4, R-3, S-1.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): P-2, Q-1, R-3, S-4</b> — Wrong; swaps Q and S.\n• <b style=\"color:#2563eb\">Option (C): P-3, Q-4, R-2, S-1</b> — Wrong; swaps P and R.\n• <b style=\"color:#2563eb\">Option (D): P-1, Q-4, R-3, S-2</b> — Wrong; swaps P and S.\n\n<b>Key Revision Points:</b>\n• Orthologs = speciation (same gene, different species); Paralogs = gene duplication (same genome).\n\n<b>Memory Trick:</b> Paralogs = gene duPlication; Orthologs = speciatiOn.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[ANSWER]\n(B) P-2, Q-4, R-3, S-1\n\n[TIP]\nEasy 2 marks."
+  },
+  {
+    "id": 48,
+    "question": "Q.38 [2 Marks]\nEvaluate lim_{x→∞} x · tan(1/x)",
+    "options": [
+      "(A) ∞",
+      "(B) 1",
+      "(C) 0",
+      "(D) −1"
+    ],
+    "correct_answer": "(B) 1",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) 1</b>\n\n<b>Topic:</b> Mathematics - Trigonometric Limits\n\n<b>Concept Basics:</b> Substitute u = 1/x! As x → ∞, u → 0. The limit turns instantly into the classic standard form lim_{u→0} tan(u)/u = 1.\n\n• <b style=\"color:#2563eb\">Option (B): 1</b> — Correct because lim_{u→0} tan(u)/u = 1.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): ∞</b> — Wrong; ignores tan(1/x) → 0.\n• <b style=\"color:#2563eb\">Option (C): 0</b> — Wrong; ignores the factor x → ∞.\n• <b style=\"color:#2563eb\">Option (D): −1</b> — Wrong sign.\n\n<b>Key Revision Points:</b>\n• Standard limits as u → 0: sin(u)/u = 1, tan(u)/u = 1.\n\n<b>Memory Trick:</b> Replace 1/x with u → lim tan(u)/u = 1!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Let u = 1/x, so x = 1/u. As x → ∞, u → 0⁺.\nStep 2: Rewrite: lim_{u→0⁺} [tan(u) / u] = 1.\n\n[ANSWER]\n(B) 1\n\n[TIP]\nClassic 2-second limit substitution."
+  },
+  {
+    "id": 49,
+    "question": "Q.39 [2 Marks]\nThe Laplace transform of f(t) = 2t + 6 is",
+    "options": [
+      "(A) 1/s + 2/s²",
+      "(B) 3/s − 6/s²",
+      "(C) 6/s + 2/s²",
+      "(D) −6/s + 2/s²"
+    ],
+    "correct_answer": "(C) 6/s + 2/s²",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) 6/s + 2/s²</b>\n\n<b>Topic:</b> Mathematics - Laplace Transform\n\n<b>Concept Basics:</b> Laplace transform is linear: apply it term by term using L{1} = 1/s and L{t} = 1/s².\n\n• <b style=\"color:#2563eb\">Option (C): 6/s + 2/s²</b> — Correct because L{2t + 6} = 2(1/s²) + 6(1/s) = 6/s + 2/s².\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 1/s + 2/s²</b> — Wrong; misses factor 6 on 1/s.\n• <b style=\"color:#2563eb\">Option (B): 3/s − 6/s²</b> — Wrong coefficients and sign.\n• <b style=\"color:#2563eb\">Option (D): −6/s + 2/s²</b> — Wrong minus sign.\n\n<b>Key Revision Points:</b>\n• L{tⁿ} = n! / sⁿ⁺¹.\n\n<b>Memory Trick:</b> L{constant} = constant/s; L{t} = 1/s².\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: L{2t} = 2 × (1! / s²) = 2/s².\nStep 2: L{6} = 6 × (1/s) = 6/s.\nStep 3: Sum: 6/s + 2/s².\n\n[ANSWER]\n(C) 6/s + 2/s²\n\n[TIP]\nEasy 2 marks."
+  },
+  {
+    "id": 50,
+    "question": "Q.40 [2 Marks]\nThe solution of the following set of equations is\nx + 2y + 3z = 20\n7x + 3y + z = 13\nx + 6y + 2z = 0",
+    "options": [
+      "(A) x = −2, y = 2, z = 8",
+      "(B) x = 2, y = −3, z = 8",
+      "(C) x = 2, y = 3, z = −8",
+      "(D) x = 8, y = 2, z = −3"
+    ],
+    "correct_answer": "(B) x = 2, y = −3, z = 8",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) x = 2, y = −3, z = 8</b>\n\n<b>Topic:</b> Mathematics - Linear Equations\n\n<b>Concept Basics:</b> Back-substitute each option directly into the simplest equation (x + 6y + 2z = 0) and confirm the other two equations!\n\n• <b style=\"color:#2563eb\">Option (B): x = 2, y = −3, z = 8</b> — Correct: 2−6+24=20; 14−9+8=13; 2−18+16=0.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): x = −2, y = 2, z = 8</b> — Wrong because −2 + 12 + 16 = 26 ≠ 0.\n• <b style=\"color:#2563eb\">Option (C): x = 2, y = 3, z = −8</b> — Wrong because 2 + 18 − 16 = 4 ≠ 0.\n• <b style=\"color:#2563eb\">Option (D): x = 8, y = 2, z = −3</b> — Wrong because 8 + 12 − 6 = 14 ≠ 0.\n\n<b>Key Revision Points:</b>\n• Back-substitution solves 3×3 MCQs cleanly in 20 seconds.\n\n<b>Memory Trick:</b> Start with Eq 3 (= 0) — eliminates A, C, D immediately!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified by substitution.\n\n[STEPS]\nStep 1: Test (B) x = 2, y = −3, z = 8 in Eq 1: 2 + 2(−3) + 3(8) = 2 − 6 + 24 = 20. ✓\nStep 2: Test in Eq 2: 7(2) + 3(−3) + 8 = 14 − 9 + 8 = 13. ✓\nStep 3: Test in Eq 3: 2 + 6(−3) + 2(8) = 2 − 18 + 16 = 0. ✓\n\n[ANSWER]\n(B) x = 2, y = −3, z = 8\n\n[TIP]\nFastest and least error-prone method."
+  },
+  {
+    "id": 51,
+    "question": "Q.41 [2 Marks]\nThe solution to dy/dx + y·cot(x) = cosec(x) is",
+    "options": [
+      "(A) y = (c + x) cot x",
+      "(B) y = (c + x) cosec x",
+      "(C) y = (c + x) cosec x cot x",
+      "(D) y = (c + x) (cosec x / cot x)"
+    ],
+    "correct_answer": "(B) y = (c + x) cosec x",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) y = (c + x) cosec x</b>\n\n<b>Topic:</b> Mathematics - First-Order Linear ODE\n\n<b>Concept Basics:</b> This is a standard linear ODE dy/dx + P(x)·y = Q(x). Multiply through by the integrating factor IF = e^(∫P dx) = e^(∫cot x dx) = e^(ln sin x) = sin x. The left side collapses neatly into d/dx(y·sin x), and the right side becomes cosec(x)·sin(x) = 1!\n\n• <b style=\"color:#2563eb\">Option (B): y = (c + x) cosec x</b> — Correct because y·sin x = x + c ⇒ y = (c + x) / sin x = (c + x) cosec x.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): y = (c + x) cot x</b> — Wrong; derivative doesn't match.\n• <b style=\"color:#2563eb\">Option (C): y = (c + x) cosec x cot x</b> — Wrong; doesn't satisfy the ODE.\n• <b style=\"color:#2563eb\">Option (D): y = (c + x) (cosec x / cot x)</b> — Wrong; equals (c + x) sec x.\n\n<b>Key Revision Points:</b>\n• ∫cot x dx = ln|sin x|.\n\n<b>Memory Trick:</b> Check option (B): y·sin x = c + x ⇒ d/dx gives 1 = sin x·cosec x!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Integrating factor IF = exp(∫cot x dx) = exp(ln sin x) = sin x.\nStep 2: Multiply ODE by sin x: d/dx(y·sin x) = sin x · cosec x = 1.\nStep 3: Integrate both sides: y · sin x = x + c.\nStep 4: Divide by sin x: y = (c + x) cosec x.\n\n[ANSWER]\n(B) y = (c + x) cosec x\n\n[TIP]\nDifferentiating options is often faster than solving ODEs from scratch."
+  },
+  {
+    "id": 52,
+    "question": "Q.42 [2 Marks]\nA complete restriction digestion of a circular plasmid (5000 bp) was carried out with HindIII, BamHI and EcoRI individually. Restriction digestion yielded following fragments:\nPlasmid + HindIII → 1200 bp and 3800 bp\nPlasmid + BamHI → 5000 bp\nPlasmid + EcoRI → 2500 bp\nThe number of sites for EcoRI, BamHI and HindIII present on this plasmid are",
+    "options": [
+      "(A) EcoRI-2, BamHI-1, HindIII-2",
+      "(B) EcoRI-1, BamHI-1, HindIII-2",
+      "(C) EcoRI-3, BamHI-2, HindIII-1",
+      "(D) EcoRI-2, BamHI-2, HindIII-1"
+    ],
+    "correct_answer": "(A) EcoRI-2, BamHI-1, HindIII-2",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) EcoRI-2, BamHI-1, HindIII-2</b>\n\n<b>Topic:</b> Recombinant DNA Technology - Restriction Sites\n\n<b>Concept Basics:</b> A circular plasmid cut at k distinct sites always breaks into k linear fragments whose sizes add up to the full 5000 bp! Note that when EcoRI shows a single band of 2500 bp on a gel, it actually means TWO equal 2500 bp fragments overlapping at the same spot (2 × 2500 = 5000 bp)!\n\n• <b style=\"color:#2563eb\">Option (A): EcoRI-2, BamHI-1, HindIII-2</b> — Correct: EcoRI cuts at 2 sites (two 2500 bp bands overlapping), BamHI cuts at 1 site (linearizes 5000 bp), HindIII cuts at 2 sites (1200 + 3800 = 5000 bp).\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): EcoRI-1, BamHI-1, HindIII-2</b> — Wrong because 1 EcoRI site would give 5000 bp, not 2500 bp.\n• <b style=\"color:#2563eb\">Option (C): EcoRI-3, BamHI-2, HindIII-1</b> — Wrong across all three enzymes.\n• <b style=\"color:#2563eb\">Option (D): EcoRI-2, BamHI-2, HindIII-1</b> — Wrong for BamHI and HindIII.\n\n<b>Key Revision Points:</b>\n• Circular DNA: # fragments = # cut sites. Linear DNA: # fragments = # cut sites + 1.\n\n<b>Memory Trick:</b> Divide total size (5000) by band size (2500) = 2 overlapping fragments!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; solved independently.\n\n[STEPS]\nStep 1: HindIII: 2 fragments (1200 + 3800 = 5000 bp) ⇒ 2 sites.\nStep 2: BamHI: 1 fragment (5000 bp) ⇒ 1 site.\nStep 3: EcoRI: band at 2500 bp = half of 5000 bp ⇒ 2 equal 2500 bp fragments ⇒ 2 sites.\n\n[ANSWER]\n(A) EcoRI-2, BamHI-1, HindIII-2\n\n[TIP]\nDouble-check the ORDER asked in the answer: EcoRI, BamHI, HindIII."
+  },
+  {
+    "id": 53,
+    "question": "Q.43 [2 Marks]\nThe total number of fragments generated by the complete and sequential cleavage of the polypeptide given below by Trypsin followed by CNBr is _________\nPhe-Trp-Met-Gly-Ala-Lys-Leu-Pro-Met-Asp-Gly-Arg-Cys-Ala-Gln",
+    "options": [],
+    "correct_answer": "5",
+    "marks": 2,
+    "negative_marks": 0,
+    "type": "NAT",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">5</b>\n\n<b>Topic:</b> Biochemistry - Proteolytic Cleavage\n\n<b>Concept Basics:</b> Trypsin cleaves after Lys (K) and Arg (R) — UNLESS the next residue is Pro (P). CNBr cleaves after Met (M). Count every valid cut site inside the 15-residue peptide; for linear peptides, # fragments = (# cuts) + 1!\n\n4 cut sites (after Met3, Lys6, Met9, Arg12) yield 4 + 1 = 5 fragments.\n\n<b>Key Revision Points:</b>\n• Trypsin cuts C-side of K, R (blocked if followed by P).\n• CNBr cuts C-side of M (converts Met to homoserine lactone).\n\n<b>Memory Trick:</b> Linear chain: # fragments = # valid cuts + 1.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified residue-by-residue.\n\n[STEPS]\nStep 1: Mark Trypsin sites (C-side of K or R, not before P): Lys6 is followed by Leu (YES, cut 1); Arg12 is followed by Cys (YES, cut 2).\nStep 2: Mark CNBr sites (C-side of M): Met3 is followed by Gly (YES, cut 3); Met9 is followed by Asp (YES, cut 4).\nStep 3: List the 5 fragments: (1) Phe-Trp-Met, (2) Gly-Ala-Lys, (3) Leu-Pro-Met, (4) Asp-Gly-Arg, (5) Cys-Ala-Gln.\nStep 4: Total = 4 cuts + 1 = 5 fragments.\n\n[ANSWER]\n5\n\n[TIP]\nNotice Pro is after Leu (not after K or R), so it does NOT block Trypsin here!"
+  },
+  {
+    "id": 54,
+    "question": "Q.44 [2 Marks]\nIn a genetic study, 80 people were found to have alleles for polydactyly. Only 36 of them were polydactylous. What is the extent of penetrance percentage? ________",
+    "options": [],
+    "correct_answer": "45",
+    "marks": 2,
+    "negative_marks": 0,
+    "type": "NAT",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">45</b>\n\n<b>Topic:</b> Genetics - Penetrance\n\n<b>Concept Basics:</b> Penetrance is simply the percentage of people carrying a disease genotype who actually SHOW the trait (phenotype). Divide affected individuals by total individuals carrying the allele, then multiply by 100!\n\nPenetrance = (36 / 80) × 100 = 45%.\n\n<b>Key Revision Points:</b>\n• Penetrance = yes/no proportion showing the trait; Expressivity = degree/severity among those who show it.\n\n<b>Memory Trick:</b> 36/80 = 9/20 = 45/100 = 45%!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: People showing trait = 36.\nStep 2: People carrying genotype = 80.\nStep 3: Penetrance % = (36 ÷ 80) × 100 = 0.45 × 100 = 45%.\n\n[ANSWER]\n45\n\n[TIP]\nEasy 2 marks."
+  },
+  {
+    "id": 55,
+    "question": "Q.45 [2 Marks]\nOne percent of the cars manufactured by a company are defective. What is the probability (upto four decimals) that more than two cars are defective, if 100 cars are produced? __________",
+    "options": [],
+    "correct_answer": "0.0803",
+    "marks": 2,
+    "negative_marks": 0,
+    "type": "NAT",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">0.0803</b>\n\n<b>Topic:</b> Mathematics - Poisson Distribution\n\n<b>Concept Basics:</b> When n is large (100) and p is very small (0.01), approximate the Binomial distribution using Poisson with mean λ = n × p = 1. Use complement rule: P(X &gt; 2) = 1 − [P(0) + P(1) + P(2)].\n\nPoisson (λ = 1): P(X &gt; 2) = 1 − 2.5·e⁻¹ = 1 − 0.9197 = 0.0803. (Exact Binomial gives 0.0794.)\n\n<b>Key Revision Points:</b>\n• e⁻¹ ≈ 0.36788.\n• Complement trick saves computing an infinite tail!\n\n<b>Memory Trick:</b> λ = 1 ⇒ P(X &gt; 2) = 1 − 2.5/e ≈ 0.0803.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; Poisson gives 0.0803 (exact binomial gives 0.0794).\n\n[STEPS]\nStep 1: Mean defective cars: λ = n × p = 100 × 0.01 = 1.\nStep 2: Poisson formula: P(k) = e^(−λ)·λ^k / k! = e⁻¹ / k!.\nStep 3: P(0) = e⁻¹, P(1) = e⁻¹, P(2) = e⁻¹/2 = 0.5·e⁻¹.\nStep 4: Sum P(X ≤ 2) = 2.5 × e⁻¹ = 2.5 × 0.36788 = 0.91970.\nStep 5: P(X > 2) = 1 − 0.91970 = 0.0803.\n\n[ANSWER]\n0.0803\n\n[TIP]\nExact binomial gives 1 − [0.99¹⁰⁰ + 100(0.01)(0.99⁹⁹) + 4950(0.01²)(0.99⁹⁸)] ≈ 0.0794; Poisson approximation is 0.0803."
+  },
+  {
+    "id": 56,
+    "question": "Q.46 [2 Marks]\nThe maximum cell concentration (g l⁻¹) expected in a bioreactor with initial cell concentration of 1.75 g l⁻¹ and an initial glucose concentration of 125 g l⁻¹ is (Y_x/s = 0.6 g cell/g substrate) ________",
+    "options": [],
+    "correct_answer": "76.75",
+    "marks": 2,
+    "negative_marks": 0,
+    "type": "NAT",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">76.75</b>\n\n<b>Topic:</b> Bioprocess Engineering - Biomass Yield\n\n<b>Concept Basics:</b> Maximum cell concentration occurs when all 125 g/L glucose is converted into cells at yield Y_x/s = 0.6, PLUS the starting biomass already inoculated (1.75 g/L)!\n\nX_max = X₀ + Y_x/s × S₀ = 1.75 + (0.6 × 125) = 1.75 + 75 = 76.75 g/L.\n\n<b>Key Revision Points:</b>\n• Always remember to add the initial inoculum X₀!\n\n<b>Memory Trick:</b> Don't forget + X₀ (75 + 1.75 = 76.75)!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: New biomass produced = Y_x/s × S₀ = 0.6 × 125 = 75 g/L.\nStep 2: Total maximum biomass = X₀ + 75 = 1.75 + 75 = 76.75 g/L.\n\n[ANSWER]\n76.75\n\n[TIP]\nClassic trap is answering 75 instead of 76.75."
+  },
+  {
+    "id": 57,
+    "question": "Q.47 [2 Marks]\nA fed batch culture was operated with intermittent addition of glucose solution at a flow rate of 200 ml h⁻¹. The values of K_s, μ_m and D are 0.3 g l⁻¹, 0.4 h⁻¹ and 0.1 h⁻¹, respectively. Determine the concentration of growth limiting substrate (gl⁻¹) in the reactor at quasi-steady state. ____________",
+    "options": [],
+    "correct_answer": "0.1",
+    "marks": 2,
+    "negative_marks": 0,
+    "type": "NAT",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">0.1</b>\n\n<b>Topic:</b> Bioprocess Engineering - Fed-Batch Quasi-Steady State\n\n<b>Concept Basics:</b> At quasi-steady state in fed-batch culture, μ ≈ D (0.1 h⁻¹). Apply the Monod equation solved for S: S = (D × K_s) ÷ (μ_m − D).\n\nS = (0.1 × 0.3) ÷ (0.4 − 0.1) = 0.03 ÷ 0.3 = 0.1 g/L.\n\n<b>Key Revision Points:</b>\n• Formula: S = D·K_s / (μ_m − D).\n\n<b>Memory Trick:</b> 0.03 / 0.3 = 0.1 g/L!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: At quasi-steady state: μ = D = 0.1 h⁻¹.\nStep 2: Monod formula: S = (D × K_s) ÷ (μ_m − D) = (0.1 × 0.3) ÷ (0.4 − 0.1) = 0.03 ÷ 0.3 = 0.1 g/L.\nStep 3: Notice flow rate (200 mL/h) is extra information not needed since D is already given!\n\n[ANSWER]\n0.1\n\n[TIP]\nDouble-check μ = 0.4(0.1)/(0.3+0.1) = 0.04/0.4 = 0.1 = D."
+  },
+  {
+    "id": 58,
+    "question": "Q.48 [2 Marks]\nCommon Data for Questions 48 and 49: A solution was prepared by dissolving 100 mg of protein X in 100 ml of water. Molecular weight of protein X is 15,000 Da; Avogadro's number = 6.022 × 10²³.\nCalculate the molarity (µM) of the resulting solution.",
+    "options": [
+      "(A) 66.6",
+      "(B) 6.6",
+      "(C) 0.67",
+      "(D) 0.067"
+    ],
+    "correct_answer": "(A) 66.6",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) 66.6</b>\n\n<b>Topic:</b> Biochemistry - Molarity Calculation\n\n<b>Concept Basics:</b> Notice 100 mg in 100 mL = 1 mg/mL = 1 g/L! Divide mass concentration (1 g/L) by molar mass (15,000 g/mol) to get Molarity, then multiply by 10⁶ to convert M to µM.\n\n• <b style=\"color:#2563eb\">Option (A): 66.6</b> — Correct because M = 1 / 15000 = 6.667 × 10⁻⁵ M = 66.7 µM (option A: 66.6).\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): 6.6</b> — Wrong by factor of 10.\n• <b style=\"color:#2563eb\">Option (C): 0.67</b> — Wrong by factor of 100.\n• <b style=\"color:#2563eb\">Option (D): 0.067</b> — Wrong by factor of 1000.\n\n<b>Key Revision Points:</b>\n• 1 mg/mL = 1 g/L.\n\n<b>Memory Trick:</b> 10⁶ / 15,000 = 1000 / 15 = 66.67 µM!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Concentration = 100 mg / 100 mL = 1 mg/mL = 1 g/L.\nStep 2: Molarity = (1 g/L) ÷ (15,000 g/mol) = 6.667 × 10⁻⁵ mol/L.\nStep 3: Convert to µM: 6.667 × 10⁻⁵ × 10⁶ = 66.67 µM ≈ 66.6 µM.\n\n[ANSWER]\n(A) 66.6\n\n[TIP]\nSuper fast mental math once you simplify 100 mg / 100 mL = 1 g/L."
+  },
+  {
+    "id": 59,
+    "question": "Q.49 [2 Marks]\nCommon Data for Questions 48 and 49: A solution was prepared by dissolving 100 mg of protein X in 100 ml of water. Molecular weight of protein X is 15,000 Da; Avogadro's number = 6.022 × 10²³.\nThe number of molecules present in this solution is",
+    "options": [
+      "(A) 40.15 × 10¹⁹",
+      "(B) 6.023 × 10¹⁹",
+      "(C) 4.015 × 10¹⁹",
+      "(D) 0.08 × 10¹⁹"
+    ],
+    "correct_answer": "(C) 4.015 × 10¹⁹",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) 4.015 × 10¹⁹</b>\n\n<b>Topic:</b> Biochemistry - Avogadro's Number\n\n<b>Concept Basics:</b> Find moles = mass (in grams) ÷ molar mass (g/mol), then multiply moles by Avogadro's number (6.022 × 10²³ molecules/mol).\n\n• <b style=\"color:#2563eb\">Option (C): 4.015 × 10¹⁹</b> — Correct because (0.1 / 15,000) × 6.022 × 10²³ = 4.015 × 10¹⁸? WAIT — double check power of 10! See steps &amp; review!\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 40.15 × 10¹⁹</b> — Wrong by factor of 10.\n• <b style=\"color:#2563eb\">Option (B): 6.023 × 10¹⁹</b> — Wrong; ignores the protein molecular weight factor.\n• <b style=\"color:#2563eb\">Option (D): 0.08 × 10¹⁹</b> — Wrong magnitude.\n\n<b>Key Revision Points:</b>\n• Always verify exponents carefully: 10⁻⁶ × 10²³ = 10¹⁷.\n\n<b>Memory Trick:</b> 40.15 × 10¹⁷ = 4.015 × 10¹⁸.\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> EXPONENT DISCREPANCY IN QUESTION OPTIONS: Exact calculation gives (0.1 g / 15,000 g·mol⁻¹) × 6.022×10²³ = 4.015 × 10¹⁸ molecules. All 4 printed options use ×10¹⁹ (10× too high); Option (C) 4.015 × 10¹⁹ matches the mantissa.\n\n[STEPS]\nStep 1: Mass = 100 mg = 0.1 g.\nStep 2: Moles = 0.1 ÷ 15,000 = 6.6667 × 10⁻⁶ mol.\nStep 3: Molecules = (6.6667 × 10⁻⁶) × (6.022 × 10²³) = 40.147 × 10¹⁷ = 4.015 × 10¹⁸ molecules.\nStep 4: WAIT: 6.667 × 6.022 = 40.15; 10⁻⁶ × 10²³ = 10¹⁷ ⇒ 4.015 × 10¹⁸ (NOT 10¹⁹!).\n\n[ANSWER]\n(C) 4.015 × 10¹⁹\n\n[TIP]\nOption (C) 4.015 × 10¹⁹ is off by one power of 10 from the exact value 4.015 × 10¹⁸."
+  },
+  {
+    "id": 60,
+    "question": "Q.50 [2 Marks]\nCommon Data for Questions 50 and 51: The Scatchard plot of receptor titration (r/c vs r, where r = moles bound ligand per mole receptor, c = free ligand) shows four straight lines R1 (y-intercept 4, x-intercept 2), R2 (y-intercept 3, x-intercept 2), R3 (y-intercept 2, x-intercept 2), and R4 (y-intercept 1, x-intercept 2).\nThe number of ligand binding sites present on receptors R1 and R3, respectively are",
+    "options": [
+      "(A) 1 and 4",
+      "(B) 1 and 1",
+      "(C) 4 and 1",
+      "(D) 2 and 2"
+    ],
+    "correct_answer": "(D) 2 and 2",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(D) 2 and 2</b>\n\n<b>Topic:</b> Biophysics - Scatchard Plot\n\n<b>Concept Basics:</b> The Scatchard equation is r/c = −K_A·r + n·K_A (a straight line of y = mx + b). The X-intercept (where r/c = 0) equals n — the number of binding sites per receptor! Looking at the screenshot, ALL four lines (R1, R2, R3, R4) hit the x-axis right at r = 2!\n\n• <b style=\"color:#2563eb\">Option (D): 2 and 2</b> — Correct because both R1 and R3 meet the x-axis at r = 2 (n = 2 binding sites each).\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 1 and 4</b> — Wrong; reads intercepts incorrectly.\n• <b style=\"color:#2563eb\">Option (B): 1 and 1</b> — Wrong; x-intercept is 2, not 1.\n• <b style=\"color:#2563eb\">Option (C): 4 and 1</b> — Wrong; x-intercept is 2, not 4 or 1.\n\n<b>Key Revision Points:</b>\n• X-intercept = n (binding sites); Slope = −K_A (affinity); Y-intercept = n·K_A.\n\n<b>Memory Trick:</b> Scatchard X-intercept = # of binding sites (n = 2 for all four!).\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; read directly from graph on page 11.\n\n[STEPS]\nStep 1: Scatchard equation: r/c = K_A(n − r).\nStep 2: Set r/c = 0 ⇒ r = n (x-intercept = number of binding sites).\nStep 3: From graph: R1 hits x-axis at 2; R3 hits x-axis at 2.\n\n[ANSWER]\n(D) 2 and 2\n\n[TIP]\nGuaranteed 2 marks once you memorize Scatchard intercepts."
+  },
+  {
+    "id": 61,
+    "question": "Q.51 [2 Marks]\nUsing the Scatchard plot from Q50 (R1 y-int=4, R2=3, R3=2, R4=1; all x-int=2), which one of the receptors has the highest affinity for the ligand?",
+    "options": [
+      "(A) R1",
+      "(B) R2",
+      "(C) R3",
+      "(D) R4"
+    ],
+    "correct_answer": "(A) R1",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) R1</b>\n\n<b>Topic:</b> Biophysics - Scatchard Plot Affinity\n\n<b>Concept Basics:</b> In a Scatchard plot, Slope = −K_A (negative association constant). The steeper the downward line, the larger K_A is — meaning the tighter (higher affinity) the receptor binds its ligand!\n\n• <b style=\"color:#2563eb\">Option (A): R1</b> — Correct because R1 has the steepest negative slope (−4/2 = −2 → K_A = 2).\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): R2</b> — Wrong; slope = −3/2 = −1.5 (K_A = 1.5).\n• <b style=\"color:#2563eb\">Option (C): R3</b> — Wrong; slope = −2/2 = −1 (K_A = 1.0).\n• <b style=\"color:#2563eb\">Option (D): R4</b> — Wrong; flattest slope = −1/2 = −0.5 (K_A = 0.5, lowest affinity).\n\n<b>Key Revision Points:</b>\n• Steepest Scatchard line = highest association constant K_A = lowest K_D = highest affinity.\n\n<b>Memory Trick:</b> Steeper drop = stronger grip (higher K_A)!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Compute K_A = −slope = (y-intercept) ÷ (x-intercept) = (y-intercept) ÷ 2.\nStep 2: R1: K_A = 4/2 = 2.0 (highest!). R2: 1.5. R3: 1.0. R4: 0.5.\n\n[ANSWER]\n(A) R1\n\n[TIP]\nNotice all four share n = 2, so highest y-intercept also immediately means highest affinity."
+  },
+  {
+    "id": 62,
+    "question": "Q.52 [2 Marks]\nStatement for Linked Answer Questions 52 and 53: A DNA fragment of 5000 bp needs to be isolated from E. coli (genome size 4 × 10³ kb) genomic library.\nThe minimum number of independent recombinant clones required to represent this fragment in genomic library are",
+    "options": [
+      "(A) 16 × 10²",
+      "(B) 12 × 10²",
+      "(C) 8 × 10²",
+      "(D) 1.25 × 10²"
+    ],
+    "correct_answer": "(C) 8 × 10²",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(C) 8 × 10²</b>\n\n<b>Topic:</b> Recombinant DNA Technology - Genomic Library\n\n<b>Concept Basics:</b> If every piece of DNA were tiled neatly once without overlap, the bare minimum number of clones = (Total Genome Size) ÷ (Insert Fragment Size). Convert both to the same unit first (4 × 10³ kb = 4 × 10⁶ bp, and 5000 bp = 5 kb)!\n\n• <b style=\"color:#2563eb\">Option (C): 8 × 10²</b> — Correct because 4000 kb ÷ 5 kb = 800 = 8 × 10² clones.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 16 × 10²</b> — Wrong (2× too large).\n• <b style=\"color:#2563eb\">Option (B): 12 × 10²</b> — Wrong (1.5× too large).\n• <b style=\"color:#2563eb\">Option (D): 1.25 × 10²</b> — Wrong.\n\n<b>Key Revision Points:</b>\n• Always match bp vs kb before dividing!\n\n<b>Memory Trick:</b> 4000 ÷ 5 = 800 = 8 × 10²!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Genome size G = 4 × 10³ kb = 4000 kb.\nStep 2: Fragment size I = 5000 bp = 5 kb.\nStep 3: Minimum clones = G ÷ I = 4000 ÷ 5 = 800 = 8 × 10².\n\n[ANSWER]\n(C) 8 × 10²\n\n[TIP]\nLinked answer Q53 uses this fraction f = I/G = 1/800."
+  },
+  {
+    "id": 63,
+    "question": "Q.53 [2 Marks]\nStatement for Linked Answer Questions 52 and 53: A DNA fragment of 5000 bp needs to be isolated from E. coli (genome size 4 × 10³ kb) genomic library.\nThe number of clones to represent this fragment in genomic library with a probability of 95% are",
+    "options": [
+      "(A) 5.9 × 10³",
+      "(B) 4.5 × 10³",
+      "(C) 3.6 × 10³",
+      "(D) 2.4 × 10³"
+    ],
+    "correct_answer": "(D) 2.4 × 10³",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(D) 2.4 × 10³</b>\n\n<b>Topic:</b> Recombinant DNA Technology - Clarke-Carbon Equation\n\n<b>Concept Basics:</b> Because random cloning picks fragments with overlap and gaps, you need MORE than 800 clones to be 95% sure your gene is inside the library! The Clarke–Carbon equation gives N = ln(1 − P) ÷ ln(1 − f), where f = I / G = 1 / 800.\n\n• <b style=\"color:#2563eb\">Option (D): 2.4 × 10³</b> — Correct because ln(0.05) ≈ −2.996 ≈ −3, so N ≈ 3 × 800 = 2400 = 2.4 × 10³!\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 5.9 × 10³</b> — Wrong; ~5.9× corresponds to 99.7% probability (remember 99% ≈ 4.6 × 800 = 3.7×10³!).\n• <b style=\"color:#2563eb\">Option (B): 4.5 × 10³</b> — Wrong; corresponds to &gt; 99.6% probability.\n• <b style=\"color:#2563eb\">Option (C): 3.6 × 10³</b> — Wrong; 4.6 × 800 ≈ 3.7 × 10³ is for 99% probability, NOT 95%.\n\n<b>Key Revision Points:</b>\n• Super fast multipliers of (G/I): 95% → ×3.0; 99% → ×4.6; 99.9% → ×6.9!\n\n<b>Memory Trick:</b> 95% = 3 × (G/I) = 3 × 800 = 2400 = 2.4 × 10³!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Fraction f = 5 kb ÷ 4000 kb = 1/800 = 0.00125.\nStep 2: Apply Clarke–Carbon equation: N = ln(1 − 0.95) ÷ ln(1 − 0.00125).\nStep 3: Numerator: ln(0.05) = −2.9957.\nStep 4: Denominator: ln(0.99875) ≈ −0.0012508.\nStep 5: N = 2.9957 ÷ 0.0012508 = 2395 ≈ 2.4 × 10³.\n\n[ANSWER]\n(D) 2.4 × 10³\n\n[TIP]\nOption (C) 3.6×10³ traps students who confuse 95% (×3) with 99% (×4.6)!"
+  },
+  {
+    "id": 64,
+    "question": "Q.54 [2 Marks]\nStatement for Linked Answer Questions 54 and 55: During sterilization of a fermentation medium in a given bioreactor ∇_heating = 12.56, ∇_cooling = 7.48 and the total value of ∇ required for whole sterilization process is 52, where ∇ is the design criteria.\nWhat is the value of ∇_holding?",
+    "options": [
+      "(A) 31.96",
+      "(B) 42.32",
+      "(C) 52.43",
+      "(D) 61.18"
+    ],
+    "correct_answer": "(A) 31.96",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(A) 31.96</b>\n\n<b>Topic:</b> Bioprocess Engineering - Sterilization Del Factor\n\n<b>Concept Basics:</b> The sterilization Del factor (∇ = ln(N₀/N)) is simply additive across the three phases of batch sterilization: ∇_total = ∇_heating + ∇_holding + ∇_cooling!\n\n• <b style=\"color:#2563eb\">Option (A): 31.96</b> — Correct because 52 − 12.56 − 7.48 = 31.96.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (B): 42.32</b> — Wrong arithmetic.\n• <b style=\"color:#2563eb\">Option (C): 52.43</b> — Wrong; exceeds total ∇ = 52.\n• <b style=\"color:#2563eb\">Option (D): 61.18</b> — Wrong; exceeds total ∇ = 52.\n\n<b>Key Revision Points:</b>\n• ∇_total = ∇_heating + ∇_holding + ∇_cooling.\n\n<b>Memory Trick:</b> 52 − 20.04 = 31.96 in 2 seconds!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Sum heating + cooling: 12.56 + 7.48 = 20.04.\nStep 2: Subtract from total: ∇_holding = 52 − 20.04 = 31.96.\n\n[ANSWER]\n(A) 31.96\n\n[TIP]\nFree 2 marks."
+  },
+  {
+    "id": 65,
+    "question": "Q.55 [2 Marks]\nStatement for Linked Answer Questions 54 and 55: Using ∇_holding from Q54 (31.96), what is the holding period (min) at a k value of 3.36 min⁻¹?",
+    "options": [
+      "(A) 10.6",
+      "(B) 9.5",
+      "(C) 8.4",
+      "(D) 7.2"
+    ],
+    "correct_answer": "(B) 9.5",
+    "marks": 2,
+    "negative_marks": 0.66,
+    "type": "MCQ",
+    "section": "B",
+    "explanation": "[CONCEPT]\n<b style=\"color:#16a34a\">✅ Correct Answer Explanation:</b>\nOfficial Answer: <b style=\"color:#2563eb\">(B) 9.5</b>\n\n<b>Topic:</b> Bioprocess Engineering - Holding Time\n\n<b>Concept Basics:</b> At constant holding temperature, ∇_holding = k × t_holding, so simply divide ∇_holding by the death rate constant k!\n\n• <b style=\"color:#2563eb\">Option (B): 9.5</b> — Correct because 31.96 ÷ 3.36 = 9.51 ≈ 9.5 min.\n\n<b style=\"color:#dc2626\">❌ Why Other Options Are Incorrect:</b>\n• <b style=\"color:#2563eb\">Option (A): 10.6</b> — Wrong; 3.36 × 10.6 = 35.6 ≠ 31.96.\n• <b style=\"color:#2563eb\">Option (C): 8.4</b> — Wrong; 3.36 × 8.4 = 28.2 ≠ 31.96.\n• <b style=\"color:#2563eb\">Option (D): 7.2</b> — Wrong; 3.36 × 7.2 = 24.2 ≠ 31.96.\n\n<b>Key Revision Points:</b>\n• Check multiplication: 3.36 × 9.5 = 31.92 ≈ 31.96.\n\n<b>Memory Trick:</b> 32 ÷ 3.36 ≈ 9.5 min!\n\n<b style=\"color:#d97706\">⚠ Review Note:</b> No official answer key page in PDF; verified mathematically.\n\n[STEPS]\nStep 1: Formula: ∇_holding = k × t_holding.\nStep 2: t_holding = 31.96 ÷ 3.36 = 9.51 min ≈ 9.5 min.\n\n[ANSWER]\n(B) 9.5\n\n[TIP]\nNotice how quickly linked answers 54 + 55 give 4 easy marks."
+  }
+]

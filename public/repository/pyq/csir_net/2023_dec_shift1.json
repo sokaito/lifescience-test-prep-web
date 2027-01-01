@@ -356,13 +356,14 @@
   {
     "id": 28,
     "section": "B",
-    "question": "Which one of the following options contains only those types of mapping populations that are characterized\nby 'true-breeding' individuals?\nDoubled Haploid (DH) populations and Recombinant Inbred Lines (RILs) are two types of populations used in\ngenetics and plant breeding research. DH populations are created by doubling the chromosome number in a\nhaploid cell, resulting in an individual that is homozygous at all loci. RILs are generated through several\ngenerations of selfing and sibling mating. The lines are derived from the same initial cross, and each line is\ntypically homozygous but may differ from each other due to recombination events during the generations.\n2. Doubled haploid populations and BC1F2",
+    "question": "Which one of the following options contains only those types of mapping populations that are characterized by 'true-breeding' individuals?",
     "options": [
-      "RlLs and F2 populations",
+      "RILs and F2 populations",
       "F2 populations and BC1F2",
-      "Doubled haploid populations and RlLs"
+      "Doubled haploid populations and RILs",
+      "F1 hybrids and BC1F1 populations"
     ],
-    "correct_answer": "Doubled haploid populations and RlLs",
+    "correct_answer": "Doubled haploid populations and RILs",
     "explanation": ""
   },
   {
@@ -511,11 +512,12 @@
   {
     "id": 40,
     "section": "B",
-    "question": "Which one of the following anthropogenic activities contributes the most nitrogen to the global nitrogen\ncycle?\n2 .NOx production due to combustion of fossil fuels",
+    "question": "Which one of the following anthropogenic activities contributes the most nitrogen to the global nitrogen cycle?",
     "options": [
       "Industrial production of fertilizers",
+      "NOx production due to combustion of fossil fuels",
       "Nitrogen fixation by soyabean farming",
-      "Nitrogen fixation by cultivation of ,legumes (excluding soyabean)"
+      "Nitrogen fixation by cultivation of legumes (excluding soyabean)"
     ],
     "correct_answer": "Industrial production of fertilizers",
     "explanation": ""

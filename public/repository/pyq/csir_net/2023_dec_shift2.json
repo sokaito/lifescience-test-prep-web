@@ -1175,7 +1175,8 @@
     "options": [
       "Number of endemic species i.e., the species which are found nowhere else.",
       "Degree of threat, which is measured in terms of habitat loss.",
-      "A and B only 4. B and D only"
+      "A and B only",
+      "B and D only"
     ],
     "correct_answer": "Number of endemic species i.e., the species which are found nowhere else.",
     "explanation": ""

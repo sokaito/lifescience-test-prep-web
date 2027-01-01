@@ -106,11 +106,12 @@
   {
     "id": 9,
     "section": "A",
-    "question": "What is the remainder when 20232024 +  20252024 is divided by 2024?\n4.2023",
+    "question": "What is the remainder when 2023^2024 + 2025^2024 is divided by 2024?",
     "options": [
       "0",
       "2",
-      "223"
+      "223",
+      "2023"
     ],
     "correct_answer": "2",
     "explanation": "[STEPS]\nStep 1: Since\n2024= 8 × 253, use Chinese Remainder Theorem.\n\nStep 2: Calculation step\n2023≡ 7 ≡ −1(mod8) ⇒ (−1)2024 = 1\n\nStep 3: Calculation step\n2025 ≡ 1(mod8) ⇒ 12024 = 1\n\nStep 4: Sum\n≡ 1 + 1 = 2(mod8)\n\nStep 5: Calculation step\n2023≡ 0(mod253)? Check: 253 × 8 = 2024⇒ 2023≡ −1(mod253) 2025 ≡ 1(mod253)\n\nStep 6: So same as before\n: (−1)2024 = 1, 12024 = 1 ⇒ sum ≡ 2(mod253)\n\nStep 7: Calculation step\nSince remainder is 2 in both moduli, answer = 2."
@@ -248,14 +249,14 @@
   {
     "id": 20,
     "section": "A",
-    "question": "+\n6\n20 =\n10\n20 =",
+    "question": "An iron ball is placed inside a mug floating in a bucket of water. If the ball is taken out of the mug and dropped into the water, the water level in the bucket will become:",
     "options": [
-      "2  \nSo the probability is 1/",
-      "",
+      "higher",
       "lower",
-      "higher or lower depending on the surface area of the ball."
+      "the same",
+      "higher or lower depending on the surface area of the ball"
     ],
-    "correct_answer": "",
+    "correct_answer": "lower",
     "explanation": "[CONCEPT]\nto its total weight. The mug + ball displaces water equal to their combined weight. Since iron is dense, to\n\nbalance its weight the mug must displace more water than the volume of the ball.\n\ndisplaces water equal to its own volume, which is less than the volume of water displaced when it’s in the\n\nSince the density of the iron ball is greater than the density of water, its weight is greater than the weight of an equivalent\n\nvolume of water. In other words, for the iron ball to sink, its weight must be greater than the weight of the water it\n\nBecause the iron ball displaces more water by weight when it's floating in the mug (due to the combined weight of the\n\nmug and the ball), compared to when it's sunk and displacing only its own volume of water, the water level will be higher\n\n[GIVEN]\n• Ball in the mug (floating): The mug is floating, meaning the buoyant force acting on it (and its contents) is equal\n• Ball in water (sinking): When an object sinks, it displaces a volume of water equal to its own volume. The ball"
   },
   {
@@ -443,8 +444,9 @@
   {
     "id": 35,
     "section": "B",
-    "question": "Which one of the following statements about glycosaminoglycans (GAGs) is INCORRECT?\n1.GAGS are distinguished by their sugars, the type of linkage between the sugars, and the number and location of sulphate\ngroups.",
+    "question": "Which one of the following statements about glycosaminoglycans (GAGs) is INCORRECT?",
     "options": [
+      "GAGs are distinguished by their sugars, the type of linkage between the sugars, and the number and location of sulphate groups.",
       "They are one of the most anionic molecules made by animal cells.",
       "They are branched polysaccharides, usually made up of repeating units of a sulphated amino sugar and a uronic acid.",
       "Severe loss of GAGs can lead to premature aging."
@@ -650,11 +652,12 @@
   {
     "id": 51,
     "section": "B",
-    "question": "Two temperature -sensitive mutants of Escherichia coli were mated with each other  and no ne of the resulting\nexconjugants showed the wild-type phenotype. These mutations are:\n4.Dominant-negative",
+    "question": "Two temperature-sensitive mutants of Escherichia coli were mated with each other and none of the resulting exconjugants showed the wild-type phenotype. These mutations are:",
     "options": [
       "Allelic",
       "Non-allelic",
-      "Recessive"
+      "Recessive",
+      "Dominant-negative"
     ],
     "correct_answer": "Allelic",
     "explanation": "[CONCEPT]\nIf mating two mutants fails to restore the wild-type phenotype, it suggests the mutations are in the same gene (allelic).\n\nThis is the basis of a complementation test:\n\n[GIVEN]\n• No complementation (mutant phenotype persists) → mutations are allelic\n• Complementation (wild-type phenotype restored) → mutations are in different genes (non-allelic)."

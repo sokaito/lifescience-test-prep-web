@@ -1,10 +1,24 @@
 "use client";
 
 import React from "react";
-import { ClipboardList } from "lucide-react";
+import { ClipboardList, CheckCircle2, XCircle, Sparkles, BookOpen, GitBranch, Lightbulb } from "lucide-react";
+
+interface StudySheetSections {
+  isStudySheet: boolean;
+  officialAnswer: string;
+  topic: string;
+  conceptBasics: string;
+  visualMap: string;
+  correctPoints: string[];
+  incorrectPoints: string[];
+  revisionPoints: string[];
+  memoryTrick: string;
+  extraLines: string[];
+}
 
 interface SolutionStructure {
   conceptText: string;
+  studySheet: StudySheetSections | null;
   givenData: string[];
   formulas: string[];
   steps: { title: string; text: string; math?: string }[];
@@ -14,13 +28,167 @@ interface SolutionStructure {
   source: string;
 }
 
+function stripTags(html: string): string {
+  return html.replace(/<[^>]+>/g, "").trim();
+}
+
+function parseStudySheet(conceptText: string): StudySheetSections | null {
+  const hasStudyMarkers =
+    /✅\s*Correct Answer Explanation:|Concept Basics:|Why Other Options Are Incorrect:/i.test(conceptText);
+
+  if (!hasStudyMarkers) return null;
+
+  const sheet: StudySheetSections = {
+    isStudySheet: true,
+    officialAnswer: "",
+    topic: "",
+    conceptBasics: "",
+    visualMap: "",
+    correctPoints: [],
+    incorrectPoints: [],
+    revisionPoints: [],
+    memoryTrick: "",
+    extraLines: [],
+  };
+
+  const lines = conceptText.split("\n");
+  let mode:
+    | "none"
+    | "basics"
+    | "visual"
+    | "correct"
+    | "incorrect"
+    | "revision"
+    | "memory"
+    | "statement" = "none";
+
+  for (const rawLine of lines) {
+    const line = rawLine.trim();
+    if (!line) continue;
+
+    const plain = stripTags(line);
+
+    if (/^✅\s*Correct Answer Explanation\s*:?$/i.test(plain)) {
+      mode = "correct";
+      continue;
+    }
+    if (/^Official Answer\s*:/i.test(plain)) {
+      sheet.officialAnswer = line.replace(/^(?:<[^>]+>)*\s*Official Answer\s*:\s*/i, "").trim();
+      continue;
+    }
+    if (/^Topic\s*:/i.test(plain)) {
+      sheet.topic = plain.replace(/^Topic\s*:\s*/i, "").trim();
+      continue;
+    }
+    if (/^Concept Basics(?:\s*\([^)]*\))?\s*:/i.test(plain)) {
+      mode = "basics";
+      const rest = line.replace(/^(?:<[^>]+>)*\s*Concept Basics(?:\s*\([^)]*\))?\s*:\s*(?:<\/[^>]+>)?\s*/i, "").trim();
+      if (rest) sheet.conceptBasics = rest;
+      continue;
+    }
+    if (/^Visual\s*\/\s*Mind Map\s*:/i.test(plain)) {
+      mode = "visual";
+      const rest = line.replace(/^(?:<[^>]+>)*\s*Visual\s*\/\s*Mind Map\s*:\s*(?:<\/[^>]+>)?\s*/i, "").trim();
+      if (rest) sheet.visualMap = rest;
+      continue;
+    }
+    if (/^Statement Check\s*:/i.test(plain)) {
+      mode = "statement";
+      continue;
+    }
+    if (/^❌\s*Why Other Options Are Incorrect\s*:?$/i.test(plain)) {
+      mode = "incorrect";
+      continue;
+    }
+    if (/^(?:Quick Revision Notes|Key Revision Points)\s*:/i.test(plain)) {
+      mode = "revision";
+      const rest = line.replace(/^(?:<[^>]+>)*\s*(?:Quick Revision Notes|Key Revision Points)\s*:\s*(?:<\/[^>]+>)?\s*/i, "").trim();
+      if (rest) sheet.revisionPoints.push(rest.replace(/^[•\-✓]\s*/, ""));
+      continue;
+    }
+    if (/^Memory Trick\s*:/i.test(plain)) {
+      mode = "memory";
+      const rest = line.replace(/^(?:<[^>]+>)*\s*Memory Trick\s*:\s*(?:<\/[^>]+>)?\s*/i, "").trim();
+      if (rest) sheet.memoryTrick = rest;
+      continue;
+    }
+
+    const bulletClean = line.replace(/^[•\-]\s*/, "").trim();
+
+    if (mode === "basics") {
+      // If a bullet inside basics looks like the correct option line, route it to correctPoints
+      if (/^•\s*<b[^>]*>Option/i.test(line) || /^•\s*Option\s*\(/i.test(plain)) {
+        mode = "correct";
+        sheet.correctPoints.push(bulletClean);
+      } else {
+        sheet.conceptBasics = sheet.conceptBasics ? `${sheet.conceptBasics}\n${line}` : line;
+      }
+    } else if (mode === "visual") {
+      if (/^•\s*<b[^>]*>Option/i.test(line) || /^•\s*Option\s*\(/i.test(plain)) {
+        mode = "correct";
+        sheet.correctPoints.push(bulletClean);
+      } else {
+        sheet.visualMap = sheet.visualMap ? `${sheet.visualMap}\n${line}` : line;
+      }
+    } else if (mode === "statement") {
+      sheet.extraLines.push(bulletClean);
+    } else if (mode === "correct") {
+      sheet.correctPoints.push(bulletClean);
+    } else if (mode === "incorrect") {
+      sheet.incorrectPoints.push(bulletClean);
+    } else if (mode === "revision") {
+      sheet.revisionPoints.push(bulletClean.replace(/^[✓✔]\s*/, ""));
+    } else if (mode === "memory") {
+      sheet.memoryTrick = sheet.memoryTrick ? `${sheet.memoryTrick} ${line}` : line;
+    } else {
+      sheet.extraLines.push(bulletClean);
+    }
+  }
+
+  return sheet;
+}
+
+function renderVisualFlowchart(visualText: string) {
+  // Split single-line arrow chains into clean flowchart nodes if it's a chain like A → B → C
+  const lines = visualText.split("\n").map(l => l.trim()).filter(Boolean);
+  if (lines.length === 1 && lines[0].includes("→") && !lines[0].includes("<br>")) {
+    const nodes = lines[0].split("→").map(n => n.trim()).filter(Boolean);
+    if (nodes.length >= 2 && nodes.length <= 6) {
+      return (
+        <div className="flex flex-col items-center gap-1.5 py-1">
+          {nodes.map((node, i) => (
+            <React.Fragment key={i}>
+              <div
+                className="w-full px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border-2 border-indigo-200 dark:border-indigo-800/70 text-center text-xs md:text-sm font-semibold text-slate-800 dark:text-slate-100 shadow-xs"
+                dangerouslySetInnerHTML={{ __html: node }}
+              />
+              {i < nodes.length - 1 && (
+                <span className="text-indigo-500 dark:text-indigo-400 font-black text-sm leading-none select-none">
+                  ↓
+                </span>
+              )}
+            </React.Fragment>
+          ))}
+        </div>
+      );
+    }
+  }
+
+  return (
+    <div
+      className="text-slate-700 dark:text-slate-200 text-xs md:text-sm leading-relaxed whitespace-pre-wrap font-mono bg-white/80 dark:bg-slate-900/80 border border-indigo-100 dark:border-slate-800 rounded-xl p-3 overflow-x-auto"
+      dangerouslySetInnerHTML={{ __html: visualText }}
+    />
+  );
+}
+
 export default function StructuredExplanation({ explanation }: { explanation: string }) {
   if (!explanation) return null;
 
-  // 1. Parser to organize explanation text (supports tag-based and fallback regex)
   const parseSolution = (text: string): SolutionStructure => {
     const structure: SolutionStructure = {
       conceptText: "",
+      studySheet: null,
       givenData: [],
       formulas: [],
       steps: [],
@@ -33,9 +201,8 @@ export default function StructuredExplanation({ explanation }: { explanation: st
     const hasTags = /\[CONCEPT\]|\[GIVEN\]|\[FORMULA\]|\[STEPS\]|\[INTERPRETATION\]|\[ANSWER\]|\[TIP\]/i.test(text);
 
     if (hasTags) {
-      // Split by section tags
       const sections = text.split(/\[(CONCEPT|GIVEN|FORMULA|STEPS|INTERPRETATION|ANSWER|TIP|SOURCE)\]/i);
-      
+
       for (let i = 1; i < sections.length; i += 2) {
         const tag = sections[i].toUpperCase();
         const content = sections[i + 1].trim();
@@ -44,6 +211,7 @@ export default function StructuredExplanation({ explanation }: { explanation: st
         switch (tag) {
           case "CONCEPT":
             structure.conceptText = content;
+            structure.studySheet = parseStudySheet(content);
             break;
           case "GIVEN":
             structure.givenData = content
@@ -53,26 +221,20 @@ export default function StructuredExplanation({ explanation }: { explanation: st
               .map(s => s.replace(/^•\s*/, "").trim());
             break;
           case "FORMULA":
-            // formula is optionally split by "||" for formula text and sub-description
             structure.formulas = content.split("||").map(s => s.trim()).filter(Boolean);
             break;
-          case "STEPS":
+          case "STEPS": {
             const stepBlocks = content.split(/Step\s*(\d+)\s*:\s*/i);
             for (let j = 1; j < stepBlocks.length; j += 2) {
-              const stepNum = stepBlocks[j];
               const stepBody = stepBlocks[j + 1].trim();
               if (!stepBody) continue;
-
               const lines = stepBody.split("\n");
               const title = lines[0].trim();
               const math = lines.slice(1).join("\n").trim();
-              structure.steps.push({
-                title: title, // Use title directly
-                text: "",
-                math: math || undefined
-              });
+              structure.steps.push({ title, text: "", math: math || undefined });
             }
             break;
+          }
           case "INTERPRETATION":
             structure.interpretation = content;
             break;
@@ -90,10 +252,9 @@ export default function StructuredExplanation({ explanation }: { explanation: st
       return structure;
     }
 
-    // FALLBACK REGEX PARSER (For unstructured plain text solutions)
+    // Fallback plain-text parser
     let cleaned = text.replace(/\r\n/g, "\n").trim();
     cleaned = cleaned.replace(/^[\t\s•\-\*]/gm, "•");
-    
     const lines = cleaned.split("\n");
     const paragraphs: string[] = [];
     let currentParagraph = "";
@@ -107,254 +268,256 @@ export default function StructuredExplanation({ explanation }: { explanation: st
         }
         continue;
       }
-
-      const isNewBlock = 
+      const isNewBlock =
         /^(?:Source|Note|Warning|Tip|Exam Tip|Given|Formula|Step \d+|Therefore|Hence|Thus|However|Unlike|In contrast|kcat\s*=|\bE\s*=|\b[a-zA-Z]+\s*=\s*)/i.test(line) ||
         /^•/.test(line);
 
       if (isNewBlock) {
-        if (currentParagraph) {
-          paragraphs.push(currentParagraph.trim());
-        }
+        if (currentParagraph) paragraphs.push(currentParagraph.trim());
         currentParagraph = line;
+      } else if (currentParagraph) {
+        const lastChar = currentParagraph.trim().slice(-1);
+        const isMathContinuation =
+          /^[=\+\-\*\/]/.test(line) || /^[=\+\-\*\/]/.test(lastChar) || (/\d$/.test(lastChar) && /^\d/.test(line));
+        currentParagraph += (isMathContinuation ? "\n" : " ") + line;
       } else {
-        if (currentParagraph) {
-          const lastChar = currentParagraph.trim().slice(-1);
-          const isMathContinuation = /^[=\+\-\*\/]/.test(line) || /^[=\+\-\*\/]/.test(lastChar) || /\d$/.test(lastChar) && /^\d/.test(line);
-          if (isMathContinuation) {
-            currentParagraph += "\n" + line;
-          } else {
-            currentParagraph += " " + line;
-          }
-        } else {
-          currentParagraph = line;
-        }
+        currentParagraph = line;
       }
     }
-    if (currentParagraph) {
-      paragraphs.push(currentParagraph.trim());
-    }
-
-    let inGivenBlock = false;
+    if (currentParagraph) paragraphs.push(currentParagraph.trim());
 
     for (const para of paragraphs) {
       const lowerPara = para.toLowerCase();
-
       if (lowerPara.startsWith("source:")) {
         structure.source = para.replace(/^source\s*:\s*/i, "").trim();
-        continue;
+      } else if (lowerPara.startsWith("exam tip:") || lowerPara.startsWith("tip:") || lowerPara.startsWith("note:")) {
+        structure.examTip = para.replace(/^(?:exam tip|tip|note)\s*:\s*/i, "").trim();
+      } else if (para.length > 35) {
+        structure.conceptText = structure.conceptText ? `${structure.conceptText}\n\n${para}` : para;
       }
-
-      if (lowerPara.startsWith("exam tip:") || lowerPara.startsWith("tip:")) {
-        structure.examTip = para.replace(/^(?:exam tip|tip)\s*:\s*/i, "").trim();
-        continue;
-      }
-      if (lowerPara.startsWith("note:")) {
-        structure.examTip = para.replace(/^note\s*:\s*/i, "").trim();
-        continue;
-      }
-
-      if (lowerPara.startsWith("given:") || lowerPara.startsWith("given data:")) {
-        inGivenBlock = true;
-        const content = para.replace(/^given(?:\s+data)?\s*:\s*/i, "").trim();
-        if (content) {
-          const subLines = content.split(/[•\n]/).map(s => s.trim()).filter(Boolean);
-          structure.givenData.push(...subLines);
-        }
-        continue;
-      }
-
-      if (para.startsWith("•")) {
-        structure.givenData.push(para.replace(/^•\s*/, "").trim());
-        continue;
-      }
-
-      if (inGivenBlock && /^[a-zA-Z0-9_𝜇𝑞𝑟𝐷\s\-\(\)]+\s*=\s*/.test(para) && para.length < 80) {
-        structure.givenData.push(para);
-        continue;
-      }
-
-      const isFormula = 
-        /^(?:formula|principle|equation|law)\s*:/i.test(para) ||
-        (/^[a-zA-Z_𝑞𝑟𝐷𝐸]+\s*=\s*[^=]+$/i.test(para) && (para.includes("/") || para.includes("*") || para.includes("⋅") || para.includes("vmax")) && para.length < 80);
-      
-      if (isFormula) {
-        const formulaVal = para.replace(/^(?:formula|principle|equation|law)\s*:\s*/i, "").trim();
-        structure.formulas.push(formulaVal);
-        continue;
-      }
-
-      const stepMatch = para.match(/^step\s*(\d+)\s*:\s*(.*)$/i);
-      if (stepMatch) {
-        const stepNum = stepMatch[1];
-        const stepContent = stepMatch[2].trim();
-        
-        const stepLines = stepContent.split("\n");
-        const textLines: string[] = [];
-        const mathLines: string[] = [];
-        for (const line of stepLines) {
-          if (/^[a-zA-Z_𝑞𝑟𝐷𝐸\s\-\(\)\d]+[=≈]/.test(line.trim())) {
-            mathLines.push(line.trim());
-          } else {
-            textLines.push(line.trim());
-          }
-        }
-
-        structure.steps.push({
-          title: `Step ${stepNum}: ${textLines.join(" ")}`,
-          text: "",
-          math: mathLines.join("\n")
-        });
-        inGivenBlock = false;
-        continue;
-      }
-
-      const isInterpretation = 
-        /^(?:this indicates|this means|which means|hence|therefore|thus|a high|biologically|meaning that)\b/i.test(para);
-      if (isInterpretation) {
-        if (structure.interpretation) {
-          structure.interpretation += "\n\n" + para;
-        } else {
-          structure.interpretation = para;
-        }
-        continue;
-      }
-
-      const isFinalAnswerCandidate = 
-        /^(?:kcat|ans|answer|final|result|value|difference|ΔE)\s*[=≈:]/i.test(para) ||
-        lowerPara.includes("final answer") ||
-        lowerPara.includes("is closest to") ||
-        lowerPara.startsWith("closest to");
-
-      if (isFinalAnswerCandidate && para.length < 150) {
-        structure.finalAnswer = para.replace(/^(?:final answer|answer|ans)\s*[:=]\s*/i, "").trim();
-        continue;
-      }
-
-      const isMathCalculation = /^[a-zA-Z_𝑞𝑟𝐷𝐸\s\-\(\)\d≈]+[=≈]/.test(para);
-      if (isMathCalculation && para.length < 200) {
-        const stepIndex = structure.steps.length + 1;
-        let text = "Calculation step.";
-        let math = para;
-
-        if (para.includes("must be") || para.includes("given") || para.includes("in molar")) {
-          text = para;
-          math = "";
-        }
-
-        structure.steps.push({
-          title: text,
-          text: "",
-          math
-        });
-        inGivenBlock = false;
-        continue;
-      }
-
-      if (para.length > 35) {
-        if (structure.conceptText) {
-          structure.conceptText += "\n\n" + para;
-        } else {
-          structure.conceptText = para;
-        }
-      }
-    }
-
-    if (!structure.conceptText && structure.steps.length > 0) {
-      const first = structure.steps[0];
-      if (first.text && !first.math) {
-        structure.conceptText = first.text;
-        structure.steps.shift();
-      }
-    }
-
-    if (!structure.finalAnswer && structure.steps.length > 0) {
-      const lastStep = structure.steps[structure.steps.length - 1];
-      if (lastStep.math) {
-        structure.finalAnswer = lastStep.math.split("\n").pop() || "";
-      }
-    }
-
-    if (structure.finalAnswer) {
-      structure.finalAnswer = structure.finalAnswer.replace(/^(?:hence|therefore|thus|so|consequently)[\s,]+/i, "").trim();
     }
 
     return structure;
   };
 
   const s = parseSolution(explanation);
+  const sheet = s.studySheet;
 
   return (
-    <div className="w-full bg-white dark:bg-slate-900 border-2 border-blue-200 dark:border-slate-800 rounded-3xl p-6 md:p-8 shadow-sm space-y-6 transition-all duration-300 animate-in fade-in">
-      
-      {/* 📘 SOLUTION Header */}
-      <div className="flex items-center space-x-2.5 pb-4 border-b border-blue-200 dark:border-slate-800">
-        <ClipboardList className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-        <h3 className="font-black text-lg uppercase tracking-wider text-blue-700 dark:text-blue-400">SOLUTION</h3>
-      </div>
-
-      {/* 🧠 Concept / Explanation */}
-      {s.conceptText && (
-        <div className="bg-blue-50/20 dark:bg-blue-950/5 border border-blue-100 dark:border-slate-800 rounded-2xl p-5 space-y-2">
-          <h4 className="flex items-center font-bold text-blue-700 dark:text-blue-400 text-sm tracking-tight gap-2">
-            <span className="text-base select-none">🧠</span> Concept / Explanation
-          </h4>
-          <p 
-            className="text-slate-600 dark:text-slate-300 text-xs md:text-sm leading-relaxed whitespace-pre-wrap font-normal"
-            dangerouslySetInnerHTML={{ __html: s.conceptText }}
-          />
+    <div className="w-full bg-white dark:bg-slate-900 border-2 border-blue-300 dark:border-slate-700 rounded-3xl p-5 md:p-7 shadow-sm space-y-5 transition-all duration-300 animate-in fade-in">
+      {/* Whiteboard / Study-Sheet Top Banner */}
+      {sheet ? (
+        <div className="flex flex-col items-center text-center pb-4 border-b-2 border-slate-200 dark:border-slate-800 space-y-2">
+          <div className="inline-block px-6 py-1.5 rounded-full border-2 border-blue-600 dark:border-blue-400 bg-blue-50/60 dark:bg-blue-950/30">
+            <h3 className="font-black text-base md:text-xl tracking-tight text-blue-700 dark:text-blue-300">
+              {sheet.topic || "Concept Study Sheet"}
+            </h3>
+          </div>
+          {sheet.officialAnswer && (
+            <div className="text-xs md:text-sm font-semibold text-slate-600 dark:text-slate-300">
+              Official Answer:{" "}
+              <span dangerouslySetInnerHTML={{ __html: sheet.officialAnswer }} />
+            </div>
+          )}
+        </div>
+      ) : (
+        <div className="flex items-center space-x-2.5 pb-4 border-b border-blue-200 dark:border-slate-800">
+          <ClipboardList className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+          <h3 className="font-black text-lg uppercase tracking-wider text-blue-700 dark:text-blue-400">SOLUTION</h3>
         </div>
       )}
 
-      {/* 📌 Given & ⚖️ Formula Two-Column Grid */}
-      {(s.givenData.length > 0 || s.formulas.length > 0) && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Given Data */}
-          {s.givenData.length > 0 && (
-            <div className="bg-green-50/10 dark:bg-emerald-950/5 border border-green-200 dark:border-slate-800 rounded-2xl p-5 space-y-3 flex flex-col">
-              <div>
-                <h4 className="flex items-center font-bold text-green-700 dark:text-green-400 text-sm tracking-tight gap-2 mb-2">
-                  <span>📋</span> Given Data / Information
-                </h4>
-                <ul className="space-y-2 text-xs md:text-sm text-slate-700 dark:text-slate-300 font-medium">
-                  {s.givenData.map((data, idx) => (
-                    <li key={idx} className="flex items-start gap-2">
-                      <span className="text-slate-400 shrink-0 select-none">•</span>
-                      <span dangerouslySetInnerHTML={{ __html: data }} />
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          )}
-
-          {/* Formula */}
-          {s.formulas.length > 0 && (
-            <div className="bg-amber-50/10 dark:bg-amber-950/5 border border-amber-200 dark:border-slate-800 rounded-2xl p-5 space-y-3 flex flex-col justify-between">
-              <div>
-                <h4 className="flex items-center font-bold text-amber-700 dark:text-amber-400 text-sm tracking-tight gap-2 mb-3">
-                  <span>⚖️</span> Formula / Principle Used
-                </h4>
-                {/* Highlighted math box */}
-                <div 
-                  className="py-4 px-5 bg-white dark:bg-slate-900 border border-amber-200 dark:border-slate-800 rounded-xl text-center text-sm md:text-base text-slate-800 dark:text-slate-200 shadow-sm flex items-center justify-center font-semibold"
-                  dangerouslySetInnerHTML={{ __html: s.formulas[0] }}
-                />
-                {s.formulas[1] && (
-                  <p 
-                    className="text-xs text-slate-500 dark:text-slate-400 leading-normal mt-3"
-                    dangerouslySetInnerHTML={{ __html: s.formulas[1] }}
+      {/* Study-Sheet Structured Grid (Whiteboard / Notebook Style) */}
+      {sheet ? (
+        <div className="space-y-4">
+          {/* Row 1: Concept Basics + Visual Flowchart */}
+          {(sheet.conceptBasics || sheet.visualMap) && (
+            <div className={`grid grid-cols-1 ${sheet.conceptBasics && sheet.visualMap ? "md:grid-cols-2" : ""} gap-4`}>
+              {sheet.conceptBasics && (
+                <div className="bg-sky-50/50 dark:bg-sky-950/15 border-2 border-sky-200 dark:border-sky-900/60 rounded-2xl p-4 space-y-2.5">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full border border-blue-500 dark:border-blue-400 bg-white dark:bg-slate-900">
+                    <BookOpen className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+                    <span className="font-bold text-xs md:text-sm text-blue-700 dark:text-blue-300">
+                      What is the Concept?
+                    </span>
+                  </div>
+                  <p
+                    className="text-slate-700 dark:text-slate-200 text-xs md:text-sm leading-relaxed whitespace-pre-wrap"
+                    dangerouslySetInnerHTML={{ __html: sheet.conceptBasics }}
                   />
-                )}
-              </div>
+                </div>
+              )}
+
+              {sheet.visualMap && (
+                <div className="bg-indigo-50/50 dark:bg-indigo-950/15 border-2 border-indigo-200 dark:border-indigo-900/60 rounded-2xl p-4 space-y-2.5">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full border border-indigo-500 dark:border-indigo-400 bg-white dark:bg-slate-900">
+                    <GitBranch className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
+                    <span className="font-bold text-xs md:text-sm text-indigo-700 dark:text-indigo-300">
+                      Visual / Quick Flowchart
+                    </span>
+                  </div>
+                  {renderVisualFlowchart(sheet.visualMap)}
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* Optional Statement Check */}
+          {sheet.extraLines.length > 0 && (
+            <div className="bg-slate-50 dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-2xl p-4 space-y-2">
+              <span className="font-bold text-xs uppercase tracking-wider text-slate-600 dark:text-slate-300">
+                Statement / Point Check
+              </span>
+              <ul className="space-y-1.5 text-xs md:text-sm text-slate-700 dark:text-slate-200">
+                {sheet.extraLines.map((item, idx) => (
+                  <li key={idx} className="flex items-start gap-2">
+                    <span className="text-blue-500 font-bold shrink-0">•</span>
+                    <span dangerouslySetInnerHTML={{ __html: item }} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {/* Row 2: Side-by-Side Comparison (Correct vs Incorrect Options) */}
+          {(sheet.correctPoints.length > 0 || sheet.incorrectPoints.length > 0) && (
+            <div className={`grid grid-cols-1 ${sheet.correctPoints.length > 0 && sheet.incorrectPoints.length > 0 ? "md:grid-cols-2" : ""} gap-4`}>
+              {sheet.correctPoints.length > 0 && (
+                <div className="bg-emerald-50/50 dark:bg-emerald-950/15 border-2 border-emerald-300 dark:border-emerald-900/70 rounded-2xl p-4 space-y-3">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-950/60 border border-emerald-400 dark:border-emerald-700">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                    <span className="font-extrabold text-xs md:text-sm" style={{ color: "#16a34a" }}>
+                      Why Correct
+                    </span>
+                  </div>
+                  <ul className="space-y-2 text-xs md:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                    {sheet.correctPoints.map((pt, idx) => (
+                      <li key={idx} className="flex items-start gap-2">
+                        <span className="font-black text-emerald-600 dark:text-emerald-400 shrink-0 select-none">✓</span>
+                        <span dangerouslySetInnerHTML={{ __html: pt }} />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {sheet.incorrectPoints.length > 0 && (
+                <div className="bg-rose-50/50 dark:bg-rose-950/15 border-2 border-rose-300 dark:border-rose-900/70 rounded-2xl p-4 space-y-3">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-rose-100 dark:bg-rose-950/60 border border-rose-400 dark:border-rose-700">
+                    <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0" />
+                    <span className="font-extrabold text-xs md:text-sm" style={{ color: "#dc2626" }}>
+                      Why Other Options Are Incorrect
+                    </span>
+                  </div>
+                  <ul className="space-y-2 text-xs md:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                    {sheet.incorrectPoints.map((pt, idx) => (
+                      <li key={idx} className="flex items-start gap-2">
+                        <span className="font-black text-rose-600 dark:text-rose-400 shrink-0 select-none">✗</span>
+                        <span dangerouslySetInnerHTML={{ __html: pt }} />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* Row 3: Quick Revision Notes + Memory Trick */}
+          {(sheet.revisionPoints.length > 0 || sheet.memoryTrick) && (
+            <div className={`grid grid-cols-1 ${sheet.revisionPoints.length > 0 && sheet.memoryTrick ? "md:grid-cols-2" : ""} gap-4`}>
+              {sheet.revisionPoints.length > 0 && (
+                <div className="bg-teal-50/40 dark:bg-teal-950/15 border-2 border-teal-200 dark:border-teal-900/60 rounded-2xl p-4 space-y-2.5">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full border border-teal-500 dark:border-teal-400 bg-white dark:bg-slate-900">
+                    <span className="text-xs select-none">📌</span>
+                    <span className="font-bold text-xs md:text-sm text-teal-700 dark:text-teal-300">
+                      Quick Revision Notes
+                    </span>
+                  </div>
+                  <ul className="space-y-1.5 text-xs md:text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                    {sheet.revisionPoints.map((pt, idx) => (
+                      <li key={idx} className="flex items-start gap-2">
+                        <span className="font-bold text-teal-600 dark:text-teal-400 shrink-0 select-none">✓</span>
+                        <span dangerouslySetInnerHTML={{ __html: pt }} />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {sheet.memoryTrick && (
+                <div className="bg-purple-50/50 dark:bg-purple-950/15 border-2 border-purple-200 dark:border-purple-900/60 rounded-2xl p-4 space-y-2.5">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full border border-purple-500 dark:border-purple-400 bg-white dark:bg-slate-900">
+                    <Sparkles className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
+                    <span className="font-bold text-xs md:text-sm text-purple-700 dark:text-purple-300">
+                      Mnemonic / Memory Trick
+                    </span>
+                  </div>
+                  <p
+                    className="text-slate-700 dark:text-slate-200 text-xs md:text-sm leading-relaxed font-medium"
+                    dangerouslySetInnerHTML={{ __html: sheet.memoryTrick }}
+                  />
+                </div>
+              )}
+            </div>
+          )}
+        </div>
+      ) : (
+        /* Fallback Concept Box for legacy explanations */
+        s.conceptText && (
+          <div className="bg-blue-50/20 dark:bg-blue-950/5 border border-blue-100 dark:border-slate-800 rounded-2xl p-5 space-y-2">
+            <h4 className="flex items-center font-bold text-blue-700 dark:text-blue-400 text-sm tracking-tight gap-2">
+              <span className="text-base select-none">🧠</span> Concept / Explanation
+            </h4>
+            <p
+              className="text-slate-600 dark:text-slate-300 text-xs md:text-sm leading-relaxed whitespace-pre-wrap font-normal"
+              dangerouslySetInnerHTML={{ __html: s.conceptText }}
+            />
+          </div>
+        )
+      )}
+
+      {/* Given & Formula Two-Column Grid */}
+      {(s.givenData.length > 0 || s.formulas.length > 0) && (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {s.givenData.length > 0 && (
+            <div className="bg-green-50/10 dark:bg-emerald-950/5 border border-green-200 dark:border-slate-800 rounded-2xl p-4 space-y-2">
+              <h4 className="flex items-center font-bold text-green-700 dark:text-green-400 text-sm tracking-tight gap-2">
+                <span>📋</span> Given Data / Information
+              </h4>
+              <ul className="space-y-1.5 text-xs md:text-sm text-slate-700 dark:text-slate-300 font-medium">
+                {s.givenData.map((data, idx) => (
+                  <li key={idx} className="flex items-start gap-2">
+                    <span className="text-slate-400 shrink-0 select-none">•</span>
+                    <span dangerouslySetInnerHTML={{ __html: data }} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {s.formulas.length > 0 && (
+            <div className="bg-amber-50/10 dark:bg-amber-950/5 border border-amber-200 dark:border-slate-800 rounded-2xl p-4 space-y-2">
+              <h4 className="flex items-center font-bold text-amber-700 dark:text-amber-400 text-sm tracking-tight gap-2">
+                <span>⚖️</span> Formula / Principle Used
+              </h4>
+              <div
+                className="py-3 px-4 bg-white dark:bg-slate-900 border border-amber-200 dark:border-slate-800 rounded-xl text-center text-sm md:text-base text-slate-800 dark:text-slate-200 shadow-xs flex items-center justify-center font-semibold"
+                dangerouslySetInnerHTML={{ __html: s.formulas[0] }}
+              />
+              {s.formulas[1] && (
+                <p
+                  className="text-xs text-slate-500 dark:text-slate-400 leading-normal mt-2"
+                  dangerouslySetInnerHTML={{ __html: s.formulas[1] }}
+                />
+              )}
             </div>
           )}
         </div>
       )}
 
-      {/* 🔹 Stepwise Solution */}
+      {/* Stepwise Solution */}
       {s.steps.length > 0 && (
-        <div className="bg-purple-50/10 dark:bg-purple-950/5 border border-purple-100 dark:border-slate-800 rounded-2xl p-5 space-y-4">
+        <div className="bg-purple-50/20 dark:bg-purple-950/10 border-2 border-purple-200 dark:border-slate-800 rounded-2xl p-4 space-y-3">
           <h4 className="flex items-center font-bold text-purple-700 dark:text-purple-400 text-sm tracking-tight gap-2">
             <span>📋</span> Stepwise Solution
           </h4>
@@ -363,29 +526,22 @@ export default function StructuredExplanation({ explanation }: { explanation: st
               const isLast = idx === s.steps.length - 1;
               return (
                 <div key={idx} className="flex items-stretch">
-                  {/* Left tracker dot & line */}
-                  <div className="flex flex-col items-center mr-4">
-                    <div className="w-7 h-7 rounded-full bg-purple-600 border border-white dark:border-slate-900 text-white font-bold text-xs flex items-center justify-center shadow-sm shrink-0 select-none">
+                  <div className="flex flex-col items-center mr-3.5">
+                    <div className="w-6 h-6 rounded-full bg-purple-600 text-white font-bold text-xs flex items-center justify-center shadow-xs shrink-0 select-none">
                       {idx + 1}
                     </div>
                     {!isLast && (
-                      <div className="w-0.5 border-l-2 border-dashed border-purple-200 dark:border-purple-900/50 flex-1 my-2" />
+                      <div className="w-0.5 border-l-2 border-dashed border-purple-200 dark:border-purple-900/50 flex-1 my-1.5" />
                     )}
                   </div>
-                  {/* Right content card */}
-                  <div className="flex-1 pb-6 space-y-2">
-                    <h5 className="font-bold text-purple-800 dark:text-purple-300 text-xs md:text-sm pt-0.5 leading-snug">
-                      {step.title}
-                    </h5>
-                    {step.text && (
-                      <p 
-                        className="text-slate-600 dark:text-slate-300 text-xs md:text-sm leading-relaxed"
-                        dangerouslySetInnerHTML={{ __html: step.text }}
-                      />
-                    )}
+                  <div className="flex-1 pb-4 space-y-1.5">
+                    <h5
+                      className="font-bold text-purple-800 dark:text-purple-300 text-xs md:text-sm pt-0.5 leading-snug"
+                      dangerouslySetInnerHTML={{ __html: step.title }}
+                    />
                     {step.math && (
-                      <div 
-                        className="p-3.5 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl text-xs md:text-sm text-slate-800 dark:text-slate-200 shadow-sm overflow-x-auto max-w-full font-medium"
+                      <div
+                        className="p-3 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-xl text-xs md:text-sm text-slate-800 dark:text-slate-200 shadow-xs overflow-x-auto max-w-full font-medium"
                         dangerouslySetInnerHTML={{ __html: step.math }}
                       />
                     )}
@@ -397,56 +553,54 @@ export default function StructuredExplanation({ explanation }: { explanation: st
         </div>
       )}
 
-      {/* 🔍 Biological Interpretation / Logic */}
+      {/* Biological Interpretation */}
       {s.interpretation && (
-        <div className="bg-blue-50/20 dark:bg-blue-950/5 border border-blue-100 dark:border-slate-800 rounded-2xl p-5 space-y-2">
+        <div className="bg-blue-50/20 dark:bg-blue-950/5 border border-blue-100 dark:border-slate-800 rounded-2xl p-4 space-y-1.5">
           <h4 className="flex items-center font-bold text-blue-700 dark:text-blue-400 text-sm tracking-tight gap-2">
             <span className="text-base select-none">🔍</span> Biological Interpretation / Logic
           </h4>
-          <p 
+          <p
             className="text-slate-600 dark:text-slate-300 text-xs md:text-sm leading-relaxed font-normal italic"
             dangerouslySetInnerHTML={{ __html: s.interpretation }}
           />
         </div>
       )}
 
-      {/* ✅ Final Answer */}
-      <div className="bg-green-50/10 dark:bg-emerald-950/5 border border-green-200 dark:border-slate-800 rounded-2xl p-5 space-y-3 flex flex-col justify-center items-center">
-        <h4 className="flex items-center justify-center font-black text-green-700 dark:text-green-400 text-xs uppercase tracking-widest gap-2">
+      {/* Final Answer */}
+      <div className="bg-emerald-50/30 dark:bg-emerald-950/10 border-2 border-emerald-300 dark:border-emerald-900/70 rounded-2xl p-4 space-y-2 flex flex-col justify-center items-center">
+        <h4 className="flex items-center justify-center font-black text-emerald-700 dark:text-emerald-400 text-xs uppercase tracking-widest gap-2">
           <span>✅</span> Final Answer
         </h4>
         <div className="flex justify-center w-full">
-          <div 
-            className="inline-block py-3.5 px-8 bg-white dark:bg-slate-900 border border-green-500 dark:border-green-800/80 rounded-xl font-bold text-lg md:text-2xl text-slate-800 dark:text-slate-100 shadow-sm text-center min-w-[200px]"
+          <div
+            className="inline-block py-2.5 px-6 bg-white dark:bg-slate-900 border-2 border-emerald-500 dark:border-emerald-700 rounded-xl font-bold text-base md:text-xl text-blue-700 dark:text-blue-300 shadow-xs text-center min-w-[180px]"
             dangerouslySetInnerHTML={{ __html: s.finalAnswer || "Correct Answer Confirmed" }}
           />
         </div>
       </div>
 
-      {/* 💡 Exam Tip (Optional) */}
+      {/* High-Yield Exam Tip Footer Banner */}
       {s.examTip && (
-        <div className="bg-amber-50/20 dark:bg-amber-950/5 border border-dashed border-amber-200 dark:border-slate-800 rounded-2xl p-5 flex items-start space-x-3 text-xs md:text-sm text-slate-500 dark:text-slate-400">
-          <span className="text-base select-none">💡</span>
-          <div>
-            <span className="font-bold text-amber-800 dark:text-amber-400 uppercase tracking-widest text-[10px] block mb-1">Exam Tip</span>
-            <p 
-              className="leading-relaxed font-medium"
-              dangerouslySetInnerHTML={{ __html: s.examTip }}
-            />
+        <div className="bg-amber-100/70 dark:bg-amber-950/30 border-2 border-amber-300 dark:border-amber-800 rounded-2xl px-4 py-3 flex items-center gap-3 text-xs md:text-sm text-amber-950 dark:text-amber-200">
+          <Lightbulb className="w-5 h-5 text-amber-600 dark:text-amber-400 shrink-0" />
+          <div className="flex-1">
+            <span className="font-black uppercase tracking-wider text-[11px] text-amber-800 dark:text-amber-300 mr-2">
+              HIGH YIELD EXAM TIP:
+            </span>
+            <span className="font-medium" dangerouslySetInnerHTML={{ __html: s.examTip }} />
           </div>
         </div>
       )}
 
       {/* Source Reference Badge */}
       {s.source && (
-        <div className="flex flex-wrap items-center gap-1.5 pt-4 border-t border-slate-100 dark:border-slate-800 text-[10px] md:text-xs">
+        <div className="flex flex-wrap items-center gap-1.5 pt-3 border-t border-slate-100 dark:border-slate-800 text-[10px] md:text-xs">
           <span className="text-slate-500 font-black uppercase tracking-widest opacity-60 mr-1 select-none">Source:</span>
-          <span className="px-2.5 py-1 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-full text-slate-700 dark:text-slate-300 font-bold transition-all hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span className="px-2.5 py-1 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-full text-slate-700 dark:text-slate-300 font-bold">
             {s.source}
           </span>
         </div>
       )}
-
     </div>
   );
 }

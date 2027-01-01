@@ -11,6 +11,8 @@ import {
   FileText,
 } from "lucide-react";
 
+const GATE_FULL_PAPER_DIRS = new Set(["gate_xl", "gate_bt", "gate_ey"]);
+
 function getExamStats(examId: string) {
   const dir = path.join(process.cwd(), "public", "repository", "pyq", examId);
   let totalFiles = 0;
@@ -27,7 +29,12 @@ function getExamStats(examId: string) {
         totalFiles++;
         const rel = path.relative(dir, full).replace(/\\/g, "/");
         if (rel.includes("/")) {
-          groups.add(rel.split("/")[0]);
+          const topDir = rel.split("/")[0];
+          if (examId === "gate" && GATE_FULL_PAPER_DIRS.has(topDir)) {
+            fullPapers++;
+          } else {
+            groups.add(topDir);
+          }
         } else {
           fullPapers++;
         }
@@ -54,9 +61,9 @@ export default function PYQDashboard() {
     },
     {
       id: "gate",
-      name: "GATE Life Sciences (XL)",
+      name: "GATE (XL • BT • EY)",
       description:
-        "2010–2026 full papers with Sections A–G plus subject-wise modules.",
+        "Full year-wise papers for Life Sciences (XL), Biotechnology (BT) & Ecology and Evolution (EY), plus XL subject-wise modules.",
       icon: FlaskConical,
       color: "text-amber-600 dark:text-amber-400",
       bg: "bg-amber-500/10",
@@ -98,13 +105,15 @@ export default function PYQDashboard() {
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div className="grid grid-cols-1 md:grid-cols-12 gap-5">
         {exams.map((exam, idx) => (
           <Link
             key={exam.id}
             href={`/pyq/${exam.id}`}
             style={{ animationDelay: `${idx * 65}ms` }}
-            className={`group bg-bg-card rounded-2xl border border-border-subtle ${exam.border} p-6 shadow-sm hover:shadow-xl card-pop animate-pop-in flex flex-col justify-between gap-5`}
+            className={`group ${
+              idx === 0 || idx === 3 ? "md:col-span-7" : "md:col-span-5"
+            } bg-bg-card rounded-3xl border border-border-subtle ${exam.border} p-6 shadow-sm hover:shadow-xl card-pop animate-pop-in flex flex-col justify-between gap-5`}
           >
             <div className="flex items-start gap-4">
               <div

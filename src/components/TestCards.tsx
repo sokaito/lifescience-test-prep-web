@@ -78,7 +78,7 @@ export function DailyMiniQuiz({
   return (
     <div
       onClick={handleClick}
-      className={`w-full bg-bg-card rounded-2xl p-4 sm:p-5 border border-border-subtle shadow-sm hover:shadow-xl hover:border-teal-500/40 card-pop cursor-pointer group flex flex-col justify-between ${
+      className={`w-full bg-bg-card rounded-3xl p-4 sm:p-5 border border-border-subtle shadow-sm hover:shadow-xl hover:border-teal-500/40 card-pop cursor-pointer group flex flex-col justify-between ${
         isLocked ? "opacity-75" : ""
       }`}
     >

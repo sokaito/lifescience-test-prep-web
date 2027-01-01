@@ -59,11 +59,101 @@ export default function Home() {
   };
 
   return (
-    <div className="space-y-8 md:space-y-12">
+    <div className="space-y-8 md:space-y-10">
+      {/* Minimalist Bento Overview Grid */}
+      <section className="grid grid-cols-1 lg:grid-cols-12 gap-4 animate-pop-in">
+        {/* Main Hero Bento Tile */}
+        <div className="lg:col-span-7 relative overflow-hidden rounded-3xl border border-border-subtle bg-bg-card p-6 sm:p-7 flex flex-col justify-between gap-5 shadow-sm">
+          <div className="pointer-events-none absolute -top-20 -right-20 w-56 h-56 rounded-full bg-teal-500/10 blur-3xl" />
+          <div className="relative space-y-2.5">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold tracking-wide uppercase glass-panel text-teal-700 dark:text-teal-300">
+              CSIR NET • GATE • DBT BET • ICMR JRF
+            </span>
+            <h1 className="text-2xl sm:text-3xl font-bold text-text-primary tracking-tight leading-tight">
+              Master Life Sciences, One Concept at a Time
+            </h1>
+            <p className="text-xs sm:text-sm text-text-secondary max-w-xl leading-relaxed">
+              Practice 9,500+ authentic PYQs and timed mock tests with visual whiteboard study-sheet explanations.
+            </p>
+          </div>
+          <div className="relative flex flex-wrap items-center gap-2.5">
+            <Link
+              href="/pyq"
+              className="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 tab-click-anim"
+            >
+              <PlayCircle className="w-4 h-4" />
+              <span>Explore PYQ Bank</span>
+            </Link>
+            <Link
+              href="/test-series"
+              className="px-4 py-2.5 rounded-xl glass-panel hover:bg-bg-main text-text-primary text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5 tab-click-anim"
+            >
+              <span>Test Series</span>
+              <ChevronRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </div>
+
+        {/* Right Stacked Bento Tiles */}
+        <div className="lg:col-span-5 grid grid-cols-2 gap-4">
+          <Link
+            href="/pyq/gate"
+            className="rounded-3xl border border-border-subtle bg-bg-card hover:border-amber-500/40 p-5 flex flex-col justify-between gap-3 shadow-sm card-pop"
+          >
+            <span className="w-fit px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-500/10 text-amber-700 dark:text-amber-300">
+              GATE
+            </span>
+            <div>
+              <div className="text-xl sm:text-2xl font-bold text-text-primary">3,870+</div>
+              <div className="text-xs text-text-secondary mt-0.5">XL • BT • Zoology PYQs</div>
+            </div>
+          </Link>
+
+          <Link
+            href="/pyq/csir_net"
+            className="rounded-3xl border border-border-subtle bg-bg-card hover:border-blue-500/40 p-5 flex flex-col justify-between gap-3 shadow-sm card-pop"
+          >
+            <span className="w-fit px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-blue-500/10 text-blue-700 dark:text-blue-300">
+              CSIR NET
+            </span>
+            <div>
+              <div className="text-xl sm:text-2xl font-bold text-text-primary">1,030+</div>
+              <div className="text-xs text-text-secondary mt-0.5">Shift-wise Part A/B/C</div>
+            </div>
+          </Link>
+
+          <Link
+            href="/pyq/dbt_bet"
+            className="rounded-3xl border border-border-subtle bg-bg-card hover:border-teal-500/40 p-5 flex flex-col justify-between gap-3 shadow-sm card-pop"
+          >
+            <span className="w-fit px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-teal-500/10 text-teal-700 dark:text-teal-300">
+              DBT BET
+            </span>
+            <div>
+              <div className="text-xl sm:text-2xl font-bold text-text-primary">3,100</div>
+              <div className="text-xs text-text-secondary mt-0.5">Solved Study Sheets</div>
+            </div>
+          </Link>
+
+          <Link
+            href="/pyq/icmr_jrf"
+            className="rounded-3xl border border-border-subtle bg-bg-card hover:border-violet-500/40 p-5 flex flex-col justify-between gap-3 shadow-sm card-pop"
+          >
+            <span className="w-fit px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-violet-500/10 text-violet-700 dark:text-violet-300">
+              ICMR JRF
+            </span>
+            <div>
+              <div className="text-xl sm:text-2xl font-bold text-text-primary">1,550+</div>
+              <div className="text-xs text-text-secondary mt-0.5">15 Subject Modules</div>
+            </div>
+          </Link>
+        </div>
+      </section>
+
       {/* Web-Only Android App Banner (completely hidden inside Android APK) */}
       {isReady && !isNativeApp && (
         <section className="animate-pop-in">
-          <div className="bg-bg-card border border-teal-500/25 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm card-pop">
+          <div className="glass-panel rounded-3xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 card-pop">
             <div className="flex items-center gap-3.5">
               <div className="w-11 h-11 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0">
                 <Smartphone className="w-5 h-5" />

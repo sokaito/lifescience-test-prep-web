@@ -37,11 +37,10 @@ export function compareAnswers(user: string | null | undefined, correct: string 
     return normCorrect.split(" ; ").some((part) => compareAnswers(user, part.trim()));
   }
   
-  // Try numerical comparison
-  const userNum = parseFloat(normUser);
-  const correctNum = parseFloat(normCorrect);
-  if (!isNaN(userNum) && !isNaN(correctNum)) {
-    return userNum === correctNum;
+  // Try strict numerical comparison ONLY when both entire strings are pure numbers
+  const numRegex = /^-?(?:\d+\.?\d*|\.\d+)$/;
+  if (numRegex.test(normUser) && numRegex.test(normCorrect)) {
+    return Number(normUser) === Number(normCorrect);
   }
   
   return false;

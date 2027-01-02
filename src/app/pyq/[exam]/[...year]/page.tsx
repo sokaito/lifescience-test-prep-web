@@ -200,6 +200,7 @@ export default function PYQTestEngine() {
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(false);
   const [isEditingTimer, setIsEditingTimer] = useState<boolean>(false);
   const [timerInput, setTimerInput] = useState<string>("01:00");
+  const [showTimeUpModal, setShowTimeUpModal] = useState<boolean>(false);
 
   useEffect(() => {
     if (!isTimerRunning) return;
@@ -208,7 +209,14 @@ export default function PYQTestEngine() {
       return;
     }
     const id = setInterval(() => {
-      setTimerSeconds((prev) => (prev <= 1 ? 0 : prev - 1));
+      setTimerSeconds((prev) => {
+        if (prev <= 1) {
+          setIsTimerRunning(false);
+          setShowTimeUpModal(true);
+          return 0;
+        }
+        return prev - 1;
+      });
     }, 1000);
     return () => clearInterval(id);
   }, [isTimerRunning, timerSeconds]);
@@ -515,8 +523,8 @@ export default function PYQTestEngine() {
 
   return (
     <div className="w-full space-y-3.5">
-      {/* Top Paper Header */}
-      <div className="bg-bg-card border border-border-subtle rounded-2xl px-4 py-3 shadow-sm flex flex-wrap items-center justify-between gap-3">
+      {/* Sticky Top Paper Header (keeps timer & palette toggle visible on scroll) */}
+      <div className="sticky top-14 md:top-16 z-30 glass-panel rounded-2xl px-4 py-2.5 shadow-sm flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 min-w-0">
           <Link
             href={`/pyq/${exam}`}
@@ -1018,10 +1026,50 @@ export default function PYQTestEngine() {
 
           {/* Desktop Collapsible Right Palette */}
           {!isPaletteCollapsed && (
-            <aside className="hidden lg:block w-[290px] xl:w-[310px] shrink-0 bg-bg-card rounded-2xl border border-border-subtle shadow-sm overflow-hidden sticky top-20 animate-pop-in">
+            <aside className="hidden lg:block w-[290px] xl:w-[310px] shrink-0 bg-bg-card rounded-2xl border border-border-subtle shadow-sm overflow-hidden sticky top-32 animate-pop-in">
               <PaletteBody />
             </aside>
           )}
+        </div>
+      )}
+
+      {/* Time's Up Pop-Up Modal */}
+      {showTimeUpModal && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/55 backdrop-blur-xs p-4 animate-in fade-in">
+          <div className="w-full max-w-sm bg-bg-card border-2 border-rose-500/40 rounded-3xl p-6 shadow-2xl text-center space-y-4 animate-pop-in">
+            <div className="w-12 h-12 rounded-2xl bg-rose-500/12 text-rose-600 dark:text-rose-400 flex items-center justify-center mx-auto">
+              <Timer className="w-6 h-6" />
+            </div>
+            <div className="space-y-1">
+              <h3 className="text-lg font-bold text-text-primary">
+                ⏰ Time&apos;s Up!
+              </h3>
+              <p className="text-xs sm:text-sm text-text-secondary">
+                Your {formatClock(timerDuration)} timer has finished.
+              </p>
+            </div>
+            <div className="flex items-center gap-2.5 pt-1">
+              <button
+                type="button"
+                onClick={() => {
+                  setShowTimeUpModal(false);
+                  setTimerSeconds(timerDuration);
+                  setIsTimerRunning(true);
+                }}
+                className="flex-1 py-2.5 px-4 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs sm:text-sm font-semibold inline-flex items-center justify-center gap-1.5 tab-click-anim"
+              >
+                <RotateCcw className="w-4 h-4" />
+                <span>Restart Timer</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowTimeUpModal(false)}
+                className="flex-1 py-2.5 px-4 rounded-xl border border-border-subtle bg-bg-main hover:bg-bg-card text-text-primary text-xs sm:text-sm font-semibold tab-click-anim"
+              >
+                Dismiss
+              </button>
+            </div>
+          </div>
         </div>
       )}
 

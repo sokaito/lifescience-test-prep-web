@@ -48,7 +48,7 @@ export function compareAnswers(user: string | null | undefined, correct: string 
 
 function parseLetteredItems(str: string): string[] {
   const items: string[] = [];
-  const regex = /\b([P-Zp-z])[\.\-\)]\s*(.+?)(?=\s*[P-Zp-z][\.\-\)]\s*|Column\s*II|$)/gi;
+  const regex = /\b([P-Zp-z])[\.\-\)]\s*(.+?)(?=\s*\b[P-Zp-z][\.\-\)]\s*|\s*Column\s*II|\s*\b1\.\s*|$)/gi;
   let match;
   while ((match = regex.exec(str)) !== null) {
     let content = match[2].trim();
@@ -151,32 +151,52 @@ export function parseColumnMatchQuestion(qText: string): ParsedMatchQuestion | n
   const col1Match = qText.match(col1Regex);
   const col2Match = qText.match(col2Regex);
 
-  if (!col1Match || !col2Match) {
-    return null;
+  if (col1Match && col2Match) {
+    const col1Idx = col1Match.index;
+    const col2Idx = col2Match.index;
+
+    if (col1Idx !== undefined && col2Idx !== undefined && col1Idx < col2Idx) {
+      const preamble = qText.substring(0, col1Idx).trim();
+      const col1Str = qText.substring(col1Idx, col2Idx).trim();
+      const col2Str = qText.substring(col2Idx).trim();
+
+      const col1Header = col1Match[1]?.trim() || "List I";
+      const col2Header = col2Match[1]?.trim() || "List II";
+
+      const list_1 = parseLetteredItems(col1Str);
+      const list_2 = parseNumberedItems(col2Str);
+
+      if (list_1.length >= 2 && list_2.length >= 2) {
+        return { preamble, list_1, list_2, col1Header, col2Header };
+      }
+    }
   }
 
-  const col1Idx = col1Match.index;
-  const col2Idx = col2Match.index;
+  // Fallback: match "Header1: P. ... Q. ... R. ... S. ... Header2: 1. ... 2. ... 3. ... 4. ..."
+  const pMatch = qText.match(/(?:([A-Z][A-Za-z0-9\s\-()]{2,45}):\s*)?\bP\.\s+/);
+  if (pMatch && pMatch.index !== undefined) {
+    const afterP = qText.substring(pMatch.index);
+    const numMatch = afterP.match(/(?:([A-Z][A-Za-z0-9\s\-()]{2,45}):\s*)?\b1\.\s+/);
+    if (numMatch && numMatch.index !== undefined && /\bQ\.\s+/.test(afterP.substring(0, numMatch.index))) {
+      const col1Start = pMatch.index;
+      const col2Start = col1Start + numMatch.index;
+      const preamble = qText.substring(0, col1Start).trim();
+      const col1Str = qText.substring(col1Start, col2Start).trim();
+      const col2Str = qText.substring(col2Start).trim();
 
-  if (col1Idx === undefined || col2Idx === undefined || col1Idx > col2Idx) {
-    return null;
+      const col1Header = pMatch[1]?.trim() || "List I";
+      const col2Header = numMatch[1]?.trim() || "List II";
+
+      const list_1 = parseLetteredItems(col1Str);
+      const list_2 = parseNumberedItems(col2Str);
+
+      if (list_1.length >= 2 && list_2.length >= 2) {
+        return { preamble, list_1, list_2, col1Header, col2Header };
+      }
+    }
   }
 
-  const preamble = qText.substring(0, col1Idx).trim();
-  const col1Str = qText.substring(col1Idx, col2Idx).trim();
-  const col2Str = qText.substring(col2Idx).trim();
-
-  const col1Header = col1Match[1]?.trim() || "List I";
-  const col2Header = col2Match[1]?.trim() || "List II";
-
-  const list_1 = parseLetteredItems(col1Str);
-  const list_2 = parseNumberedItems(col2Str);
-
-  if (list_1.length === 0 || list_2.length === 0) {
-    return null;
-  }
-
-  return { preamble, list_1, list_2, col1Header, col2Header };
+  return null;
 }
 
 

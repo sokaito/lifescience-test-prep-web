@@ -28,6 +28,14 @@ export function compareAnswers(user: string | null | undefined, correct: string 
   if (!normCorrect) return false;
   if (normCorrect === "*") return normUser !== "";
   if (normUser === normCorrect) return true;
+
+  // Support multiple valid answers (e.g. "Option A || Option B" or "(A) ... ; (D) ...")
+  if (normCorrect.includes("||")) {
+    return normCorrect.split("||").some((part) => compareAnswers(user, part.trim()));
+  }
+  if (normCorrect.includes(" ; ")) {
+    return normCorrect.split(" ; ").some((part) => compareAnswers(user, part.trim()));
+  }
   
   // Try numerical comparison
   const userNum = parseFloat(normUser);
@@ -82,34 +90,54 @@ export interface ParsedMatchQuestion {
 export function formatQuestionStatements(qText: string): string {
   if (!qText || typeof qText !== "string") return qText;
 
-  let text = qText.trim();
+  let text = qText.replace(/\r\n/g, "\n").trim();
+
+  // 0. Heal accidental mid-sentence OCR line breaks (line ends with word/comma and next line starts with lowercase word)
+  text = text.replace(/([a-zA-Z0-9,;])\n([a-z])/g, "$1 $2");
 
   // 1. Separate Group / Column / Medium / List headers with double newlines
-  text = text.replace(/([^\n])\s*((?:Group|Column|Medium|List|Table)\s*I(?:\s*\([^)]+\))?\s*:)/gi, '$1\n\n$2');
-  text = text.replace(/([^\n])\s*((?:Group|Column|Medium|List|Table)\s*II(?:\s*\([^)]+\))?\s*:)/gi, '$1\n\n$2');
+  text = text.replace(/([^\n])\s*((?:Group|Column|Medium|List|Table)\s*I(?:\s*\([^)]+\))?\s*:)/gi, "$1\n\n$2");
+  text = text.replace(/([^\n])\s*((?:Group|Column|Medium|List|Table)\s*II(?:\s*\([^)]+\))?\s*:)/gi, "$1\n\n$2");
 
-  // 2. Format P. Q. R. S. (T.) items onto separate lines if clustered together
+  // 2. Format P. Q. R. S. (T. U.) items onto separate lines if clustered together
   if (/\bP\.\s+.+?\bQ\.\s+.+?\bR\.\s+.+?\bS\.\s+/.test(text)) {
-    text = text.replace(/([^\n])\s*\bP\.\s+/g, '$1\n\nP. ');
-    text = text.replace(/([^\n])\s*\bQ\.\s+/g, '$1\nQ. ');
-    text = text.replace(/([^\n])\s*\bR\.\s+/g, '$1\nR. ');
-    text = text.replace(/([^\n])\s*\bS\.\s+/g, '$1\nS. ');
-    text = text.replace(/([^\n])\s*\bT\.\s+/g, '$1\nT. ');
-    text = text.replace(/([^\n])\s*\bU\.\s+/g, '$1\nU. ');
+    text = text.replace(/([^\n])\s*\bP\.\s+/g, "$1\n\nP. ");
+    text = text.replace(/([^\n])\s*\bQ\.\s+/g, "$1\nQ. ");
+    text = text.replace(/([^\n])\s*\bR\.\s+/g, "$1\nR. ");
+    text = text.replace(/([^\n])\s*\bS\.\s+/g, "$1\nS. ");
+    text = text.replace(/([^\n])\s*\bT\.\s+/g, "$1\nT. ");
+    text = text.replace(/([^\n])\s*\bU\.\s+/g, "$1\nU. ");
   }
 
-  // 3. Format 1. 2. 3. 4. items onto separate lines if clustered in matching / statement lists
+  // 3. Format A. B. C. D. statement items onto separate lines when clustered
+  if (/\bA\.\s+.+?\bB\.\s+.+?\bC\.\s+/.test(text)) {
+    text = text.replace(/([^\n])\s*\bA\.\s+/g, "$1\n\nA. ");
+    text = text.replace(/([^\n])\s*\bB\.\s+/g, "$1\nB. ");
+    text = text.replace(/([^\n])\s*\bC\.\s+/g, "$1\nC. ");
+    text = text.replace(/([^\n])\s*\bD\.\s+/g, "$1\nD. ");
+    text = text.replace(/([^\n])\s*\bE\.\s+/g, "$1\nE. ");
+  }
+
+  // 4. Format (i) (ii) (iii) (iv) items onto separate lines when clustered
+  if (/\(i\)\s+.+?\(ii\)\s+.+?\(iii\)\s+/.test(text)) {
+    text = text.replace(/([^\n])\s*\(i\)\s+/g, "$1\n\n(i) ");
+    text = text.replace(/([^\n])\s*\(ii\)\s+/g, "$1\n(ii) ");
+    text = text.replace(/([^\n])\s*\(iii\)\s+/g, "$1\n(iii) ");
+    text = text.replace(/([^\n])\s*\(iv\)\s+/g, "$1\n(iv) ");
+  }
+
+  // 5. Format 1. 2. 3. 4. items onto separate lines if clustered in matching / statement lists
   if (/(?:Group\s*II|Column\s*II|Medium\s*II|List\s*II|statements|features|properties|below|following)[\s\S]*?\b1\.\s+[\s\S]+?\b2\.\s+[\s\S]+?\b3\.\s+/i.test(text)) {
-    text = text.replace(/([^\n])\s*\b1\.\s+/g, '$1\n1. ');
-    text = text.replace(/([^\n])\s*\b2\.\s+/g, '$1\n2. ');
-    text = text.replace(/([^\n])\s*\b3\.\s+/g, '$1\n3. ');
-    text = text.replace(/([^\n])\s*\b4\.\s+/g, '$1\n4. ');
-    text = text.replace(/([^\n])\s*\b5\.\s+/g, '$1\n5. ');
-    text = text.replace(/([^\n])\s*\b6\.\s+/g, '$1\n6. ');
-    text = text.replace(/([^\n])\s*\b7\.\s+/g, '$1\n7. ');
+    text = text.replace(/([^\n])\s*\b1\.\s+/g, "$1\n1. ");
+    text = text.replace(/([^\n])\s*\b2\.\s+/g, "$1\n2. ");
+    text = text.replace(/([^\n])\s*\b3\.\s+/g, "$1\n3. ");
+    text = text.replace(/([^\n])\s*\b4\.\s+/g, "$1\n4. ");
+    text = text.replace(/([^\n])\s*\b5\.\s+/g, "$1\n5. ");
+    text = text.replace(/([^\n])\s*\b6\.\s+/g, "$1\n6. ");
+    text = text.replace(/([^\n])\s*\b7\.\s+/g, "$1\n7. ");
   }
 
-  return text.replace(/\n{3,}/g, '\n\n').trim();
+  return text.replace(/\n{3,}/g, "\n\n").trim();
 }
 
 /**

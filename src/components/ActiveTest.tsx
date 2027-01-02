@@ -30,7 +30,7 @@ import {
   getTestProgress,
   Question,
 } from "@/lib/testEngine";
-import { compareAnswers, parseColumnMatchQuestion } from "@/lib/utils";
+import { compareAnswers, parseColumnMatchQuestion, formatQuestionStatements } from "@/lib/utils";
 
 export default function ActiveTest({ testId }: { testId: string }) {
   const { user, isGuest } = useAuth();
@@ -560,8 +560,8 @@ export default function ActiveTest({ testId }: { testId: string }) {
             {(() => {
               const parsedColumnMatch = parseColumnMatchQuestion(q.question);
               const questionHtml = parsedColumnMatch
-                ? parsedColumnMatch.preamble
-                : q.question;
+                ? formatQuestionStatements(parsedColumnMatch.preamble)
+                : formatQuestionStatements(q.question);
               const optionLetters = ["A", "B", "C", "D", "E", "F"];
 
               return (

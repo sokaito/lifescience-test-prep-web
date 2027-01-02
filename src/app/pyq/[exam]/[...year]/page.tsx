@@ -26,6 +26,7 @@ import {
   shuffleArray,
   compareAnswers,
   parseColumnMatchQuestion,
+  formatQuestionStatements,
 } from "@/lib/utils";
 
 interface PYQQuestion {
@@ -46,8 +47,33 @@ interface PYQQuestion {
   section?: string;
 }
 
-const getSectionLabel = (sec: string, exam: string) => {
+const getGateStream = (year: string): "xl" | "bt" | "ey" => {
+  if (year.startsWith("gate_bt/")) return "bt";
+  if (year.startsWith("gate_ey/")) return "ey";
+  return "xl";
+};
+
+const getSectionLabel = (sec: string, exam: string, year: string = "") => {
   if (exam === "gate") {
+    const stream = getGateStream(year);
+    if (stream === "bt") {
+      const btMap: Record<string, string> = {
+        A: "Sec A: GA",
+        B: "Sec B: BT",
+        GA: "GA: Aptitude",
+        BT: "BT: Biotech",
+      };
+      return btMap[sec] || (sec.startsWith("Section") ? sec : `Section ${sec}`);
+    }
+    if (stream === "ey") {
+      const eyMap: Record<string, string> = {
+        A: "Sec A: GA",
+        B: "Sec B: EY",
+        GA: "GA: Aptitude",
+        EY: "EY: Ecology",
+      };
+      return eyMap[sec] || (sec.startsWith("Section") ? sec : `Section ${sec}`);
+    }
     const map: Record<string, string> = {
       A: "Sec A: GA",
       B: "Sec B: Chemistry",
@@ -69,8 +95,27 @@ const getSectionLabel = (sec: string, exam: string) => {
   return `Section ${sec}`;
 };
 
-const getSectionFullName = (sec: string, exam: string) => {
+const getSectionFullName = (sec: string, exam: string, year: string = "") => {
   if (exam === "gate") {
+    const stream = getGateStream(year);
+    if (stream === "bt") {
+      const btMap: Record<string, string> = {
+        A: "Section A: General Aptitude (GA)",
+        B: "Section B: Biotechnology (BT)",
+        GA: "Section A: General Aptitude (GA)",
+        BT: "Section B: Biotechnology (BT)",
+      };
+      return btMap[sec] || (sec.startsWith("Section") ? sec : `Section ${sec}`);
+    }
+    if (stream === "ey") {
+      const eyMap: Record<string, string> = {
+        A: "Section A: General Aptitude (GA)",
+        B: "Section B: Ecology and Evolution (EY)",
+        GA: "Section A: General Aptitude (GA)",
+        EY: "Section B: Ecology and Evolution (EY)",
+      };
+      return eyMap[sec] || (sec.startsWith("Section") ? sec : `Section ${sec}`);
+    }
     const map: Record<string, string> = {
       A: "Section A: General Aptitude (GA)",
       B: "Section B: Chemistry (XL-P)",
@@ -105,11 +150,16 @@ const formatYearName = (y: string) => {
     .join(" ");
 };
 
-const formatExamTitle = (exam: string) => {
+const formatExamTitle = (exam: string, year: string = "") => {
+  if (exam === "gate") {
+    if (year.startsWith("gate_bt/")) return "GATE BT";
+    if (year.startsWith("gate_ey/")) return "GATE EY";
+    if (year.startsWith("gate_xl/")) return "GATE XL";
+    return "GATE XL";
+  }
   const names: Record<string, string> = {
     csir_net: "CSIR NET",
     dbt_bet: "DBT BET",
-    gate: "GATE XL",
     icmr_jrf: "ICMR JRF",
   };
   return names[exam] || exam.replace("_", " ").toUpperCase();
@@ -428,14 +478,14 @@ export default function PYQTestEngine() {
           </Link>
           <div className="min-w-0">
             <h1 className="text-sm sm:text-base font-bold text-text-primary truncate">
-              {formatExamTitle(exam)} •{" "}
+              {formatExamTitle(exam, year)} •{" "}
               <span className="text-teal-600 dark:text-teal-400">
                 {formatYearName(year)}
               </span>
             </h1>
             <p className="text-xs text-text-secondary truncate">
               {sections.length > 0
-                ? `${getSectionFullName(activeSection, exam)} • `
+                ? `${getSectionFullName(activeSection, exam, year)} • `
                 : ""}
               Question {filteredQuestions.length > 0 ? currentIndex + 1 : 0} of{" "}
               {filteredQuestions.length}
@@ -505,7 +555,7 @@ export default function PYQTestEngine() {
                     : "text-text-secondary hover:text-text-primary hover:bg-bg-main"
                 }`}
               >
-                {getSectionLabel(sec, exam)}
+                {getSectionLabel(sec, exam, year)}
               </button>
             );
           })}
@@ -595,8 +645,8 @@ export default function PYQTestEngine() {
                   question.question
                 );
                 const questionHtml = parsedColumnMatch
-                  ? parsedColumnMatch.preamble
-                  : question.question;
+                  ? formatQuestionStatements(parsedColumnMatch.preamble)
+                  : formatQuestionStatements(question.question);
                 const optionLetters = ["A", "B", "C", "D", "E", "F"];
 
                 return (

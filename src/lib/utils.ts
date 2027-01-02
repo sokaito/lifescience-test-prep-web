@@ -48,28 +48,42 @@ export function compareAnswers(user: string | null | undefined, correct: string 
 
 function parseLetteredItems(str: string): string[] {
   const items: string[] = [];
-  const regex = /\b([P-Zp-z])[\.\-\)]\s*(.+?)(?=\s*\b[P-Zp-z][\.\-\)]\s*|\s*Column\s*II|\s*\b1\.\s*|$)/gi;
+  const regex = /(?:^|\s)\(?([P-Zp-z])[\.\-\)]\s*(.+?)(?=\s*\(?[P-Zp-z][\.\-\)]\s*|\s*(?:Column|Group|List|Medium|Table)[\s\-]*(?:II|B|2|Y)\b|\s*\(?1[\.\-\)]\s*|$)/gi;
   let match;
   while ((match = regex.exec(str)) !== null) {
     let content = match[2].trim();
     if (content.endsWith(',') || content.endsWith('.')) {
       content = content.slice(0, -1).trim();
     }
-    items.push(content);
+    if (content) items.push(content);
   }
   return items;
 }
 
 function parseNumberedItems(str: string): string[] {
   const items: string[] = [];
-  const regex = /\b(\d+)[\.\-\)]\s*(.+?)(?=\s*\d+[\.\-\)]\s*|$)/gi;
+  const regex = /(?:^|\s)\(?(\d+)[\.\-\)]\s*(.+?)(?=\s*\(?\d+[\.\-\)]\s*|$)/gi;
   let match;
   while ((match = regex.exec(str)) !== null) {
     let content = match[2].trim();
     if (content.endsWith(',') || content.endsWith('.')) {
       content = content.slice(0, -1).trim();
     }
-    items.push(content);
+    if (content) items.push(content);
+  }
+  return items;
+}
+
+function parseRomanItems(str: string): string[] {
+  const items: string[] = [];
+  const regex = /(?:^|\s)\(?((?:iv|iii|ii|i|v|IV|III|II|I|V))[\.\-\)]\s*(.+?)(?=\s*\(?(?:iv|iii|ii|i|v|IV|III|II|I|V)[\.\-\)]\s*|$)/g;
+  let match;
+  while ((match = regex.exec(str)) !== null) {
+    let content = match[2].trim();
+    if (content.endsWith(',') || content.endsWith('.')) {
+      content = content.slice(0, -1).trim();
+    }
+    if (content) items.push(content);
   }
   return items;
 }
@@ -145,8 +159,8 @@ export function formatQuestionStatements(qText: string): string {
 export function parseColumnMatchQuestion(qText: string): ParsedMatchQuestion | null {
   if (!qText) return null;
 
-  const col1Regex = /((?:Column|Group|Medium|List|Table)\s*I(?:\s*\([^)]+\))?)\s*(?::|\b\s*[P-Zp-z]\.)/i;
-  const col2Regex = /((?:Column|Group|Medium|List|Table)\s*II(?:\s*\([^)]+\))?)\s*(?::|\b\s*\d)/i;
+  const col1Regex = /((?:Column|Group|Medium|List|Table)[\s\-]*(?:I|A|1|X)(?:\s*\([^)]+\))?)\s*(?::|\s+)/i;
+  const col2Regex = /((?:Column|Group|Medium|List|Table)[\s\-]*(?:II|B|2|Y)(?:\s*\([^)]+\))?)\s*(?::|\s+)/i;
 
   const col1Match = qText.match(col1Regex);
   const col2Match = qText.match(col2Regex);
@@ -157,14 +171,34 @@ export function parseColumnMatchQuestion(qText: string): ParsedMatchQuestion | n
 
     if (col1Idx !== undefined && col2Idx !== undefined && col1Idx < col2Idx) {
       const preamble = qText.substring(0, col1Idx).trim();
+      const col1Header = col1Match[1]?.trim() || "List I";
+      const col2Header = col2Match[1]?.trim() || "List II";
+      const betweenHeaders = qText.substring(col1Idx + col1Match[0].length, col2Idx).trim();
+      const afterCol2 = qText.substring(col2Idx + col2Match[0].length).trim();
+
+      // Case A: Side-by-side headers ("Group-I  Group-II  (P) ... (i) ... (Q) ... (ii) ...")
+      if (betweenHeaders.length === 0 && afterCol2.length > 0) {
+        const list_1: string[] = [];
+        const list_2: string[] = [];
+        const interleavedRegex = /\(?([P-Zp-z])[\.\)\-]\s*([^\n]+?)\s+\(?((?:iv|iii|ii|i|v|IV|III|II|I|V|\d+))[\.\)\-]\s*([^\n]+?)(?=\s*\(?[P-Zp-z][\.\)\-]|\s*$)/g;
+        let m;
+        while ((m = interleavedRegex.exec(afterCol2)) !== null) {
+          list_1.push(m[2].trim().replace(/[,\.]$/, ""));
+          list_2.push(m[4].trim().replace(/[,\.]$/, ""));
+        }
+        if (list_1.length >= 2 && list_2.length >= 2) {
+          return { preamble, list_1, list_2, col1Header, col2Header };
+        }
+      }
+
+      // Case B: Sequential blocks ("Group-I: P. ... Q. ... Group-II: 1. ... 2. ...")
       const col1Str = qText.substring(col1Idx, col2Idx).trim();
       const col2Str = qText.substring(col2Idx).trim();
 
-      const col1Header = col1Match[1]?.trim() || "List I";
-      const col2Header = col2Match[1]?.trim() || "List II";
-
-      const list_1 = parseLetteredItems(col1Str);
-      const list_2 = parseNumberedItems(col2Str);
+      let list_1 = parseLetteredItems(col1Str);
+      if (list_1.length < 2) list_1 = parseNumberedItems(col1Str);
+      let list_2 = parseNumberedItems(col2Str);
+      if (list_2.length < 2) list_2 = parseRomanItems(col2Str);
 
       if (list_1.length >= 2 && list_2.length >= 2) {
         return { preamble, list_1, list_2, col1Header, col2Header };
@@ -173,11 +207,11 @@ export function parseColumnMatchQuestion(qText: string): ParsedMatchQuestion | n
   }
 
   // Fallback: match "Header1: P. ... Q. ... R. ... S. ... Header2: 1. ... 2. ... 3. ... 4. ..."
-  const pMatch = qText.match(/(?:([A-Z][A-Za-z0-9\s\-()]{2,45}):\s*)?\bP\.\s+/);
+  const pMatch = qText.match(/(?:([A-Z][A-Za-z0-9\s\-()]{2,45}):\s*)?(?:\(P\)|P[\.\)])\s+/);
   if (pMatch && pMatch.index !== undefined) {
     const afterP = qText.substring(pMatch.index);
-    const numMatch = afterP.match(/(?:([A-Z][A-Za-z0-9\s\-()]{2,45}):\s*)?\b1\.\s+/);
-    if (numMatch && numMatch.index !== undefined && /\bQ\.\s+/.test(afterP.substring(0, numMatch.index))) {
+    const numMatch = afterP.match(/(?:([A-Z][A-Za-z0-9\s\-()]{2,45}):\s*)?(?:\(1\)|1[\.\)]|\(i\)|i[\.\)])\s+/);
+    if (numMatch && numMatch.index !== undefined && /(?:\(Q\)|Q[\.\)])\s+/.test(afterP.substring(0, numMatch.index))) {
       const col1Start = pMatch.index;
       const col2Start = col1Start + numMatch.index;
       const preamble = qText.substring(0, col1Start).trim();
@@ -188,7 +222,8 @@ export function parseColumnMatchQuestion(qText: string): ParsedMatchQuestion | n
       const col2Header = numMatch[1]?.trim() || "List II";
 
       const list_1 = parseLetteredItems(col1Str);
-      const list_2 = parseNumberedItems(col2Str);
+      let list_2 = parseNumberedItems(col2Str);
+      if (list_2.length < 2) list_2 = parseRomanItems(col2Str);
 
       if (list_1.length >= 2 && list_2.length >= 2) {
         return { preamble, list_1, list_2, col1Header, col2Header };

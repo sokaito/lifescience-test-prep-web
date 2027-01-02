@@ -2,6 +2,7 @@
 
 import React from "react";
 import { Question } from "@/lib/testEngine";
+import { compareAnswers } from "@/lib/utils";
 
 interface MatchFollowingMCQProps {
   question: Question;
@@ -28,35 +29,54 @@ export default function MatchFollowingMCQ({
   const h1 = col1Header || "List I";
   const h2 = col2Header || "List II";
 
+  // Auto-detect column labels from options so table markers always match the MCQ options
+  const optBlob = options.join(" ");
+  const usesPQRS = /\b[PQRS][\-\s\.\):]+\s*(?:\d|[ivxIVX]+|[a-dA-D])/i.test(optBlob);
+  const usesNumLeft = !usesPQRS && /\b[1-4][\-\s\.\):]+\s*[A-Za-z]/i.test(optBlob);
+  const usesNumRight = /\b[PQRSABCD][\-\s\.\):]+\s*[1-9]\b/i.test(optBlob);
+  const usesUpperRomanRight = !usesNumRight && /\b[PQRSABCD][\-\s\.\):]+\s*(?:I|II|III|IV|V)\b/.test(optBlob);
+
+  const getCol1Label = (idx: number) => {
+    if (usesPQRS) return String.fromCharCode(80 + idx); // P, Q, R, S
+    if (usesNumLeft) return String(idx + 1); // 1, 2, 3, 4
+    return String.fromCharCode(65 + idx); // A, B, C, D
+  };
+
+  const getCol2Label = (idx: number) => {
+    if (usesNumRight) return String(idx + 1); // 1, 2, 3, 4
+    if (usesUpperRomanRight) return romanize(idx + 1).toUpperCase(); // I, II, III, IV
+    return romanize(idx + 1); // i, ii, iii, iv
+  };
+
   // Find the maximum length to iterate through rows
   const rowCount = Math.max(list_1.length, list_2.length);
 
   return (
-    <div className="space-y-6">
-      {/* Exam Style Table */}
-      <div className="overflow-x-auto -mx-1 md:mx-0">
-        <table className="w-full border-collapse border border-border-subtle dark:border-gray-700 text-sm md:text-base bg-bg-card transition-colors">
+    <div className="space-y-5">
+      {/* Exam Style Match-the-Following Table */}
+      <div className="overflow-x-auto rounded-2xl border border-border-subtle shadow-xs">
+        <table className="w-full border-collapse text-sm md:text-base bg-bg-card transition-colors">
           <thead>
-            <tr className="bg-bg-main dark:bg-gray-800/50 transition-colors">
-              <th className="border border-border-subtle dark:border-gray-700 p-2 md:p-3 text-left font-bold text-text-primary w-12 md:w-16">#</th>
-              <th className="border border-border-subtle dark:border-gray-700 p-2 md:p-3 text-left font-bold text-text-primary">{h1}</th>
-              <th className="border border-border-subtle dark:border-gray-700 p-2 md:p-3 text-left font-bold text-text-primary w-12 md:w-16">#</th>
-              <th className="border border-border-subtle dark:border-gray-700 p-2 md:p-3 text-left font-bold text-text-primary">{h2}</th>
+            <tr className="bg-bg-main/80 dark:bg-slate-800/70 border-b border-border-subtle">
+              <th className="border-r border-border-subtle p-2.5 md:p-3 text-center font-bold text-text-secondary w-11 md:w-14">#</th>
+              <th className="border-r border-border-subtle p-2.5 md:p-3 text-left font-bold text-text-primary">{h1}</th>
+              <th className="border-r border-border-subtle p-2.5 md:p-3 text-center font-bold text-text-secondary w-11 md:w-14">#</th>
+              <th className="p-2.5 md:p-3 text-left font-bold text-text-primary">{h2}</th>
             </tr>
           </thead>
           <tbody>
             {Array.from({ length: rowCount }).map((_, idx) => (
-              <tr key={idx} className="hover:bg-bg-main/50 dark:hover:bg-gray-800/30 transition-colors">
-                <td className="border border-border-subtle dark:border-gray-700 p-2 md:p-3 font-bold text-accent-main text-center bg-bg-main/30">
-                  {String.fromCharCode(65 + idx)} {/* A, B, C, D */}
+              <tr key={idx} className="border-b last:border-b-0 border-border-subtle hover:bg-bg-main/50 dark:hover:bg-slate-800/30 transition-colors">
+                <td className="border-r border-border-subtle p-2.5 md:p-3 font-bold text-teal-600 dark:text-teal-400 text-center bg-bg-main/30">
+                  {getCol1Label(idx)}
                 </td>
-                <td className="border border-border-subtle dark:border-gray-700 p-2 md:p-3 text-text-primary">
+                <td className="border-r border-border-subtle p-2.5 md:p-3 text-text-primary">
                   {list_1[idx] || ""}
                 </td>
-                <td className="border border-border-subtle dark:border-gray-700 p-2 md:p-3 font-bold text-teal-600 dark:text-teal-400 text-center bg-bg-main/30">
-                  {romanize(idx + 1)} {/* i, ii, iii, iv */}
+                <td className="border-r border-border-subtle p-2.5 md:p-3 font-bold text-blue-600 dark:text-blue-400 text-center bg-bg-main/30">
+                  {getCol2Label(idx)}
                 </td>
-                <td className="border border-border-subtle dark:border-gray-700 p-2 md:p-3 text-text-primary">
+                <td className="p-2.5 md:p-3 text-text-primary">
                   {list_2[idx] || ""}
                 </td>
               </tr>
@@ -65,10 +85,10 @@ export default function MatchFollowingMCQ({
         </table>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4 mt-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4 mt-4">
         {options.map((opt, idx) => {
           const isSelected = selectedOption === opt;
-          const isCorrect = correctAnswer === opt;
+          const isCorrect = compareAnswers(opt, correctAnswer);
           
           let borderClass = "border-border-subtle hover:border-text-secondary hover:bg-bg-main text-text-secondary hover:text-text-primary";
           let bgClass = "";

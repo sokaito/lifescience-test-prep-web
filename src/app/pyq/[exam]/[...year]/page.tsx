@@ -16,6 +16,9 @@ import {
   PanelRightOpen,
   LayoutGrid,
   X,
+  Play,
+  Pause,
+  Timer,
 } from "lucide-react";
 import { useParams, useRouter } from "next/navigation";
 import MatchFollowingMCQ from "@/components/MatchFollowingMCQ";
@@ -190,6 +193,52 @@ export default function PYQTestEngine() {
 
   const [activeSection, setActiveSection] = useState<string>("");
   const [sections, setSections] = useState<string[]>([]);
+
+  // Compact editable 1-minute timer
+  const [timerDuration, setTimerDuration] = useState<number>(60);
+  const [timerSeconds, setTimerSeconds] = useState<number>(60);
+  const [isTimerRunning, setIsTimerRunning] = useState<boolean>(false);
+  const [isEditingTimer, setIsEditingTimer] = useState<boolean>(false);
+  const [timerInput, setTimerInput] = useState<string>("01:00");
+
+  useEffect(() => {
+    if (!isTimerRunning) return;
+    if (timerSeconds <= 0) {
+      setIsTimerRunning(false);
+      return;
+    }
+    const id = setInterval(() => {
+      setTimerSeconds((prev) => (prev <= 1 ? 0 : prev - 1));
+    }, 1000);
+    return () => clearInterval(id);
+  }, [isTimerRunning, timerSeconds]);
+
+  const formatClock = (sec: number) => {
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  };
+
+  const commitTimerEdit = () => {
+    const raw = timerInput.trim();
+    let totalSec = timerDuration;
+    if (raw.includes(":")) {
+      const [mPart, sPart] = raw.split(":");
+      const m = parseInt(mPart || "0", 10);
+      const s = parseInt(sPart || "0", 10);
+      if (!isNaN(m) && !isNaN(s) && m >= 0 && s >= 0) {
+        totalSec = Math.max(1, m * 60 + s);
+      }
+    } else {
+      const num = parseInt(raw, 10);
+      if (!isNaN(num) && num > 0) {
+        totalSec = num;
+      }
+    }
+    setTimerDuration(totalSec);
+    setTimerSeconds(totalSec);
+    setIsEditingTimer(false);
+  };
 
   const storageKey = `pyq_${exam}_${year}_progress`;
 
@@ -493,7 +542,76 @@ export default function PYQTestEngine() {
           </div>
         </div>
 
-        <div className="flex items-center gap-2 shrink-0">
+        <div className="flex items-center gap-2 shrink-0 flex-wrap justify-end">
+          {/* Compact Editable 1-Min Timer */}
+          <div
+            className={`inline-flex items-center gap-0.5 px-2 py-1 rounded-xl border text-xs font-semibold transition-colors ${
+              timerSeconds === 0
+                ? "border-rose-500/50 bg-rose-500/12 text-rose-600 dark:text-rose-400 animate-pulse"
+                : timerSeconds <= 10 && isTimerRunning
+                ? "border-amber-500/50 bg-amber-500/12 text-amber-600 dark:text-amber-400"
+                : "border-border-subtle bg-bg-main text-text-primary"
+            }`}
+            title="Click time to edit (seconds or mm:ss, e.g. 60 or 1:30)"
+          >
+            <Timer className="w-3.5 h-3.5 text-teal-600 dark:text-teal-400 shrink-0 mr-0.5" />
+            {isEditingTimer ? (
+              <input
+                type="text"
+                autoFocus
+                value={timerInput}
+                onChange={(e) => setTimerInput(e.target.value)}
+                onBlur={commitTimerEdit}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") commitTimerEdit();
+                  if (e.key === "Escape") setIsEditingTimer(false);
+                }}
+                className="w-12 px-1 py-0 text-xs font-mono font-bold text-center bg-bg-card border border-teal-500 rounded"
+                aria-label="Edit timer duration"
+              />
+            ) : (
+              <button
+                type="button"
+                onClick={() => {
+                  setIsTimerRunning(false);
+                  setTimerInput(formatClock(timerSeconds));
+                  setIsEditingTimer(true);
+                }}
+                className="font-mono font-bold px-1 hover:text-teal-600 dark:hover:text-teal-400 cursor-text"
+              >
+                {formatClock(timerSeconds)}
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => {
+                if (timerSeconds === 0) setTimerSeconds(timerDuration);
+                setIsTimerRunning((r) => !r);
+              }}
+              title={isTimerRunning ? "Stop / Pause timer" : "Start timer"}
+              aria-label={isTimerRunning ? "Pause timer" : "Start timer"}
+              className="p-1 rounded-lg hover:bg-bg-card text-teal-600 dark:text-teal-400 tab-click-anim"
+            >
+              {isTimerRunning ? (
+                <Pause className="w-3.5 h-3.5" />
+              ) : (
+                <Play className="w-3.5 h-3.5" />
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setIsTimerRunning(false);
+                setTimerSeconds(timerDuration);
+              }}
+              title="Restart timer"
+              aria-label="Restart timer"
+              className="p-1 rounded-lg hover:bg-bg-card text-text-secondary hover:text-text-primary tab-click-anim"
+            >
+              <RotateCcw className="w-3.5 h-3.5" />
+            </button>
+          </div>
+
           {/* Mobile Palette Drawer Trigger */}
           <button
             onClick={() => setIsMobilePaletteOpen(true)}

@@ -153,11 +153,26 @@ export function formatQuestionStatements(qText: string): string {
   return text.replace(/\n{3,}/g, "\n\n").trim();
 }
 
+function stripLayoutHtml(str: string): string {
+  return str
+    .replace(/<div[^>]*>/gi, "\n")
+    .replace(/<\/div>/gi, "\n")
+    .replace(/<span[^>]*>/gi, " ")
+    .replace(/<\/span>/gi, "")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/[ \t]+\n/g, "\n")
+    .replace(/\n[ \t]+/g, "\n")
+    .replace(/\n{3,}/g, "\n\n")
+    .replace(/ {2,}/g, " ")
+    .trim();
+}
+
 /**
  * Parses Column/Group/Medium/List I and II match questions at runtime into dynamic list components.
  */
-export function parseColumnMatchQuestion(qText: string): ParsedMatchQuestion | null {
-  if (!qText) return null;
+export function parseColumnMatchQuestion(rawText: string): ParsedMatchQuestion | null {
+  if (!rawText) return null;
+  const qText = stripLayoutHtml(rawText);
 
   const col1Regex = /((?:Column|Group|Medium|List|Table)[\s\-]*(?:I|A|1|X)(?:\s*\([^)]+\))?)\s*(?::|\s+)/i;
   const col2Regex = /((?:Column|Group|Medium|List|Table)[\s\-]*(?:II|B|2|Y)(?:\s*\([^)]+\))?)\s*(?::|\s+)/i;
